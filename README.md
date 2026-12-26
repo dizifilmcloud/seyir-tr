@@ -33,6 +33,7 @@ GitHub Actions denetimleri Türkiye saatiyle **03.17, 09.17, 15.17 ve 21.17** i�
 |---|---|
 | Görüntü geldi | Android oynatıcı, test edilen örnekten bir görüntü karesi aldı. |
 | Yedek seçildi | Ana kaynaktan sonuç alınamadı. O turda görüntü veren, önceden eşleştirilmiş bir yedek seçildi. |
+| Cihazında dene | İncelenen dizi yönlendirmesi tanımlı adresleri izliyor. Oynatma testinden olumlu sonuç alınamadı. |
 | Tek hata | Örnek açılamadı. Denetleyici ikinci kontrolü bekliyor. |
 | Önceki sürüm | Güncel ölçüm yetersiz kaldı. Önceki kayıt korunuyor. |
 | Pasif | Kaynak depo paketi kapattı veya uygun yedek olmadan iki ayrı denetim başarısız oldu. |
@@ -41,7 +42,17 @@ GitHub Actions denetimleri Türkiye saatiyle **03.17, 09.17, 15.17 ve 21.17** i�
 
 Yedek seçimi cihaz eklentileri güncellediğinde etkili olur. Oynatılan video başka siteye taşınmaz. Aynı başlıklı her film, bölüm veya maçın erişilebilirliği ve kesintisiz oynatılması garanti edilemez. Coğrafi kısıtlamalar ve ağ bağlantısı sonucu etkileyebilir.
 
-**İnat Box ve İnat TV** için yayıncı kimliği doğrulanamadığından bu depoda ilgili paket veya APK bağlantısı yer almıyor. Eski sürümden kalan İnatBox ve İnatBox BC’yi kurduysan ayrıca kaldır.
+## İsteğe bağlı topluluk listesi
+
+**İnatBox · Kekik v30** ana listeden ayrı tutulur. Bu üçüncü taraf CloudStream eklentisinin resmîliği, kod güvenliği ve beIN Sports erişimi doğrulanmadı. Bu listede tek bir sürüm var. APK yüklenmez.
+
+Topluluk listesini ayrıca görmek istiyorsan **Ayarlar → Eklentiler → Depo ekle** bölümünde bu adresi kullan.
+
+```text
+https://raw.githubusercontent.com/dizifilmcloud/seyir-tr/main/topluluk.json
+```
+
+Dosya bütünlüğü her turda kontrol edilir. Android denetim aracı bu eklentiyi çalıştırmaz. Aynı adlı eklentiyi başka bir depodan kurduysan kaynak bilgisini kontrol et. Canlı maçlar için paketinin desteklediği [beIN CONNECT](https://www.beinconnect.com.tr/) veya [TOD](https://www.todtv.com.tr/) hizmetini kullanabilirsin.
 
 Üçüncü taraf eklentileri cihazında kod çalıştırır. Yalnızca güvendiğin eklentileri indir ve erişim hakkın olan içerikleri kullan.
 

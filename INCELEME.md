@@ -13,9 +13,13 @@ SineWix, TRasyalog ve Taraftarium24 ana kaynakları MRC’de `status=0` olarak g
 
 ## Kimlik ve güvenlik
 
-İnat TV adıyla iletilen sayfa kendisini resmî dağıtıcı olarak tanıtıyor. Bağımsız ve güvenilir bir yayıncı kaydıyla eşleşme doğrulanamadı. İnatBox, İnatBox BC ve İnatBoxProvider seçilmedi. Kontrol aracı İnat TV APK’sını indirmez. Aynı adla sunulan Android uygulaması ve CloudStream eklentisi farklı dosyalardır.
+İnat TV’nin verdiği Android uygulama bilgileri, üçüncü taraf CloudStream eklentisinin yayıncısını doğrulamıyor. Ana depoda bu paketler yok. Ayrı topluluk listesi yalnızca [Kekik v30 kaynak kaydına](https://github.com/feroxx/Kekik-cloudstream/blob/9d8c6bb20d932f17b0b866582557a2d225fca34a/InatBox/build.gradle.kts) karşılık gelen sabit [dağıtım sürümünü](https://github.com/feroxx/Kekik-cloudstream/commit/6179e143967d48885b38ec158f8d58381b48b900) içerir. Dosya 36.900 bayt. SHA-256 özeti `006c7b68f7deb24c5356c753429c20607896f78009a8edbf27a46bd6ff0651fb`. İndirme ve arşiv kontrolleri kod güvenliği, resmîlik ya da oynatma güvencesi sağlamaz. Bu paket Android testine alınmaz. İnat TV APK’sı indirilmez.
 
 Eklenti adresi izinli depo ve sabit commit üzerinden kurulur. Dosya boyutu, arşiv içeriği, DEX başlığı, eklenti adı, sürüm ve SHA-256 kontrol edilir. UlgenCS3 listesindeki paketler kaynak özeti sağlamadığından bunlar için yerel özet hesaplanır. Önceden saklanan sürüm ve özetle kıyaslama yapılır. Bu denetimler üçüncü taraf geliştiricinin kimliğini, her sitenin gerçekliğini veya kodun güvenliğini tek başına kanıtlamaz.
+
+## Dizi kaynakları
+
+27 Aralık 2026 güncellemesiyle 18 yedek daha tanımlandı. Ana ve yedek dağıtımlar aynı siteyi kullanabilir. Yedek bir hizmetin farklı sürümüdür ve site kesintisinde erişim sağlayamayabilir. Dizi kayıtlarında ilk bölüm listesi boşsa üç kategoriye kadar bakılır. Uygun içerik için arama denenir ve bölüm verisi aranır. Film sonucuyla dizi doğrulanmaz.
 
 ## Android denetimi
 

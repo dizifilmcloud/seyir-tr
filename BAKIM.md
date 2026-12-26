@@ -8,6 +8,7 @@
 |---|---|
 | Görüntü geldi | Android oynatıcı o turda bir örnekten ilk kareyi aldı. |
 | Yedek seçildi | Ana aday görüntü vermedi. İzinli bir yedek bu turdaki testten geçti. |
+| Cihazında dene | İncelenen adres zincirinde kalan dizi eklentisinin önceki paketi açıldı. Cihazda oynatma henüz doğrulanmadı. |
 | Tek hata | Yedek yok. Önceki etkin sürüm, ikinci kontrol beklenirken korunuyor. |
 | Test bekliyor / Önceki sürüm | Yeni oynatma sonucu yetersiz. Sonuç alınmadan yeni bir yedeğe geçilmez. |
 | Pasif | Kaynak depoda kapalı veya hata eşiği aşıldı. Yeniden test edilir. |
@@ -22,13 +23,18 @@ Kırmızı bir Actions çalışmasında **denetim** ve **yayin** adımlarını a
 - `pasif_esigi` varsayılan olarak 2. Aynı çalışmanın tekrarı iki hata sayılmaz. Ölçümler arasında en az dört saat aranır. On dört saatten uzun boşlukta yeni hata dizisi başlar. Yeni başarı sayacı sıfırlar. Eksik rapor, kaynak deposuna geçici erişim hatası veya desteklenmeyen video tek başına kapatma nedeni olmaz.
 - Yeterli sonuç yoksa veya geniş listede hiçbir görüntü alınamazsa toplu kapatma önlenir. Ana depo kapatması, bozuk paket ve alan adı kuralları yine uygulanır. İlk kurulumda henüz video sonucu bulunmayan, dosyası doğrulanmış ana kaynaklar bekliyor olarak görülebilir.
 - Kullanımdaki eklentinin yerine başka geliştiricinin paketi seçildiğinde ana `internalName` korunur. Yeni sürüm numarası önceki en yüksek numarayı aşmıyorsa CloudStream 4.9.1’in `-1` güncelleme değeri kullanılır. Bu durumda uygulama aynı paketi açılışlarda tekrar indirebilir. Asıl paket sürümü panelde yer alır.
-- `status=0` yalnızca daha önce listelenen kayıtlar için gönderilir. İlk listeye hiç girmeyen bir kaynağın durumu yalnızca panelde yer alabilir. Cihazda kurulu eski İnatBox ve İnatBox BC’yi elle kaldır.
+- `status=0` yalnızca daha önce listelenen kayıtlar için gönderilir. İlk listeye hiç girmeyen bir kaynağın durumu yalnızca panelde yer alabilir.
+- Bir dizi sitesinin aramaya boş yanıt vermesi tek başına video hatası sayılmaz. İki ayrı oynatma hatası ve alan adı dışına yönlendirme kuralları korunur.
 
 ## Alan adı değişikliği
 
 Sağlayıcının açıkladığı ana adres ve ana sayfadaki ilk HTTP yönlendirmesi kontrol edilir. Şema HTTPS olmalı. İlk başarılı örnekte görülen alan adı sonraki tur için kaydedilir. Kimlik doğrulaması gerektiren bir hizmette ilk görülen adres bağımsız bir kimlik kanıtı sayılmaz. Paketin kendi içindeki bütün ağ istekleri bu yöntemle denetlenemez.
 
-Yeni adrese otomatik güvenilmez. `durum.json` içindeki `pin`, `host` ve `redirect` alanlarını karşılaştır. Yeni alanı bağımsız olarak doğrulamadan ekleme. Doğrulanmış bir ana alan değiştiyse `esleme.json` içindeki `onayli_alanlar` nesnesinde aday kimliğine karşılık yalnızca alan adını, küçük harfle, `www.` veya protokol olmadan belirt. Ana sayfa hâlâ başka adrese yönlendiriyorsa eklenti düzeltilene kadar bekle. İnat TV ve İnatBox için bu ayar engeli kaldırmaz.
+Yeni adrese otomatik güvenilmez. `durum.json` içindeki `pin`, `host`, `gecis` ve `redirect` alanlarını karşılaştır. Doğrulanmış bir ana alan değiştiyse, doğrudan o alanı kullanan eklentiler için `esleme.json` içindeki `onayli_alanlar` nesnesinde karşılık gelen aday kimliğiyle yeni alan adını belirt.
+
+Dizi sitelerinde alan geçişleri her aday için `dizi_gecisleri` içinde sıralanır. Yalnızca listelenmiş HTTPS adresleri, kök dizin ve ileri yöndeki geçişler kabul edilir. Tanınmayan alan, beklenmedik dosya veya geriye yönlendirme incelemeye alınır. Son sayfadaki başlık ve dizi ibareleri kontrol edilir. Son adres HTTP 403 veya 429 verirse sonuç `limited` olur. Bu durumda site içeriği doğrulanamaz. Yönlendirme için daha önce durdurulan ve paketi değişmeyen ana eklenti, Android kontrolü de bilinen bir alan gösterirse cihazda denenebilir. Bu işlem video başarısı sayılmaz ve yedek seçtirmez. Alınan yanıt tek başına sitenin güvenilirliğini kanıtlamaz.
+
+Ayrı topluluk listesindeki tek paket `topluluk-eklentileri.json` içinde tutulur. Her yayında aynı dosyanın sürümü, arşivi, boyutu ve SHA-256 özeti kontrol edilir. Dosyanın kaldırıldığı veya değiştirildiği saptanırsa pasifleştirilir. Geçici ağ hatasında son durum korunur. Bu paket kendiliğinden başka bir sürümle değiştirilmez ve emülatöre yüklenmez.
 
 ## İş akışı
 

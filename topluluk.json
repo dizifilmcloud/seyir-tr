@@ -1,0 +1,9 @@
+{
+  "name": "Seyir TR · Topluluk",
+  "iconUrl": null,
+  "description": "İsteğe bağlı, üçüncü taraf eklentisi · Kekik v30 · Oynatma testine dahil değildir.",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/dizifilmcloud/seyir-tr/main/topluluk-eklentileri.json"
+  ]
+}

@@ -22,37 +22,54 @@
       "Kekik": "CizgiMax"
     },
     "DDizi": {
-      "BTVault": "DDizi"
-    },
-    "DMax": {
-      "BTVault": "DMax"
+      "BTVault": "DDizi",
+      "Kekik": "Ddizi",
+      "UlgenCS3": "DdiziProvider"
     },
     "DiziBox": {
-      "BTVault": "DiziBox"
+      "BTVault": "DiziBox",
+      "Kekik": "DiziBox",
+      "UlgenCS3": "DiziBoxProvider"
     },
     "DiziGom": {
-      "BTVault": "DiziGom"
+      "BTVault": "DiziGom",
+      "UlgenCS3": "DiziGomProvider"
     },
     "DiziKorea": {
-      "Kekik": "DiziKorea"
+      "Kekik": "DiziKorea",
+      "UlgenCS3": "DiziKoreaProvider"
+    },
+    "Dizilla": {
+      "BTVault": "Dizilla",
+      "Kekik": "Dizilla",
+      "UlgenCS3": "DizillaProvider"
     },
     "DiziMag": {
       "BTVault": "DiziMag"
     },
     "DiziMom": {
-      "Kekik": "DiziMom"
+      "Kekik": "DiziMom",
+      "UlgenCS3": "DiziMomProvider"
     },
     "DiziPal": {
-      "Kekik": "DiziPal"
+      "Kekik": "DiziPal",
+      "UlgenCS3": "DiziPalProvider"
+    },
+    "DiziPalOrijinal": {
+      "Kekik": "DiziPalOriginal"
     },
     "DiziPod": {
-      "BTVault": "Dizipod"
+      "BTVault": "Dizipod",
+      "Kekik": "DiziPod",
+      "UlgenCS3": "DizipodProvider"
     },
     "DiziYou": {
-      "BTVault": "DiziYou"
+      "BTVault": "DiziYou",
+      "Kekik": "DiziYou",
+      "UlgenCS3": "DiziYouProvider"
     },
-    "Dizilla": {
-      "BTVault": "Dizilla"
+    "DMax": {
+      "BTVault": "DMax"
     },
     "FilmMakinesi": {
       "BTVault": "FilmMakinesi"
@@ -66,14 +83,14 @@
     "HDFilmCehennemi": {
       "BTVault": "HDFilmCehennemi"
     },
+    "HdFilmCehennemi2": {
+      "BTVault": "HDFilmCehennemi2"
+    },
     "HDFilmDelisi": {
       "Kekik": "HDFilmDelisi"
     },
     "HDFilmIzle": {
       "UlgenCS3": "HDFilmIzleProvider"
-    },
-    "HdFilmCehennemi2": {
-      "BTVault": "HDFilmCehennemi2"
     },
     "JetFilmizle": {
       "BTVault": "JetFilmizle"
@@ -91,13 +108,15 @@
       "Kekik": "SetFilmIzle"
     },
     "SezonlukDizi": {
-      "BTVault": "SezonlukDizi"
-    },
-    "SineWix": {
-      "Kekik": "Sinewix"
+      "BTVault": "SezonlukDizi",
+      "Kekik": "SezonlukDizi",
+      "UlgenCS3": "SezonlukDiziProvider"
     },
     "SinemaCX": {
       "Kekik": "SinemaCX"
+    },
+    "SineWix": {
+      "Kekik": "Sinewix"
     },
     "TLC": {
       "BTVault": "TLC"
@@ -112,9 +131,80 @@
       "Kekik": "WebteIzle"
     },
     "YabanciDizi": {
-      "BTVault": "YabanciDizi"
+      "BTVault": "YabanciDizi",
+      "UlgenCS3": "YabanciDiziProvider"
     }
   },
   "onayli_alanlar": {},
-  "pasif_esigi": 2
+  "pasif_esigi": 2,
+  "dizi_gecisleri": {
+    "MRC__DiziGom": [
+      "dizigom.news",
+      "dizigom2.biz"
+    ],
+    "BTVault__DiziGom": [
+      "dizigom.news",
+      "dizigom2.biz"
+    ],
+    "MRC__DiziLife": [
+      "dizi90.life",
+      "dizi91.life"
+    ],
+    "MRC__Dizilla": [
+      "dizilla.la",
+      "dizilla.so"
+    ],
+    "BTVault__Dizilla": [
+      "dizilla.la",
+      "dizilla.so"
+    ],
+    "UlgenCS3__DizillaProvider": [
+      "dizilla.la",
+      "dizilla.so"
+    ],
+    "MRC__DiziMag": [
+      "ddizimag3.live",
+      "ddizimag4.live"
+    ],
+    "MRC__DiziMom": [
+      "ddizimom.net",
+      "ddizimom.biz"
+    ],
+    "MRC__DiziPal": [
+      "dizipal2150.com",
+      "dizipal2161.com",
+      "dizipal2162.com",
+      "dizipal2163.com",
+      "dizipal2164.com"
+    ],
+    "MRC__DiziPal2": [
+      "dizipal2150.com",
+      "dizipal2161.com",
+      "dizipal2162.com",
+      "dizipal2163.com",
+      "dizipal2164.com"
+    ],
+    "UlgenCS3__DiziPalProvider": [
+      "dizipal2150.com",
+      "dizipal2161.com",
+      "dizipal2162.com",
+      "dizipal2163.com",
+      "dizipal2164.com"
+    ],
+    "MRC__DiziPalOrijinal": [
+      "dizipal1596.com",
+      "dizipal1597.com",
+      "dizipal1598.com",
+      "dizipal1599.com",
+      "dizipal1600.com",
+      "dizipal1601.com",
+      "dizipal1602.com",
+      "dizipal1603.com",
+      "dizipal1608.com",
+      "dizipal1609.com",
+      "dizipal1610.com",
+      "dizipal1611.com",
+      "dizipal1612.com"
+    ]
+  }
 }

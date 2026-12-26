@@ -1,0 +1,25 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/6179e143967d48885b38ec158f8d58381b48b900/InatBox.cs3",
+    "status": 1,
+    "version": 30,
+    "apiVersion": 1,
+    "name": "Topluluk · İnatBox (Kekik v30)",
+    "internalName": "InatBox",
+    "authors": [
+      "JustRelaxable",
+      "keyiflerolsun"
+    ],
+    "description": "Resmî olmayan CloudStream eklentisi. Oynatma ve beIN Sports erişimi doğrulanmadı. Sürüm sabit.",
+    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Live"
+    ],
+    "language": "tr",
+    "iconUrl": null,
+    "fileSize": 36900,
+    "fileHash": "sha256-006c7b68f7deb24c5356c753429c20607896f78009a8edbf27a46bd6ff0651fb"
+  }
+]

@@ -15,7 +15,7 @@ from pathlib import Path
 import re
 import time
 from urllib.error import HTTPError, URLError
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote, urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from zipfile import ZipFile
 
@@ -147,7 +147,7 @@ def group(key, types):
         return "Canlı TV"
     if "Cartoon" in types or key in ("AnimeciX", "Anizium", "Anizm", "AsyaAnimeleri", "OpenAnime"):
         return "Anime ve çizgi film"
-    if key.startswith(("Dizi", "TvDiziler")) or "AsianDrama" in types:
+    if key in SERIES or key.startswith(("Dizi", "TvDiziler")) or "AsianDrama" in types:
         return "Dizi"
     if key.startswith(("Film", "HDFilm", "FullHD", "HdFilm", "KultFilm", "UltraFilm", "LoveFilm")):
         return "Film"
@@ -232,6 +232,11 @@ def repository(name, base, n):
 
 # V2 • Çalıştırma ve yayımlama farklı GitHub makinelerinde yapılır.
 HOST = re.compile(r"(?=.{1,190}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}")
+SERIES={"DDizi","SezonlukDizi","YabanciDizi","BirAsyaDizi","DramaDizilerim","WebdramaTurkey2",
+        "TvDiziler","DiziBal","DiziBol","DiziBox","DiziGom","DiziKorea","DiziLife","Dizilla",
+        "DiziMag","DiziMom","DiziPal","DiziPal2","DiziPalOrijinal","DiziPod","DiziYou"}
+BRANDS={"DiziGom":"dizigom","DiziLife":"dizi.life","Dizilla":"dizilla","DiziMag":"dizimag",
+        "DiziMom":"dizimom","DiziPal":"dizipal","DiziPal2":"dizipal","DiziPalOrijinal":"dizipal"}
 STEPS = ("site", "search", "detail", "video")
 REASONS = {
     "provider_missing": "Sağlayıcı yüklenmedi", "api": "Eklenti yanıt vermedi", "timeout": "Zaman aşımı",
@@ -250,6 +255,47 @@ def allowed_host(host):
 def forbidden(key):
     name=re.sub("[^a-z0-9]", "", key.casefold().replace("ı","i"))
     return key.casefold() in EXCLUDE or any(v in name for v in ("inatbox","inattv","mrcnaughty"))
+
+def check_route(chain,brand,opener=None):
+    """Follow only the listed, ordered HTTPS hosts. Never learn a host from an HTTP response."""
+    client=opener or build_opener(NoRedirect())
+    url="https://"+chain[0]+"/"
+    seen=set()
+    for _ in range(len(chain)+3):
+        try:
+            if url in seen:return "domain"
+            seen.add(url)
+            current=urlsplit(url).hostname.removeprefix("www.")
+            req=Request(url,headers={"User-Agent":"SeyirTR-catalog-check/1.0","Accept-Encoding":"identity"})
+            try:
+                response=client.open(req,timeout=12)
+            except HTTPError as exc:
+                response=exc
+            with response:
+                status=response.code
+                if status in (301,302,303,307,308):
+                    dest=urljoin(url,response.headers.get("Location",""))
+                    p=urlsplit(dest)
+                    host=(p.hostname or "").removeprefix("www.")
+                    if (p.scheme!="https" or p.username is not None or p.password is not None
+                        or p.port not in (None,443) or host not in chain
+                        or chain.index(host)<chain.index(current) or len(dest)>1024
+                        or p.path not in ("","/") or p.query or p.fragment):
+                        return "domain"
+                    url=dest
+                    continue
+                if status>=500:return "network"
+                if current!=chain[-1]:return "domain"
+                if status in (403,429):return "limited"
+                if status!=200:return "domain"
+                html=response.read(256000).decode("utf-8","replace").lower().replace("i\u0307","i")
+                title=re.search(r"<title[^>]*>(.*?)</title>",html,re.S)
+                if not title or brand not in title[1] or not any(w in html for w in ("bölüm","dizi/","/diziler")):
+                    return "domain"
+                return "ok"
+        except (URLError,OSError,TimeoutError):return "network"
+        except (ValueError,TypeError,AttributeError):return "domain"
+    return "domain"
 
 def read(path, default):
     return parse(path.read_bytes()) if path.is_file() else default
@@ -276,7 +322,8 @@ def settings(folder):
             choices=[(src,key)]+list(policy["yedekler"].get(key,{}).items())
             for i,(s,k) in enumerate(choices):
                 require(s in SOURCES and ID.fullmatch(k) and not forbidden(k), "İzin verilmeyen kaynak")
-                require(k.removesuffix("Provider").casefold()==key.removesuffix("Provider").casefold(),
+                require(k.removesuffix("Provider").casefold()==key.removesuffix("Provider").casefold()
+                        or (key,s,k)==("DiziPalOrijinal","Kekik","DiziPalOriginal"),
                         "Yedek aynı sağlayıcıya ait olmalı")
                 uid=s+"__"+k
                 require(uid not in ids and (i==0 or s!=src),"Yinelenen yedek")
@@ -286,9 +333,14 @@ def settings(folder):
     require(type(policy["pasif_esigi"]) is int and 1<=policy["pasif_esigi"]<=6 and len(ids)<=240,"Denetim sınırı")
     for uid,h in policy["onayli_alanlar"].items():
         require(allowed_host(h) and uid in ids,"İzin verilen alan adı geçersiz")
+    roots={u:k for k,uu in options.items() for u in uu}
+    for uid,chain in policy.get("dizi_gecisleri",{}).items():
+        require(roots.get(uid) in BRANDS and isinstance(chain,list) and 2<=len(chain)<=16
+                and all(allowed_host(h) for h in chain) and len(set(chain))==len(chain)
+                and uid not in policy["onayli_alanlar"],"Dizi yönlendirme zinciri geçersiz")
     return cfg,policy,options
 
-def collect_v2(folder,write_packages=False,get=download):
+def collect_v2(folder,write_packages=False,get=download,check=check_route):
     cfg,policy,groups=settings(folder)
     state=read(folder/"kayit.json",{})
     known=state.get("aday",{})
@@ -298,12 +350,21 @@ def collect_v2(folder,write_packages=False,get=download):
     result={}
     revisions={}
     other={}
+    routes=policy.get("dizi_gecisleri",{})
+    checks={}
     def candidate(uid):
         src,key=uid.split("__",1)
         root,n=selected[uid]
         host=policy["onayli_alanlar"].get(uid,known.get(uid,{}).get("host",""))
         require(not host or allowed_host(host),"Eski alan adı bozuk")
         base=dict(id=uid,src=src,key=key,root=root,level=n,host=host)
+        if uid in routes:
+            chain=routes[uid]
+            test=checks[tuple(chain),BRANDS[root]].result()
+            if host and host not in chain:test="domain"
+            base.update(route=chain,route_status=test)
+            if test not in ("ok","limited"):
+                return {**base,"state":test}
         if src not in sources:return {**base,"state":"network"}
         commit,rows=sources[src]
         r=rows.get(key)
@@ -336,6 +397,8 @@ def collect_v2(folder,write_packages=False,get=download):
         (folder/".seyir"/"olcum.json").unlink(missing_ok=True)
     with ThreadPoolExecutor(6) as pool:
         fetches={s:pool.submit(source_index,s,get) for s in sorted(wanted)}
+        for chain,brand in {(tuple(h),BRANDS[selected[uid][0]]) for uid,h in routes.items()}:
+            checks[chain,brand]=pool.submit(check,chain,brand)
         for src,task in fetches.items():
             try:
                 commit,rows=task.result()
@@ -355,6 +418,7 @@ def collect_v2(folder,write_packages=False,get=download):
         work=folder/".seyir"
         for i in range(max(len(v) for v in groups.values())):
             spec={a["id"]:{"hash":a["item"]["fileHash"],"host":a["host"],
+                  "series":a["root"] in SERIES,"route":a.get("route",[]),
                   "live":a["root"] in SPORT or a["root"] in ("CanliTV","MRC-Live","powerDizi","powerSinema")}
                   for a in result.values() if a["level"]==i and a["state"]=="verified"}
             if spec:save(work/f"tur-{i}.json",json.dumps(spec,separators=(",",":"))+"\n")
@@ -376,6 +440,7 @@ def read_results(path,run):
 def observation(c,row):
     blank={k:"unknown" for k in STEPS}
     base={**blank,"reason":"unknown","host":"","redirect":"","tried":0}
+    if c["state"]=="domain":return {**base,"reason":"domain","video":"review"}
     if c["state"]!="verified":return {**base,"reason":c["state"]}
     if not isinstance(row,dict) or not row or row.get("id")!=c["id"]:return base
     if row.get("hash")!=c["item"]["fileHash"]:return {**base,"reason":"new"}
@@ -385,8 +450,10 @@ def observation(c,row):
     host=row.get("host","")
     dest=row.get("redirect","")
     if not isinstance(host,str) or not isinstance(dest,str):return base
+    route=c.get("route",[])
     if (v["video"]=="review" or v["reason"]=="domain" or dest or (host and not allowed_host(host))
-        or (host and c["host"] and c["host"]!=host) or (v["video"]=="ok" and not host)):
+        or (host and route and host not in route)
+        or (host and not route and c["host"] and c["host"]!=host) or (v["video"]=="ok" and not host)):
         return {**base,"reason":"domain","video":"review","host":host if allowed_host(host) else "",
                 "redirect":dest if allowed_host(dest) else ""}
     if v["video"]=="ok" and (v["reason"]!="frame" or not v["tried"] or v["detail"]!="ok"):
@@ -413,10 +480,13 @@ def resolve(bundle,old_state,old_list,rows,now,run):
     old_groups=old_state.get("grup",{})
     obs={u:observation(c,rows.get(u)) for u,c in items.items()}
     valid_frames=sum(x["video"]=="ok" for x in obs.values())
-    for x in obs.values():
+    for uid,x in obs.items():
         # A failed site search is a failed check, never evidence of a video attempt.
-        x["failed"]=(x["video"]=="fail" or x["reason"] in ("timeout","api","provider_missing","detail","links","video")
-                     or (x["reason"]=="no_result" and (x["site"] in ("fail","ok") or x["search"]=="fail")))
+        series=items[uid]["root"] in SERIES
+        x["failed"]=(x["video"]=="fail" or x["reason"] in ("timeout","api","provider_missing","detail","links","video"))
+        # A blocked CI runner or an empty keyword search is not a failed playback.
+        if x["reason"]=="no_result":
+            x["failed"]=x["site"]=="fail" or (not series and (x["site"]=="ok" or x["search"]=="fail"))
     measured=sum(x["video"]=="ok" or (x["failed"] and x["reason"] not in ("api","provider_missing","timeout"))
                  for x in obs.values())
     guard=len(groups)>=5 and (valid_frames==0 or measured<max(3,len(groups)//5))
@@ -437,7 +507,14 @@ def resolve(bundle,old_state,old_list,rows,now,run):
             fails=1 if now-last>14*3600 else fails+1
             last=now
         hold=x["video"]=="review" or c["state"]=="broken"
-        if old.get("hold") and video!="ok":hold=True
+        # A manually reviewed route can make the original installable for a device test.
+        # It never counts as a frame, clears a failure streak or qualifies a backup.
+        trial=(not guard and c.get("route_status") in ("ok","limited") and c["state"]=="verified"
+               and x["host"] in c["route"] and video!="review" and x["site"]!="fail"
+               and x["reason"] in ("frame","no_result","links","video","detail","unsupported")
+               and (not old.get("hash") or old["hash"]==c["item"]["fileHash"]))
+        x["trial"]=trial
+        if old.get("hold") and video!="ok" and not trial:hold=True
         host=c["host"]
         if video=="ok" and x["host"]:host=x["host"]
         # Never learn a redirect target by following it. Explicit approval updates the pin.
@@ -468,6 +545,10 @@ def resolve(bundle,old_state,old_list,rows,now,run):
             why="inceleme" if obs[prev]["hold"] else "pasif"
         elif obs[prev]["fails"]>=policy["pasif_esigi"]:
             why="pasif"
+        elif (prev==ids[0] and obs[prev]["trial"] and allowed(prev)
+              and (last.get("trial") or (old and old["status"]==0 and old_keys.get(prev,{}).get("hold")))):
+            active=dict(items[prev]["item"])
+            why="cihaz"
         elif old and old["status"]==1:
             active=dict(old)
             why="uyari" if obs[prev]["failed"] and not guard else "korundu"
@@ -480,7 +561,7 @@ def resolve(bundle,old_state,old_list,rows,now,run):
         old_hash=old.get("fileHash") if old else last.get("hash")
         if active:
             v=new_keys[picked]["ver"]
-            if old and active["fileHash"]==old_hash and not good:v=last.get("ver") or old["version"]
+            if old and active["fileHash"]==old_hash and not good and why!="cihaz":v=last.get("ver") or old["version"]
             require(type(v) is int and v>0, "Sürüm bilgisi eksik")
             # CloudStream compares app-local manifest versions across implementations.
             # Its -1 sentinel ensures a switch still reaches clients with a higher local number.
@@ -492,24 +573,28 @@ def resolve(bundle,old_state,old_list,rows,now,run):
             active["name"]=label if label==section else f"{section} · {label}"
             active["description"]=f"{key} · {src} v{v} · "+{
                 "oynadi":"Görüntü doğrulandı", "yedek":"Yedek kaynaktan görüntü geldi",
+                "cihaz":"Cihazında dene · Görüntü doğrulanmadı",
                 "uyari":"Son örnek açılmadı", "korundu":"Önceki kayıt korunuyor",
                 "bekliyor":"Oynatma kontrolü bekleniyor"}[why]
             output.append(active)
             state_groups[key]={"id":picked,"ver":v,"hash":active["fileHash"],"high":max(high,v),
-                               "forced":bool(forced),"off":False}
+                               "forced":bool(forced),"off":False,"trial":why=="cihaz"}
         else:
             # Send status 0 for existing installations, but never disable by substituting a fake URL.
             if old:output.append({**old,"status":0,"description":f"{key} · Pasif"})
-            state_groups[key]={**last,"id":prev,"off":True,"high":high}
+            state_groups[key]={**last,"id":prev,"off":True,"high":high,"trial":False}
         sources=[{"id":u,"src":items[u]["src"],"package":items[u]["state"],
-                  "version":new_keys[u]["ver"],"pin":new_keys[u]["host"],**obs[u]} for u in ids]
+                  "version":new_keys[u]["ver"],"pin":new_keys[u]["host"],
+                  "gecis":items[u].get("route_status"),**obs[u]} for u in ids]
         dashboard.append({"ad":key,"durum":why,"secili":picked if active else None,"kaynaklar":sources})
     output.sort(key=lambda r:r["name"].casefold())
     require(len({p["url"] for p in output})==len(output),"Aynı paket iki kere yayımlanamaz")
     counts=Counter(x["durum"] for x in dashboard)
     stamp=datetime.fromtimestamp(now,timezone(timedelta(hours=3))).isoformat(timespec="seconds")
     report={"surum":2,"saat":stamp,"etkin":sum(p["status"] for p in output),
-            "olcum":sum(x["reason"] not in ("unknown","offline","broken","network","new") for x in obs.values()),
+            "olcum":sum(x["reason"] not in ("unknown","offline","broken","network","new")
+                        and items[u]["state"]=="verified" for u,x in obs.items()),
+            "cihaz":counts["cihaz"],
             "denenen":sum(x["tried"]>0 for x in obs.values()),
             "paket":sum(c["state"]=="verified" for c in items.values()),
             "goruntu":counts["oynadi"]+counts["yedek"],"yedek":counts["yedek"],
@@ -519,7 +604,7 @@ def resolve(bundle,old_state,old_list,rows,now,run):
     return output,{"aday":new_keys,"grup":state_groups},report
 
 
-LABEL={"oynadi":"Görüntü geldi","yedek":"Yedek seçildi","uyari":"Tek hata","korundu":"Önceki sürüm",
+LABEL={"oynadi":"Görüntü geldi","yedek":"Yedek seçildi","uyari":"Tek hata","korundu":"Önceki sürüm","cihaz":"Cihazında dene",
        "bekliyor":"Test bekliyor","pasif":"Pasif","inceleme":"İncelemede"}
 PHASE={"ok":"Geçti","fail":"Hata","unknown":"—","review":"İncele"}
 
@@ -535,7 +620,15 @@ def panel(rep,base=None):
     if rep["koruma"]:
         lines+=["> **Koruma açık.** Android sonuçları yetersiz. Yayın hatalarına göre toplu kapatma durduruldu. "
                 "Paket ve alan adı kontrolleri devam ediyor.",""]
-    lines+=["İnatBox ve İnat TV yayımlanmaz. Eski sürümden kalanları CloudStream’den kaldırın.","",
+    if rep.get("cihaz"):
+        lines+=[f"**Cihazında dene** yazan {rep['cihaz']} eklenti indirilebilir. "
+                "Bunlarda oynatma doğrulanmadı. Video sütununda Geçti yazanlara öncelik ver.",""]
+    if "topluluk" in rep:
+        note={"ok":"sabit paket özeti eşleşti", "network":"dosya kontrolü tamamlanamadı",
+              "off":"paket pasife alındı"}[rep["topluluk"]]
+        lines+=[f"**Ayrı topluluk listesi** · Kekik İnatBox v30, {note}. "
+                "Oynatma ve beIN Sports erişimi doğrulanmadı. Bu paket ana tablonun dışındadır.",""]
+    lines+=[
             "## Eklentiler","",
             "| Eklenti | Durum | Seçilen | Site | Arama | İçerik | Video | Açıklama |",
             "|---|---|---|---|---|---|---|---|"]
@@ -561,10 +654,36 @@ def panel(rep,base=None):
         lines.append(f"- [{src}]({SOURCES[src]}) · {rev}")
     return "\n".join(lines)+"\n"
 
+COMMUNITY_REV="6179e143967d48885b38ec158f8d58381b48b900"
+COMMUNITY_HASH="sha256-006c7b68f7deb24c5356c753429c20607896f78009a8edbf27a46bd6ff0651fb"
+def audit_community(folder,get=download):
+    """Check the single opt-in package without loading it into the emulator or updating its version."""
+    path=folder/"topluluk-eklentileri.json"
+    rows=read(path,[])
+    expected=raw("Kekik",COMMUNITY_REV)+"InatBox.cs3"
+    require(len(rows)==1 and rows[0]["url"]==expected and rows[0]["version"]==30
+            and rows[0]["fileHash"]==COMMUNITY_HASH and rows[0]["internalName"]=="InatBox"
+            and rows[0]["fileSize"]==36900,"Topluluk listesi sabit paketle eşleşmiyor")
+    try:
+        data=get(expected,36900)
+        require(len(data)==36900 and "sha256-"+sha256(data).hexdigest()==COMMUNITY_HASH,"Dosya değişmiş")
+        inspect_package(data,"InatBox",30)
+        state="ok"
+    except (OSError,URLError) as exc:
+        if not isinstance(exc,HTTPError) or exc.code not in (404,410):return "network"
+        state="off"
+    except Exception:
+        state="off"
+    rows[0]["status"]=int(state=="ok")
+    save(path,rows)
+    return state
+
 def publish(folder,bundle,base,run,now,rows):
     old=read(folder/"plugins.json",[])
     state=read(folder/"kayit.json",{})
     output,new,report=resolve(bundle,state,old,rows,now,run)
+    if (folder/"topluluk-eklentileri.json").is_file():
+        report["topluluk"]=audit_community(folder)
     view=panel(report,base)
     if base:save(folder/"repo.json",repository(bundle[0]["ad"],base,report["etkin"]))
     save(folder/"plugins.json",output)
