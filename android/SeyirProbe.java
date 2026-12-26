@@ -1,0 +1,322 @@
+package tr.seyir.check;
+
+import android.content.Context;
+import android.media.MediaPlayer;
+import android.graphics.SurfaceTexture;
+import android.view.Surface;
+import android.os.Environment;
+import com.lagradost.cloudstream3.plugins.Plugin;
+import java.io.*;
+import java.net.*;
+import java.util.*;
+import java.util.concurrent.*;
+import java.util.concurrent.atomic.*;
+import javax.net.ssl.HttpsURLConnection;
+import org.json.JSONObject;
+import kotlin.Unit;
+import kotlin.ResultKt;
+import kotlin.coroutines.*;
+import kotlin.coroutines.intrinsics.IntrinsicsKt;
+import kotlin.jvm.functions.Function1;
+
+/** CloudStream v4.9.1. Runs only in an empty CI emulator, never in the published catalogue. */
+public final class SeyirProbe extends Plugin {
+    static final String API="com.lagradost.cloudstream3.";
+    static final File DIR=new File(Environment.getExternalStorageDirectory(),"Cloudstream3");
+    static Context app;
+    static final Object IO=new Object();
+    static final String OK="ok", FAIL="fail", NA="unknown", HOLD="review";
+    static final int STEP=12;
+    static final AtomicBoolean STARTED=new AtomicBoolean(false);
+    static Class<?> type(String suffix) throws Exception { return Class.forName(API+suffix); }
+    static Object singleton(String n) throws Exception { return type(n).getField("INSTANCE").get(null); }
+    static Object prop(Object o,String key) throws Exception {
+        if(o==null) return null;
+        return o.getClass().getMethod("get"+key).invoke(o);
+    }
+    static Object apiProp(Object api,String key) throws Exception {
+        return type("MainAPI").getMethod("get"+key).invoke(api);
+    }
+    static String str(Object s){return s instanceof String ? (String)s : "";}
+    static List<?> list(Object o){return o instanceof List ? (List<?>)o : Collections.emptyList();}
+    static final class Wait implements Continuation<Object> {
+        final CountDownLatch latch=new CountDownLatch(1);
+        volatile Object value;
+        public CoroutineContext getContext(){return EmptyCoroutineContext.INSTANCE;}
+        public void resumeWith(Object x){value=x;latch.countDown();}
+    }
+    static Object suspendCall(Object provider,String name,Class<?>[] types,Object... args)throws Exception{
+        Class<?>[] params=Arrays.copyOf(types,types.length+1);
+        params[types.length]=Continuation.class;
+        Wait w=new Wait();
+        Object[] input=Arrays.copyOf(args,args.length+1);
+        input[args.length]=w;
+        Object out=type("MainAPI").getMethod(name,params).invoke(provider,input);
+        if(out!=IntrinsicsKt.getCOROUTINE_SUSPENDED()) return out;
+        if(!w.latch.await(STEP,TimeUnit.SECONDS))throw new TimeoutException();
+        ResultKt.throwOnFailure(w.value);
+        return w.value;
+    }
+    static String domain(String url){
+        try{
+            URI u=new URI(url);
+            String h=u.getHost();
+            if(h==null || !"https".equalsIgnoreCase(u.getScheme()) || u.getUserInfo()!=null ||
+                (u.getPort()!=-1 && u.getPort()!=443))return "";
+            h=h.toLowerCase(Locale.ROOT).replaceFirst("^www\\.","");
+            if(h.length()>190||!h.matches("[a-z0-9.-]+\\.[a-z]{2,24}") ||
+               h.contains("xn--")||h.contains("..")||h.endsWith(".local")||
+               h.endsWith(".internal")||h.endsWith(".lan")||
+               h.replaceAll("[.-]","").matches(".*inat(box|tv).*"))return "";
+            return h;
+        }catch(Exception ignored){return "";}
+    }
+    static boolean external(String s){
+        try{
+            if(domain(s).isEmpty())return false;
+            InetAddress[] addresses=InetAddress.getAllByName(new URI(s).getHost());
+            for(InetAddress a:addresses){
+                if(a.isAnyLocalAddress()||a.isLoopbackAddress()||a.isSiteLocalAddress()||
+                   a.isLinkLocalAddress()||a.isMulticastAddress())return false;
+                byte[] b=a.getAddress();
+                if((b.length==16&&(b[0]&254)==252)||
+                  (b.length==4&&(b[0]&255)==100&&(b[1]&192)==64))return false;
+            }
+            return addresses.length>0;
+        }catch(Exception ignored){return false;}
+    }
+    static void write(File file,String line,boolean append)throws Exception {
+        synchronized(IO){
+            try(FileOutputStream f=new FileOutputStream(file,append)){
+                f.write((line+"\n").getBytes("UTF-8"));
+            }
+        }
+    }
+    static class Result {
+        final String id; final String hash; final String pinned;
+        volatile String host="",next="",site=NA,search=NA,detail=NA,video=NA,reason="provider_missing";
+        volatile int tried=0;
+        Result(String name,JSONObject plan)throws Exception{
+            id=name; hash=plan.getString("hash");pinned=plan.optString("host","");
+        }
+        void hold(String h){reason="domain"; next=h;video=HOLD;}
+        void emit() throws Exception {
+            JSONObject x=new JSONObject().put("id",id).put("hash",hash).put("host",host)
+                .put("redirect",next).put("site",site).put("search",search).put("detail",detail)
+                .put("video",video).put("reason",reason).put("tried",tried);
+            write(new File(DIR,"results.ndjson"),x.toString(),true);
+        }
+    }
+    static void homepage(String url,Result r){
+        HttpsURLConnection c=null;
+        try{
+            if(!external(url))return;
+            c=(HttpsURLConnection)new URL(url).openConnection();
+            c.setInstanceFollowRedirects(false);
+            c.setConnectTimeout(3500);c.setReadTimeout(3500);
+            c.setRequestMethod("GET");
+            int code=c.getResponseCode();
+            if(code>=300&&code<400){
+                String dest=new URL(new URL(url),c.getHeaderField("Location")).toString();
+                String dst=domain(dest);
+                if(!dst.equals(r.host))r.hold(dst);
+            }else if(code>=200&&code<300)r.site=OK;
+            else if(code==404||code==410||code>=500)r.site=FAIL;
+        }catch(Exception ignored){}finally{if(c!=null)c.disconnect();}
+    }
+
+    // A decoded first VIDEO frame is required. Neither an HTTP 200 nor onPrepared is sufficient.
+    static boolean render(String uri,Map<String,String> headers)throws Exception{
+        SurfaceTexture tex=new SurfaceTexture(false);
+        Surface surface=new Surface(tex);
+        MediaPlayer p=new MediaPlayer();
+        CountDownLatch event=new CountDownLatch(1);
+        AtomicBoolean played=new AtomicBoolean(false);
+        try{
+            p.setVolume(0f,0f);
+            p.setSurface(surface);
+            p.setOnErrorListener((mp,w,e)->{event.countDown();return true;});
+            p.setOnInfoListener((mp,w,e)->{
+                if(w==MediaPlayer.MEDIA_INFO_VIDEO_RENDERING_START){
+                    played.set(true);event.countDown();
+                }
+                return false;
+            });
+            p.setOnPreparedListener(mp->{try{mp.start();}catch(RuntimeException ignored){event.countDown();}});
+            p.setDataSource(app,android.net.Uri.parse(uri),headers);
+            p.prepareAsync();
+            return event.await(17,TimeUnit.SECONDS)&&played.get();
+        }finally{
+            p.setOnPreparedListener(null);p.setOnErrorListener(null);p.setOnInfoListener(null);
+            p.release();surface.release();tex.release();
+        }
+    }
+    static String content(Object x) throws Exception{
+        if(x==null)return "";
+        if(type("MovieLoadResponse").isInstance(x)||type("LiveStreamLoadResponse").isInstance(x))
+            return str(prop(x,"DataUrl"));
+        Object parts=prop(x,"Episodes");
+        Collection<?> lists=parts instanceof Map?((Map<?,?>)parts).values():Collections.singletonList(parts);
+        for(Object group:lists)for(Object ep:list(group)){
+            String s=str(prop(ep,"Data"));if(!s.isEmpty())return s;
+        }
+        return "";
+    }
+    static String item(Object o,String name)throws Exception{
+        return str(type("SearchResponse").getMethod("get"+name).invoke(o));
+    }
+    static boolean review(Object api,Result r)throws Exception{
+        String url=str(apiProp(api,"MainUrl")), h=domain(url);
+        if(!r.host.isEmpty()&&!r.host.equals(h)){r.hold(h);return true;}
+        if(!r.pinned.isEmpty()&&!r.pinned.equals(h)){r.hold(h);return true;}
+        if(!url.isEmpty()&&!url.equals("NONE")&&h.isEmpty()){r.hold("");return true;}
+        if(!h.isEmpty())r.host=h;
+        return false;
+    }
+    static void runProvider(Object api,Result r,boolean live)throws Exception{
+        if(review(api,r))return;
+        r.reason="site";
+        if(!r.host.isEmpty())homepage(str(apiProp(api,"MainUrl")),r);
+        if(HOLD.equals(r.video))return;
+        List<Object> home=new ArrayList<>(), hits=new ArrayList<>();
+        boolean homeAnswered=false,searchAnswered=false;
+        try{
+            if(Boolean.TRUE.equals(apiProp(api,"HasMainPage"))){
+                for(Object md:list(apiProp(api,"MainPage"))){
+                    Class<?> req=type("MainPageRequest");
+                    Object request=req.getConstructor(String.class,String.class,boolean.class)
+                            .newInstance(prop(md,"Name"),prop(md,"Data"),prop(md,"HorizontalImages"));
+                    Object page=suspendCall(api,"getMainPage",new Class[]{int.class,req},1,request);
+                    homeAnswered=page!=null;
+                    for(Object row:list(prop(page,"Items")))home.addAll(list(prop(row,"List")));
+                    if(!home.isEmpty())r.site=OK;
+                    break;
+                }
+            }
+        }catch(Exception ignored){}
+        if(review(api,r))return;
+        r.reason="search";
+        String term=live?"TRT":"a";
+        if(!home.isEmpty()){
+            String title=item(home.get(0),"Name").trim();
+            if(!title.isEmpty())term=title.substring(0,Math.min(45,title.length()));
+        }
+        try{
+            Object found=suspendCall(api,"search",new Class[]{String.class,int.class},term,1);
+            searchAnswered=found!=null;
+            hits.addAll(list(prop(found,"Items")));
+            if(searchAnswered)r.search=hits.isEmpty()?FAIL:OK;
+        }catch(Exception ignored){}
+        if(review(api,r))return;
+        if(live){
+            List<Object> mix=new ArrayList<>(home);mix.addAll(hits);hits=mix;
+            // A mixed provider must actually return a live item, not a movie.
+            hits.sort(Comparator.comparingInt(x->{
+                try{return "Live".equals(String.valueOf(prop(x,"Type")))?0:1;}catch(Exception e){return 2;}
+            }));
+        }else hits.addAll(home);
+        if(hits.isEmpty()){
+            r.reason="no_result";
+            if(homeAnswered||searchAnswered||FAIL.equals(r.site))r.video=FAIL;
+            return;
+        }
+        int n=0; boolean noLinks=false, noDetails=false;
+        Set<String> seen=new HashSet<>();
+        for(Object choice:hits){
+            if(Thread.currentThread().isInterrupted())return;
+            String itemUrl=item(choice,"Url");
+            if(itemUrl.isEmpty()||!seen.add(itemUrl))continue;
+            if(++n>2)break;
+            try{
+                r.reason="detail";
+                Object loaded=suspendCall(api,"load",new Class[]{String.class},itemUrl);
+                if(review(api,r))return;
+                if(live&&loaded!=null&&!type("LiveStreamLoadResponse").isInstance(loaded)
+                    &&!"Live".equals(String.valueOf(prop(loaded,"Type")))){r.reason="no_live";continue;}
+                String token=content(loaded);
+                if(token.isEmpty()){noDetails=true;continue;}
+                r.detail=OK;r.reason="links";
+                List<Object> links=new CopyOnWriteArrayList<>();
+                Function1<Object,Unit> captions=x->Unit.INSTANCE;
+                Function1<Object,Unit> handler=x->{if(x!=null&&links.size()<6)links.add(x);return Unit.INSTANCE;};
+                suspendCall(api,"loadLinks",new Class[]{String.class,boolean.class,Function1.class,Function1.class},
+                    token,false,captions,handler);
+                if(review(api,r))return;
+                if(links.isEmpty())noLinks=true;
+                for(Object link:links){
+                    if(r.tried>=2)break;
+                    String format=String.valueOf(prop(link,"Type"));
+                    String u=str(prop(link,"Url"));
+                    if(type("utils.DrmExtractorLink").isInstance(link)||
+                       !("M3U8".equals(format)||"VIDEO".equals(format))||!external(u)){
+                        r.reason="unsupported";continue;
+                    }
+                    Map<String,String> h=new HashMap<>();
+                    for(Map.Entry<?,?> e:((Map<?,?>)prop(link,"AllHeaders")).entrySet()){
+                        String key=str(e.getKey()), value=str(e.getValue());
+                        if(("Referer".equalsIgnoreCase(key)||"User-Agent".equalsIgnoreCase(key)||
+                            "Origin".equalsIgnoreCase(key))&&value.length()<1024&&!value.contains("\r")&&!value.contains("\n"))
+                            h.put(key,value);
+                    }
+                    r.reason="video";r.tried++;
+                    if(render(u,h)){if(review(api,r))return; r.video=OK;r.reason="frame";return;}
+                }
+            }catch(Exception ignored){}
+            if(r.tried>=2)break;
+        }
+        if(noDetails&&!OK.equals(r.detail))r.detail=FAIL;
+        if(r.tried>0||noLinks||FAIL.equals(r.detail)){
+            r.video=FAIL;r.reason=r.tried>0?"video":noLinks?"links":"detail";
+        }
+    }
+
+    static void execute()throws Exception{
+        String plan;
+        try(BufferedReader b=new BufferedReader(new FileReader(new File(DIR,"plan.json")))){plan=b.readLine();}
+        JSONObject jobs=new JSONObject(plan);
+        for(int i=0;i<120&&!Boolean.TRUE.equals(prop(singleton("plugins.PluginManager"),"LoadedLocalPlugins"));i++)
+            Thread.sleep(500);
+        List<?> all=new ArrayList<>(list(prop(singleton("APIHolder"),"AllProviders")));
+        Map<String,List<Object>> providers=new HashMap<>();
+        for(Object a:all){
+            String name=new File(str(apiProp(a,"SourcePlugin"))).getName();
+            providers.computeIfAbsent(name,k->new ArrayList<>()).add(a);
+        }
+        ExecutorService pool=Executors.newFixedThreadPool(4);
+        Iterator<String> keys=jobs.keys();
+        while(keys.hasNext()){
+            String id=keys.next();
+            JSONObject spec=jobs.getJSONObject(id);
+            Result out=new Result(id,spec);
+            pool.submit(()->{
+                Thread t=new Thread(()->{
+                    try{
+                        for(Object api:providers.getOrDefault(id+".cs3",Collections.emptyList())){
+                            runProvider(api,out,spec.optBoolean("live",false));
+                            if(OK.equals(out.video)||HOLD.equals(out.video))break;
+                        }
+                    }catch(Throwable ex){if(!HOLD.equals(out.video))out.reason="api";}
+                });
+                t.setDaemon(true);
+                try{
+                    t.start();t.join(72000);
+                    if(t.isAlive()){t.interrupt();if(!HOLD.equals(out.video)){out.reason="timeout";out.video=NA;}}
+                    out.emit();
+                }catch(Exception ignored){}
+            });
+        }
+        pool.shutdown();
+        if(pool.awaitTermination(27,TimeUnit.MINUTES))
+            write(new File(DIR,"complete"),Integer.toString(jobs.length()),false);
+    }
+    @Override public void load(Context context){
+        if(!STARTED.compareAndSet(false,true))return;
+        app=context.getApplicationContext();
+        new Thread(()->{
+            try{execute();}
+            catch(Throwable e){
+                try{write(new File(DIR,"failure"),e.getClass().getSimpleName(),false);}catch(Exception ignored){}
+            }
+        },"SeyirTest").start();
+    }
+}
