@@ -1,0 +1,42 @@
+# Bakım ve hata ayıklama
+
+## Sonucu oku
+
+[Durum paneli](KATALOG.md) hem eklenti başına seçilen kaynağı hem her adayın ayrı ölçümünü listeler. [durum.json](durum.json) aynı çalışmanın sayısal çıktısıdır. [kayit.json](kayit.json) bir sonraki çalışmada kullanılan kalıcı kayıttır. Önceki sürüm, alan adı, hata sayısı ve seçili kaynak burada korunur. Bu dosyaları gereksiz yere silme.
+
+| Durum | Ne oldu? |
+|---|---|
+| Görüntü geldi | Android oynatıcı o turda bir örnekten ilk kareyi aldı. |
+| Yedek seçildi | Ana aday görüntü vermedi. İzinli bir yedek bu turdaki testten geçti. |
+| Tek hata | Yedek yok. Önceki etkin sürüm, ikinci kontrol beklenirken korunuyor. |
+| Test bekliyor / Önceki sürüm | Yeni oynatma sonucu yetersiz. Sonuç alınmadan yeni bir yedeğe geçilmez. |
+| Pasif | Kaynak depoda kapalı veya hata eşiği aşıldı. Yeniden test edilir. |
+| İncelemede | Paket bütünlüğü veya alan adı kontrolü geçilemedi. |
+
+Kırmızı bir Actions çalışmasında **denetim** ve **yayin** adımlarını ayrı incele. Test cihazı açılamazsa yayın adımı yine mevcut kataloğu korumaya ve durumu işaretlemeye çalışır. Geçerli bir dağıtım kaynağı kalmazsa önceki dosyalar değişmez. Rapor tarihi bu yüzden önemlidir.
+
+## Kurallar
+
+- `ayarlar.json` dosyasında ana eklentiler seçilir. `esleme.json` içindeki `yedekler` yalnızca aynı eklenti adının farklı dağıtımlarını eşler. İsim karşılaştırmasında harf büyüklüğü ve sondaki `Provider` eki dikkate alınmaz. Yeni bulunan adaylar `durum.json` içinde gösterilebilir, otomatik kurulmaz.
+- Bir yedek ancak güncel paket özetiyle eşleşen, o çalışmaya ait bir ilk kare sonucu varsa seçilir. Ana eklenti tekrar görüntü verirse ona dönülür. Hiçbir yedek hazır değilse aktif olan kaynak izlenmeye devam eder.
+- `pasif_esigi` varsayılan olarak 2. Aynı çalışmanın tekrarı iki hata sayılmaz. Ölçümler arasında en az dört saat aranır. On dört saatten uzun boşlukta yeni hata dizisi başlar. Yeni başarı sayacı sıfırlar. Eksik rapor, kaynak deposuna geçici erişim hatası veya desteklenmeyen video tek başına kapatma nedeni olmaz.
+- Yeterli sonuç yoksa veya geniş listede hiçbir görüntü alınamazsa toplu kapatma önlenir. Ana depo kapatması, bozuk paket ve alan adı kuralları yine uygulanır. İlk kurulumda henüz video sonucu bulunmayan, dosyası doğrulanmış ana kaynaklar bekliyor olarak görülebilir.
+- Kullanımdaki eklentinin yerine başka geliştiricinin paketi seçildiğinde ana `internalName` korunur. Yeni sürüm numarası önceki en yüksek numarayı aşmıyorsa CloudStream 4.9.1’in `-1` güncelleme değeri kullanılır. Bu durumda uygulama aynı paketi açılışlarda tekrar indirebilir. Asıl paket sürümü panelde yer alır.
+- `status=0` yalnızca daha önce listelenen kayıtlar için gönderilir. İlk listeye hiç girmeyen bir kaynağın durumu yalnızca panelde yer alabilir. Cihazda kurulu eski İnatBox ve İnatBox BC’yi elle kaldır.
+
+## Alan adı değişikliği
+
+Sağlayıcının açıkladığı ana adres ve ana sayfadaki ilk HTTP yönlendirmesi kontrol edilir. Şema HTTPS olmalı. İlk başarılı örnekte görülen alan adı sonraki tur için kaydedilir. Kimlik doğrulaması gerektiren bir hizmette ilk görülen adres bağımsız bir kimlik kanıtı sayılmaz. Paketin kendi içindeki bütün ağ istekleri bu yöntemle denetlenemez.
+
+Yeni adrese otomatik güvenilmez. `durum.json` içindeki `pin`, `host` ve `redirect` alanlarını karşılaştır. Yeni alanı bağımsız olarak doğrulamadan ekleme. Doğrulanmış bir ana alan değiştiyse `esleme.json` içindeki `onayli_alanlar` nesnesinde aday kimliğine karşılık yalnızca alan adını, küçük harfle, `www.` veya protokol olmadan belirt. Ana sayfa hâlâ başka adrese yönlendiriyorsa eklenti düzeltilene kadar bekle. İnat TV ve İnatBox için bu ayar engeli kaldırmaz.
+
+## İş akışı
+
+- Genel kullanıma açık depoda **Actions → Seyir TR → Run workflow** ile başlat. GitHub yoğunluğu işleri geciktirebilir. Herkese açık depoda 60 gün faaliyet olmazsa zamanlama devre dışı kalabilir. [GitHub zamanlama belgeleri](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
+- `denetim` geçici bir GitHub makinesinde, depoya salt okuma yetkisiyle çalışır. Kontrol aracı, sürümü sabitlenen CloudStream’in yerel eklenti arayüzünü kullanır. Ana ve yedek eklentiler ayrı turlarda çalıştırılır. Denetim için kendi telefonunu bağlama. Kimlik bilgisi veya kişisel API anahtarı ekleme.
+- Ayrı `yayin` makinesi yalnızca JSON sonuçlarını alır. Paketleri yeniden indirip doğrular. İlk ve ikinci aşama arasında paket değişirse eski ölçüm yeni dosyaya uygulanmaz. Bu makine eklentileri çalıştırmaz. `GITHUB_TOKEN` ile yalnızca ilgili depoya yazar. Yayımlama başarısızsa **Settings → Actions → General**, kurum izinleri ve dal korumasını kontrol et.
+- Sürüm sabitleri ve dosya özetleri `android/build.sh` içindedir. CloudStream veya Kotlin sürümünü değiştirdiğinde kaynağı doğrula ve API uyumluluğunu tekrar test et. Android çözümleyici hatası, sağlayıcının her cihazda bozuk olduğu anlamına gelmez.
+- Yerel kural testleri için proje kökünde `python3 -m unittest discover -s testler -v` çalıştır. Python 3.10 ve üzeri gerekir. `python3 -I guncelle.py hazirla` işlemi ağdan dosyaları doğrulayıp geçici `.seyir/` dizinine yazar. Bu dizini GitHub’a yükleme.
+- `KATALOG.md`, `plugins.json`, `durum.json` ve `kayit.json` her tur yenilenir. Aynı dalda başka bir değişiklik olursa zorla yazılmaz. Başarısız güncellemeyi en son sürümden yeniden başlat.
+
+Bir maç oynanmıyorken kanal örneği bulunamaması, bölge kısıtı, giriş ekranı ve Android medya uyumsuzluğu farklı sonuçlar üretebilir. Durum paneli ev internetinde yaşanabilecek kesintileri önceden tespit edemez.

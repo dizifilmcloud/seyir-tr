@@ -1,0 +1,120 @@
+{
+  "yedekler": {
+    "AnimeciX": {
+      "BTVault": "AnimeciX"
+    },
+    "Anizm": {
+      "UlgenCS3": "AnizmProvider"
+    },
+    "AsyaAnimeleri": {
+      "Kekik": "AsyaAnimeleri"
+    },
+    "AsyaWatch": {
+      "BTVault": "AsyaWatch"
+    },
+    "BelgeselX": {
+      "BTVault": "BelgeselX"
+    },
+    "CanliTV": {
+      "Kekik": "CanliTV"
+    },
+    "CizgiMax": {
+      "Kekik": "CizgiMax"
+    },
+    "DDizi": {
+      "BTVault": "DDizi"
+    },
+    "DMax": {
+      "BTVault": "DMax"
+    },
+    "DiziBox": {
+      "BTVault": "DiziBox"
+    },
+    "DiziGom": {
+      "BTVault": "DiziGom"
+    },
+    "DiziKorea": {
+      "Kekik": "DiziKorea"
+    },
+    "DiziMag": {
+      "BTVault": "DiziMag"
+    },
+    "DiziMom": {
+      "Kekik": "DiziMom"
+    },
+    "DiziPal": {
+      "Kekik": "DiziPal"
+    },
+    "DiziPod": {
+      "BTVault": "Dizipod"
+    },
+    "DiziYou": {
+      "BTVault": "DiziYou"
+    },
+    "Dizilla": {
+      "BTVault": "Dizilla"
+    },
+    "FilmMakinesi": {
+      "BTVault": "FilmMakinesi"
+    },
+    "FilmModu": {
+      "BTVault": "FilmModu"
+    },
+    "FullHDFilmizlesene": {
+      "Kekik": "FullHDFilmizlesene"
+    },
+    "HDFilmCehennemi": {
+      "BTVault": "HDFilmCehennemi"
+    },
+    "HDFilmDelisi": {
+      "Kekik": "HDFilmDelisi"
+    },
+    "HDFilmIzle": {
+      "UlgenCS3": "HDFilmIzleProvider"
+    },
+    "HdFilmCehennemi2": {
+      "BTVault": "HDFilmCehennemi2"
+    },
+    "JetFilmizle": {
+      "BTVault": "JetFilmizle"
+    },
+    "KultFilmler": {
+      "BTVault": "KultFilmler"
+    },
+    "RecTV": {
+      "UlgenCS3": "RecTVProvider"
+    },
+    "SelcukFlix": {
+      "Kekik": "SelcukFlix"
+    },
+    "SetFilmIzle": {
+      "Kekik": "SetFilmIzle"
+    },
+    "SezonlukDizi": {
+      "BTVault": "SezonlukDizi"
+    },
+    "SineWix": {
+      "Kekik": "Sinewix"
+    },
+    "SinemaCX": {
+      "Kekik": "SinemaCX"
+    },
+    "TLC": {
+      "BTVault": "TLC"
+    },
+    "TRasyalog": {
+      "Kekik": "TRasyalog"
+    },
+    "WebdramaTurkey2": {
+      "Kekik": "WebdramaTurkey2"
+    },
+    "WebteIzle": {
+      "Kekik": "WebteIzle"
+    },
+    "YabanciDizi": {
+      "BTVault": "YabanciDizi"
+    }
+  },
+  "onayli_alanlar": {},
+  "pasif_esigi": 2
+}
