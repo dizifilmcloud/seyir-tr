@@ -25,9 +25,10 @@ Eklenti adresi izinli depo ve sabit commit üzerinden kurulur. Dosya boyutu, ar�
 4. Rapor yalnızca kaynak bilgilerini, paket özetlerini, alan adlarını, durum kodlarını ve sayaçları kullanır. Video, çerez veya doğrudan medya bağlantısı kataloğa kaydedilmez.
 5. İkinci makine adayları yeniden denetler ve seçimi yayımlar. CloudStream’in [güncelleme kuralları](https://github.com/recloudstream/cloudstream/blob/v4.9.1/app/src/main/java/com/lagradost/cloudstream3/plugins/PluginManager.kt) geçerlidir.
 
-## Yerel çalışma sonucu
+## Yayımdan önceki yerel deneme
 
 - Android 9 emülatöründe CloudStream içinden çalışan test aracı, bu deneme için üretilen sessiz yerel videonun ilk karesini algıladı. Bu sonuç dış yayın sayısına eklenmedi.
 - ATV, DMAX, Kanal D, Show TV, Star TV, TLC ve TV8 eklentilerinden sonuç geldi. Yedi sağlayıcıda da örnek içerik bulunamadı. Video denemesi başlamadı. Ana sayfaların ayrıca tarayıcı dışından yapılan HTTPS kontrolleri 200 yanıtı verdi. Bu yanıt içerik aramasının veya yayının çalıştığını kanıtlamaz.
 - Genel koruma devrede kaldı, bu yedi ölçüm nedeniyle eklenti kapatılmadı. Diğer 104 etkin aday için bu yerel turda Android oynatma ölçümü bulunmuyor. Dosya kontrolleri hem ana hem yedek adayları kapsıyor.
-- Kullanıcının GitHub hesabında zamanlanmış çalışma yapılmadı. Durum panelinin ilk kopyasındaki sayılar yalnızca buradaki incelemeyi gösterir.
+
+GitHub’daki denetimler ayrı bir Android cihazında çalışır. Güncel sonuçlar için [durum panelini](KATALOG.md) ve [GitHub Actions kayıtlarını](https://github.com/dizifilmcloud/seyir-tr/actions/workflows/guncelle.yml) aç.

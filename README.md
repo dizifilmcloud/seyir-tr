@@ -1,43 +1,48 @@
-# Seyir TR · CloudStream
+# Seyir TR
 
-Film, dizi, canlı TV ve spor eklentilerini tek depoda toplayan kişisel GitHub projesi. [Durum panelini aç](KATALOG.md) · [Kaynak seçimi](INCELEME.md) · [Bakım ve sorun giderme](BAKIM.md)
+Türkçe film, dizi, canlı TV ve spor eklentilerini tek CloudStream deposunda topla. [Yayın durumunu kontrol et](KATALOG.md) · [Son otomatik denetimler](https://github.com/dizifilmcloud/seyir-tr/actions/workflows/guncelle.yml)
 
-| Başlangıç seçkisi | Sayı |
-|---|---:|
-| Dosyası doğrulanan ana eklenti | 73 |
-| Aynı ad için seçilen yedek aday | 38 |
-| Kaynak deposunda pasif ana eklenti | 3 |
+## CloudStream’e ekle
 
-Bu sayılar 26 Aralık 2026 tarihindeki dosya denetimini gösterir. Gerçek oynatma sonucuna **KATALOG.md → İlk kare geldi** sütunundan bak. Kurulumdan sonra panelin en üstünde kendi `repo.json` adresin görünür.
+Aşağıdaki satırı kopyala. Uygulamada **Ayarlar → Eklentiler → Depo ekle** bölümünü açıp adresi yapıştır. Ad alanı görünürse **Seyir TR** yaz.
 
-**İnatBox ve İnatBox BC’yi daha önce kurduysan CloudStream’den ayrıca kaldır.** Bu sürüm İnat Box veya İnat TV adıyla bir paket ya da APK bağlantısı sunmaz. Depodan bir kaydın çıkarılması cihazındaki eski dosyayı silmez.
+```text
+https://raw.githubusercontent.com/dizifilmcloud/seyir-tr/main/repo.json
+```
 
-## Mevcut kurulumu güncelle
+[Depo dosyasını aç](https://raw.githubusercontent.com/dizifilmcloud/seyir-tr/main/repo.json) · [Eklenti listesi](https://raw.githubusercontent.com/dizifilmcloud/seyir-tr/main/plugins.json)
 
-1. `SeyirTR-Kurulum.html` dosyasını tarayıcıda aç. Önceki Seyir TR GitHub bağlantını ilk kutuya yapıştır.
-2. **Kodu kopyala → Mevcut dosyayı güncelle** yolunu izle. `.github/workflows/guncelle.yml` içindeki eski kodun tamamını değiştir ve varsayılan dalda **Commit changes** ile kaydet. Bu yöntem sürüm 1’den 2’ye geçişte eski betik, Android aracı, testler ve proje rehberlerini kurar. Kendi kod düzenlemelerin varsa önce yedekle.
-3. **Actions → Seyir TR** çalışmasının bitmesini bekle. Aynı depo adresini kullanmaya devam edebilirsin. Otomatik eklenti güncellemelerini etkinleştir ve CloudStream’i yeniden başlat. Başka bir depodan kurulmuş kopya aynı güncellemeyi almayabilir.
+<details>
+<summary>Başka bir cihazdan QR kodla kopyala</summary>
 
-## İlk kurulum
+<img src="./seyir-tr-qr.png" alt="Seyir TR depo adresi için QR kodu" width="220" height="220">
 
-**Kolay yol** için `SeyirTR-Kurulum.html` dosyasındaki üç adımı izle. Yeni ve bu işe ayrılmış bir **Public** depo kullan. HTML, kurulum kodunu ve adresi yerel olarak hazırlar. Şifre ya da erişim anahtarı istemez. GitHub'a bağlanıp kendiliğinden yayın yapmaz.
+QR kod aynı HTTPS adresini içerir. Tarayıcıda metin açılırsa adresini kopyalayıp CloudStream’e yapıştır.
 
-**ZIP ile kurmak için** aşağıdaki adımları uygula. İki yöntemden birini seçmen yeterli.
+</details>
 
-1. ZIP’i çıkar. [Yeni GitHub deposu](https://github.com/new) oluştur. Önerilen ad `seyir-tr`. Herkese açık depo seç. Projenin README dosyası zaten var.
-2. ZIP’in **içindekileri** deponun köküne yükle. `guncelle.py`, `esleme.json`, `ayarlar.json`, `android/` ve `testler/` görünmeli. Tarayıcı gizli klasörü atladıysa **Add file → Create new file** yoluyla `.github/workflows/guncelle.yml` oluşturup paket içindeki aynı dosyayı yapıştır. ZIP’teki kısa YAML yanında kaynak dosyalarını gerektirir.
-3. **Actions → Seyir TR** bölümüne git. Gerekirse **Run workflow** ile varsayılan dalda başlat. İlk kontrol emülatör hazırlığı ve video denemeleri nedeniyle zaman alabilir.
-4. **Code → KATALOG.md** içinde **CloudStream depo adresi** bağlantısını kopyala. GitHub Pages gerekmez. ZIP’teki ilk tablo yerel bir başlangıç kaydıdır. Kişisel `repo.json` adresi ilk çalışmada üretilir.
-5. CloudStream’de **Ayarlar → Eklentiler → Depo ekle** bölümüne adresi yapıştır. Yalnızca güvendiğin eklentileri indir. Ana sayfada kaynak adına dokunarak kaynak değiştir. Sık kullandığın kaynakları uzun basarak sabitleyebilirsin.
+1. **Seyir TR** deposunu aç. Önce açıklamasında **Görüntü doğrulandı** veya **Yedek kaynaktan görüntü geldi** yazan eklentilere bak. [Durum panelindeki eklenti tablosunda](KATALOG.md#eklentiler) bu kayıtların **Video** sütununda **Geçti** yazar.
+2. İstediğin eklentilerin yanındaki indirme simgesine dokun. Ana sayfada kaynak adına dokunarak aralarında geçiş yap. Sık kullandığın kaynakları uzun basarak sabitleyebilirsin.
+3. Yedek seçimi ve yeni sürümlerin cihazına ulaşması için eklentilerin otomatik güncellenmesini etkinleştir. Aynı kaynağı birden fazla depodan indirdiysen kopyaları kontrol et.
 
-## Otomatik kontrol nasıl işler?
+## Oynatma ve yedekler
 
-GitHub Actions, varsayılan dalda Türkiye saatiyle **03.17, 09.17, 15.17 ve 21.17** için planlanmıştır. Kuyruklar gecikebilir. Eklentiler her turda site erişimi, arama, örnek içerik ve oynatma aşamalarından geçer. Durum panelindeki **Video** alanında **Geçti** yazması için Android oynatıcısının ilk görüntü karesini bildirmesi gerekir.
+GitHub Actions denetimleri Türkiye saatiyle **03.17, 09.17, 15.17 ve 21.17** için planlanır. Çalışma kuyruğunda gecikme olabilir. [Durum panelinde](KATALOG.md) denetim tarihine, seçilen kaynağa ve **Video** sütununa bak.
 
-- Ana kaynak görüntü verirse öncelik onundur. Aksi halde yalnızca o turda görüntü veren, önceden eşleştirilmiş yedek seçilebilir. Yedek, farklı bir geliştiricinin aynı adla sunduğu eklentidir. İki kataloğun birebir eşleşmesi garanti edilmez.
-- Uygun yedek yoksa iki ayrı başarısız kontrolün ardından kaynak pasif olur. Bir sonraki başarılı denemede geri açılır. Kaynak depo bir paketi kapatırsa ya da alan adı şüpheli görünürse bekleme uygulanmaz.
-- Genel test arızasında mevcut liste korunur. Sonucun neden eksik olduğunu **KATALOG.md** ve **Actions** içinde görebilirsin.
-- Değişiklikler CloudStream eklenti güncellemelerini aldığında etkili olur. O anda izlediğin video kesilirse oturumun otomatik olarak başka siteye aktarılmaz.
-- Test bir örneğin açılabildiğini gösterir. Belirli bir maç, film, bölüm veya ev bağlantısı için kesintisiz oynatma garantisi vermez. Üyelik, bölge, kullanılan ağ ve oynatıcı desteği sonucu etkileyebilir.
+| Sonuç | Ne anlama gelir? |
+|---|---|
+| Görüntü geldi | Android oynatıcı, test edilen örnekten bir görüntü karesi aldı. |
+| Yedek seçildi | Ana kaynaktan sonuç alınamadı. O turda görüntü veren, önceden eşleştirilmiş bir yedek seçildi. |
+| Tek hata | Örnek açılamadı. Denetleyici ikinci kontrolü bekliyor. |
+| Önceki sürüm | Güncel ölçüm yetersiz kaldı. Önceki kayıt korunuyor. |
+| Pasif | Kaynak depo paketi kapattı veya uygun yedek olmadan iki ayrı denetim başarısız oldu. |
+| İncelemede | Paket bütünlüğü veya alan adı değişikliği kontrol gerektiriyor. |
+| Koruma açık | Yeterli sonuç yok. Genel bir kesinti yüzünden toplu kapatma yapılmıyor. |
 
-Üçüncü taraf paketler cihazında kod çalıştırır. Paket bütünlüğü denetimi güvenlik denetiminin yerini tutmaz. Yalnızca erişim hakkın olan içerikleri kullan. Proje medya dosyası, yayın URL’si veya kurulum APK’sı dağıtmaz.
+Yedek seçimi cihaz eklentileri güncellediğinde etkili olur. Oynatılan video başka siteye taşınmaz. Aynı başlıklı her film, bölüm veya maçın erişilebilirliği ve kesintisiz oynatılması garanti edilemez. Coğrafi kısıtlamalar ve ağ bağlantısı sonucu etkileyebilir.
+
+**İnat Box ve İnat TV** için yayıncı kimliği doğrulanamadığından bu depoda ilgili paket veya APK bağlantısı yer almıyor. Eski sürümden kalan İnatBox ve İnatBox BC’yi kurduysan ayrıca kaldır.
+
+Üçüncü taraf eklentileri cihazında kod çalıştırır. Yalnızca güvendiğin eklentileri indir ve erişim hakkın olan içerikleri kullan.
+
+[Kaynak seçimi ve denetim kapsamı](INCELEME.md) · [Bakım ve sorun giderme](BAKIM.md) · [Son ölçümler](durum.json)
