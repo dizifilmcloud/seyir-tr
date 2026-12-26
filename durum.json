@@ -1,18 +1,18 @@
 {
   "surum": 2,
-  "saat": "2026-12-26T19:56:41+03:00",
-  "etkin": 73,
-  "olcum": 7,
-  "denenen": 0,
+  "saat": "2026-12-27T01:23:21+03:00",
+  "etkin": 61,
+  "olcum": 111,
+  "denenen": 36,
   "paket": 111,
-  "goruntu": 0,
+  "goruntu": 19,
   "yedek": 0,
   "pasif": 3,
-  "inceleme": 0,
-  "koruma": true,
+  "inceleme": 12,
+  "koruma": false,
   "kaynaklar": {
     "BTVault": "a449173bf36ebeb6bc8f755e19bc472ee733a00e",
-    "Kekik": "1b6cf665e8a03c4c7ee0a8d90afa4e231cba52fe",
+    "Kekik": "6179e143967d48885b38ec158f8d58381b48b900",
     "MRC": "a0dd9211b3cd5dabac877e30f957e927402233be",
     "UlgenCS3": "79bb39f54d7e14f112610b7e7420fac91e77d6d8"
   },
@@ -79,7 +79,7 @@
   "liste": [
     {
       "ad": "AnimeciX",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__AnimeciX",
       "kaynaklar": [
         {
@@ -89,15 +89,15 @@
           "version": 4,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "animecix.tv",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -107,22 +107,22 @@
           "version": 2,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "animecix.tv",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "Anizium",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "MRC__Anizium",
       "kaynaklar": [
         {
@@ -130,15 +130,15 @@
           "src": "MRC",
           "package": "verified",
           "version": 7,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "api.anizium.online",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "api.anizium.online",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -147,7 +147,7 @@
     },
     {
       "ad": "Anizm",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__Anizm",
       "kaynaklar": [
         {
@@ -156,16 +156,16 @@
           "package": "verified",
           "version": 5,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "links",
+          "host": "anizm.com.tr",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -174,23 +174,23 @@
           "package": "verified",
           "version": 19,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
+          "site": "ok",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "anizm.com.tr",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "AsyaAnimeleri",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "MRC__AsyaAnimeleri",
       "kaynaklar": [
         {
@@ -198,15 +198,15 @@
           "src": "MRC",
           "package": "verified",
           "version": 6,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "asyaanimeleri.top",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "asyaanimeleri.top",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -217,23 +217,23 @@
           "package": "verified",
           "version": 1,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "asyaanimeleri.top",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "tried": 1,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "AsyaWatch",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__AsyaWatch",
       "kaynaklar": [
         {
@@ -243,15 +243,15 @@
           "version": 8,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "asyawatch.com",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -261,22 +261,22 @@
           "version": 4,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "asyawatch.com",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "Atv",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "MRC__Atv",
       "kaynaklar": [
         {
@@ -284,16 +284,16 @@
           "src": "MRC",
           "package": "verified",
           "version": 8,
-          "pin": "",
-          "site": "unknown",
+          "pin": "atv.com.tr",
+          "site": "ok",
           "search": "fail",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "no_result",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
           "host": "atv.com.tr",
           "redirect": "",
-          "tried": 0,
-          "failed": true,
+          "tried": 1,
+          "failed": false,
           "fails": 0,
           "hold": false
         }
@@ -301,7 +301,7 @@
     },
     {
       "ad": "BelgeselX",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__BelgeselX",
       "kaynaklar": [
         {
@@ -311,15 +311,15 @@
           "version": 6,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "ok",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "detail",
+          "host": "belgeselx.com",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -329,22 +329,22 @@
           "version": 6,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "ok",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "detail",
+          "host": "belgeselx.com",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "BirAsyaDizi",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "MRC__BirAsyaDizi",
       "kaynaklar": [
         {
@@ -352,15 +352,15 @@
           "src": "MRC",
           "package": "verified",
           "version": 5,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "birasyadizi.cx",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "birasyadizi.cx",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -369,7 +369,7 @@
     },
     {
       "ad": "CizgiDizi",
-      "durum": "bekliyor",
+      "durum": "korundu",
       "secili": "MRC__CizgiDizi",
       "kaynaklar": [
         {
@@ -382,8 +382,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "cizgidizi.net",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -394,7 +394,7 @@
     },
     {
       "ad": "CizgiMax",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__CizgiMax",
       "kaynaklar": [
         {
@@ -404,15 +404,15 @@
           "version": 11,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "cizgimax.online",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -422,22 +422,22 @@
           "version": 17,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "cizgimax.online",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "CizgiVeDizi",
-      "durum": "bekliyor",
+      "durum": "korundu",
       "secili": "MRC__CizgiVeDizi",
       "kaynaklar": [
         {
@@ -450,8 +450,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "cizgivedizi.net",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -462,7 +462,7 @@
     },
     {
       "ad": "DDizi",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__DDizi",
       "kaynaklar": [
         {
@@ -471,16 +471,16 @@
           "package": "verified",
           "version": 6,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "site": "ok",
+          "search": "fail",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "ddizi.tel",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "tried": 2,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -489,23 +489,23 @@
           "package": "verified",
           "version": 3,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "ddizi.tel",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "tried": 2,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "DiziBal",
-      "durum": "bekliyor",
+      "durum": "korundu",
       "secili": "MRC__DiziBal",
       "kaynaklar": [
         {
@@ -518,8 +518,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "dizibal.org",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -530,7 +530,7 @@
     },
     {
       "ad": "DiziBol",
-      "durum": "bekliyor",
+      "durum": "korundu",
       "secili": "MRC__DiziBol",
       "kaynaklar": [
         {
@@ -543,8 +543,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "dizibol.org",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -555,7 +555,7 @@
     },
     {
       "ad": "DiziBox",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__DiziBox",
       "kaynaklar": [
         {
@@ -565,15 +565,15 @@
           "version": 21,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "dizibox.live",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -586,8 +586,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "dizibox.live",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -598,8 +598,8 @@
     },
     {
       "ad": "DiziGom",
-      "durum": "bekliyor",
-      "secili": "MRC__DiziGom",
+      "durum": "inceleme",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziGom",
@@ -610,14 +610,14 @@
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "dizigom.news",
+          "redirect": "dizigom2.biz",
           "tried": 0,
           "failed": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         },
         {
           "id": "BTVault__DiziGom",
@@ -628,20 +628,20 @@
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "dizigom.news",
+          "redirect": "dizigom2.biz",
           "tried": 0,
           "failed": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         }
       ]
     },
     {
       "ad": "DiziKorea",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__DiziKorea",
       "kaynaklar": [
         {
@@ -650,16 +650,16 @@
           "package": "verified",
           "version": 5,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
+          "site": "ok",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "dizikorea3.com",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -668,24 +668,24 @@
           "package": "verified",
           "version": 41,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
+          "site": "ok",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "dizikorea3.com",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "DiziLife",
-      "durum": "bekliyor",
-      "secili": "MRC__DiziLife",
+      "durum": "inceleme",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziLife",
@@ -696,21 +696,21 @@
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "dizi90.life",
+          "redirect": "dizi91.life",
           "tried": 0,
           "failed": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         }
       ]
     },
     {
       "ad": "Dizilla",
-      "durum": "bekliyor",
-      "secili": "MRC__Dizilla",
+      "durum": "inceleme",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__Dizilla",
@@ -721,14 +721,14 @@
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "dizilla.la",
+          "redirect": "dizilla.so",
           "tried": 0,
           "failed": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         },
         {
           "id": "BTVault__Dizilla",
@@ -739,21 +739,21 @@
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "dizilla.la",
+          "redirect": "dizilla.so",
           "tried": 0,
           "failed": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         }
       ]
     },
     {
       "ad": "DiziMag",
-      "durum": "bekliyor",
-      "secili": "MRC__DiziMag",
+      "durum": "inceleme",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziMag",
@@ -764,14 +764,14 @@
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "ddizimag3.live",
+          "redirect": "ddizimag4.live",
           "tried": 0,
           "failed": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         },
         {
           "id": "BTVault__DiziMag",
@@ -783,8 +783,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "dizimag.best",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -795,8 +795,8 @@
     },
     {
       "ad": "DiziMom",
-      "durum": "bekliyor",
-      "secili": "MRC__DiziMom",
+      "durum": "inceleme",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziMom",
@@ -807,14 +807,14 @@
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "ddizimom.net",
+          "redirect": "ddizimom.biz",
           "tried": 0,
           "failed": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         },
         {
           "id": "Kekik__DiziMom",
@@ -826,8 +826,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "dizidad.com",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -838,8 +838,8 @@
     },
     {
       "ad": "DiziPal",
-      "durum": "bekliyor",
-      "secili": "MRC__DiziPal",
+      "durum": "inceleme",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziPal",
@@ -850,39 +850,39 @@
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "dizipal2150.com",
+          "redirect": "dizipal2161.com",
           "tried": 0,
           "failed": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         },
         {
           "id": "Kekik__DiziPal",
           "src": "Kekik",
           "package": "verified",
-          "version": 138,
+          "version": 139,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "dizipal1612.com",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "DiziPal2",
-      "durum": "bekliyor",
-      "secili": "MRC__DiziPal2",
+      "durum": "inceleme",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziPal2",
@@ -893,21 +893,21 @@
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "dizipal2150.com",
+          "redirect": "dizipal2161.com",
           "tried": 0,
           "failed": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         }
       ]
     },
     {
       "ad": "DiziPalOrijinal",
-      "durum": "bekliyor",
-      "secili": "MRC__DiziPalOrijinal",
+      "durum": "inceleme",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziPalOrijinal",
@@ -918,20 +918,20 @@
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "dizipal1596.com",
+          "redirect": "dizipal1597.com",
           "tried": 0,
           "failed": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         }
       ]
     },
     {
       "ad": "DiziPod",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__DiziPod",
       "kaynaklar": [
         {
@@ -941,15 +941,15 @@
           "version": 2,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "dizipod.com",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -959,22 +959,22 @@
           "version": 4,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "dizipod.com",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "DiziYou",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__DiziYou",
       "kaynaklar": [
         {
@@ -984,15 +984,15 @@
           "version": 11,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "diziyou.love",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -1005,8 +1005,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "diziyou.one",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -1017,7 +1017,7 @@
     },
     {
       "ad": "DMax",
-      "durum": "bekliyor",
+      "durum": "korundu",
       "secili": "MRC__DMax",
       "kaynaklar": [
         {
@@ -1048,8 +1048,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "dmax.com.tr",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -1060,7 +1060,7 @@
     },
     {
       "ad": "DramaDizilerim",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__DramaDizilerim",
       "kaynaklar": [
         {
@@ -1070,22 +1070,22 @@
           "version": 5,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "dramadizilerim1.com",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "FilmEkseni",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "MRC__FilmEkseni",
       "kaynaklar": [
         {
@@ -1093,15 +1093,15 @@
           "src": "MRC",
           "package": "verified",
           "version": 7,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "filmekseni.pro",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "filmekseni.pro",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -1110,7 +1110,7 @@
     },
     {
       "ad": "FilmIzyon",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__FilmIzyon",
       "kaynaklar": [
         {
@@ -1119,23 +1119,23 @@
           "package": "verified",
           "version": 9,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "filmizyon.net",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "tried": 2,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "FilmMakinesi",
-      "durum": "bekliyor",
+      "durum": "korundu",
       "secili": "MRC__FilmMakinesi",
       "kaynaklar": [
         {
@@ -1148,8 +1148,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "filmmakinesi.to",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -1166,8 +1166,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "filmmakinesi.to",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -1178,7 +1178,7 @@
     },
     {
       "ad": "FilmModu",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__FilmModu",
       "kaynaklar": [
         {
@@ -1187,16 +1187,16 @@
           "package": "verified",
           "version": 8,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "filmmodu.cc",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "tried": 2,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -1206,22 +1206,22 @@
           "version": 10,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "filmmodu.one",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "FullHDFilmizlesene",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__FullHDFilmizlesene",
       "kaynaklar": [
         {
@@ -1231,15 +1231,15 @@
           "version": 7,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "fullhdfilmizlesene.now",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -1249,23 +1249,23 @@
           "version": 35,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "fullhdfilmizlesene.now",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "HDFilmCehennemi",
-      "durum": "bekliyor",
-      "secili": "MRC__HDFilmCehennemi",
+      "durum": "inceleme",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__HDFilmCehennemi",
@@ -1276,14 +1276,14 @@
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "hdfilmcehennemi.nl",
+          "redirect": "hdfilmcehennemi.is",
           "tried": 0,
           "failed": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         },
         {
           "id": "BTVault__HDFilmCehennemi",
@@ -1291,23 +1291,23 @@
           "package": "verified",
           "version": 3,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "fail",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "links",
+          "host": "hdfilmcehennemi.land",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "HdFilmCehennemi2",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "MRC__HdFilmCehennemi2",
       "kaynaklar": [
         {
@@ -1315,15 +1315,15 @@
           "src": "MRC",
           "package": "verified",
           "version": 6,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "hdfilmcehennemi2.biz",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "hdfilmcehennemi2.biz",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -1333,15 +1333,15 @@
           "src": "BTVault",
           "package": "verified",
           "version": 6,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "hdfilmcehennemi2.biz",
+          "site": "ok",
+          "search": "fail",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "hdfilmcehennemi2.biz",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -1350,7 +1350,7 @@
     },
     {
       "ad": "HDFilmDelisi",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__HDFilmDelisi",
       "kaynaklar": [
         {
@@ -1359,16 +1359,16 @@
           "package": "verified",
           "version": 18,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
+          "site": "ok",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "hdfilmdelisi1.com",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -1380,20 +1380,20 @@
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "hdfilmdelisi.one",
+          "redirect": "hdfilmdelisi1.com",
           "tried": 0,
           "failed": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         }
       ]
     },
     {
       "ad": "JetFilmizle",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__JetFilmizle",
       "kaynaklar": [
         {
@@ -1403,15 +1403,15 @@
           "version": 4,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "jetfilmizle.app",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -1424,8 +1424,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "jetfilmizle.app",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -1436,7 +1436,7 @@
     },
     {
       "ad": "KanalD",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__KanalD",
       "kaynaklar": [
         {
@@ -1445,23 +1445,23 @@
           "package": "verified",
           "version": 3,
           "pin": "",
-          "site": "unknown",
-          "search": "fail",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "no_result",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
           "host": "kanald.com.tr",
           "redirect": "",
-          "tried": 0,
+          "tried": 2,
           "failed": true,
-          "fails": 0,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "KultFilmler",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__KultFilmler",
       "kaynaklar": [
         {
@@ -1471,15 +1471,15 @@
           "version": 9,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "kultfilmler.net",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -1489,22 +1489,22 @@
           "version": 3,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "kultfilmler.net",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "LoveFilm",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "MRC__LoveFilm",
       "kaynaklar": [
         {
@@ -1512,15 +1512,15 @@
           "src": "MRC",
           "package": "verified",
           "version": 7,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "lovefilmizle.net",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "lovefilmizle.net",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -1529,7 +1529,7 @@
     },
     {
       "ad": "MRC-Live",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "MRC__MRC-Live",
       "kaynaklar": [
         {
@@ -1537,15 +1537,15 @@
           "src": "MRC",
           "package": "verified",
           "version": 9,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "seyirturk.net",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "seyirturk.net",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -1554,7 +1554,7 @@
     },
     {
       "ad": "MRC-Plus",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__MRC-Plus",
       "kaynaklar": [
         {
@@ -1563,23 +1563,23 @@
           "package": "verified",
           "version": 7,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "site": "ok",
+          "search": "fail",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "seyirturk.net",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "tried": 2,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "OpenAnime",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__OpenAnime",
       "kaynaklar": [
         {
@@ -1589,22 +1589,22 @@
           "version": 15,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "openani.me",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "RareFilmm",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "MRC__RareFilmm",
       "kaynaklar": [
         {
@@ -1612,15 +1612,15 @@
           "src": "MRC",
           "package": "verified",
           "version": 6,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "rarefilmm.com",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "rarefilmm.com",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -1629,7 +1629,7 @@
     },
     {
       "ad": "RecTVBC",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "MRC__RecTVBC",
       "kaynaklar": [
         {
@@ -1637,15 +1637,15 @@
           "src": "MRC",
           "package": "verified",
           "version": 7,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "m.prectv72.lol",
+          "site": "ok",
+          "search": "fail",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "m.prectv72.lol",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -1654,7 +1654,7 @@
     },
     {
       "ad": "SelcukFlix",
-      "durum": "bekliyor",
+      "durum": "korundu",
       "secili": "MRC__SelcukFlix",
       "kaynaklar": [
         {
@@ -1667,8 +1667,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "selcukflix.app",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -1682,22 +1682,22 @@
           "version": 6,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "selcukflix.app",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "SetFilmIzle",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__SetFilmIzle",
       "kaynaklar": [
         {
@@ -1706,16 +1706,16 @@
           "package": "verified",
           "version": 7,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
+          "site": "fail",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "setfilmizle.ltd",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -1724,23 +1724,23 @@
           "package": "verified",
           "version": 32,
           "pin": "",
-          "site": "unknown",
+          "site": "fail",
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "setfilmizle.ltd",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "SezonlukDizi",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__SezonlukDizi",
       "kaynaklar": [
         {
@@ -1750,15 +1750,15 @@
           "version": 8,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "sezonlukdizi.cc",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -1771,8 +1771,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "sezonlukdizi.cc",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -1783,7 +1783,7 @@
     },
     {
       "ad": "Showtv",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "MRC__Showtv",
       "kaynaklar": [
         {
@@ -1791,16 +1791,16 @@
           "src": "MRC",
           "package": "verified",
           "version": 4,
-          "pin": "",
-          "site": "unknown",
-          "search": "fail",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "no_result",
+          "pin": "showtv.com.tr",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
           "host": "showtv.com.tr",
           "redirect": "",
-          "tried": 0,
-          "failed": true,
+          "tried": 1,
+          "failed": false,
           "fails": 0,
           "hold": false
         }
@@ -1808,7 +1808,7 @@
     },
     {
       "ad": "Sinefy",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__Sinefy",
       "kaynaklar": [
         {
@@ -1818,22 +1818,22 @@
           "version": 6,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "selcukflix.app",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "SinemaCX",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "MRC__SinemaCX",
       "kaynaklar": [
         {
@@ -1841,15 +1841,15 @@
           "src": "MRC",
           "package": "verified",
           "version": 9,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "sinemacc.com",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "sinemacc.com",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -1861,15 +1861,15 @@
           "version": 26,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "sinemacc.com",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
@@ -1903,23 +1903,23 @@
           "package": "verified",
           "version": 5,
           "pin": "",
-          "site": "unknown",
+          "site": "ok",
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "ydfvfdizipanel.ru",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "Sinezy",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "MRC__Sinezy",
       "kaynaklar": [
         {
@@ -1927,15 +1927,15 @@
           "src": "MRC",
           "package": "verified",
           "version": 9,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "sinezy.si",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "sinezy.si",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -1944,7 +1944,7 @@
     },
     {
       "ad": "Startv",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "MRC__Startv",
       "kaynaklar": [
         {
@@ -1952,16 +1952,16 @@
           "src": "MRC",
           "package": "verified",
           "version": 6,
-          "pin": "",
-          "site": "unknown",
-          "search": "fail",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "no_result",
+          "pin": "startv.com.tr",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
           "host": "startv.com.tr",
           "redirect": "",
-          "tried": 0,
-          "failed": true,
+          "tried": 1,
+          "failed": false,
           "fails": 0,
           "hold": false
         }
@@ -1994,7 +1994,7 @@
     },
     {
       "ad": "TLC",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__TLC",
       "kaynaklar": [
         {
@@ -2003,16 +2003,16 @@
           "package": "verified",
           "version": 3,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "no_result",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
           "host": "tlctv.com.tr",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "tried": 2,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -2021,16 +2021,16 @@
           "package": "verified",
           "version": 2,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "tlctv.com.tr",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "tried": 2,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
@@ -2065,22 +2065,22 @@
           "version": 66,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "asyalog.co",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "Tv8",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__Tv8",
       "kaynaklar": [
         {
@@ -2089,23 +2089,23 @@
           "package": "verified",
           "version": 3,
           "pin": "",
-          "site": "unknown",
+          "site": "ok",
           "search": "fail",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "no_result",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
           "host": "tv8.com.tr",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": true,
-          "fails": 0,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "TvDiziler",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__TvDiziler",
       "kaynaklar": [
         {
@@ -2114,24 +2114,24 @@
           "package": "verified",
           "version": 7,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "links",
+          "host": "tvdiziler.tv",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "UltraFilmizle",
-      "durum": "bekliyor",
-      "secili": "MRC__UltraFilmizle",
+      "durum": "inceleme",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__UltraFilmizle",
@@ -2142,20 +2142,20 @@
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "ultraiz.net",
+          "redirect": "hdultrafilm.com",
           "tried": 0,
           "failed": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         }
       ]
     },
     {
       "ad": "WebdramaTurkey2",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__WebdramaTurkey2",
       "kaynaklar": [
         {
@@ -2165,15 +2165,15 @@
           "version": 5,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "webdramaturkey2.com",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -2183,22 +2183,22 @@
           "version": 1,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "webdramaturkey2.com",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "YabanciDizi",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "MRC__YabanciDizi",
       "kaynaklar": [
         {
@@ -2208,15 +2208,15 @@
           "version": 18,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "yabancidizi.news",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -2226,22 +2226,22 @@
           "version": 3,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "yabancidizi.news",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "YesilCamTv",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "MRC__YesilCamTv",
       "kaynaklar": [
         {
@@ -2249,15 +2249,15 @@
           "src": "MRC",
           "package": "verified",
           "version": 4,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "yesilcamtv.com.tr",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "yesilcamtv.com.tr",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -2266,7 +2266,7 @@
     },
     {
       "ad": "CanliTV",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "BTVault__CanliTV",
       "kaynaklar": [
         {
@@ -2274,15 +2274,15 @@
           "src": "BTVault",
           "package": "verified",
           "version": 6,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "iptv-org.github.io",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "iptv-org.github.io",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -2292,15 +2292,15 @@
           "src": "Kekik",
           "package": "verified",
           "version": 10,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "raw.githubusercontent.com",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "raw.githubusercontent.com",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -2309,7 +2309,7 @@
     },
     {
       "ad": "HDFilmIzle",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "BTVault__HDFilmIzle",
       "kaynaklar": [
         {
@@ -2319,15 +2319,15 @@
           "version": 4,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "hdfilmizle.live",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -2337,22 +2337,22 @@
           "version": 1,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "hdfilmizle.live",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "IzleAI",
-      "durum": "bekliyor",
+      "durum": "korundu",
       "secili": "BTVault__IzleAI",
       "kaynaklar": [
         {
@@ -2365,8 +2365,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "selcukflix.app",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -2377,7 +2377,7 @@
     },
     {
       "ad": "powerDizi",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "BTVault__powerDizi",
       "kaynaklar": [
         {
@@ -2386,23 +2386,23 @@
           "package": "verified",
           "version": 2,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "raw.githubusercontent.com",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "tried": 2,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "powerSinema",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "BTVault__powerSinema",
       "kaynaklar": [
         {
@@ -2411,23 +2411,23 @@
           "package": "verified",
           "version": 2,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "raw.githubusercontent.com",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "tried": 2,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "SporTV",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "BTVault__SporTV",
       "kaynaklar": [
         {
@@ -2436,23 +2436,23 @@
           "package": "verified",
           "version": 2,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "iptv-org.github.io",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "tried": 2,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "vavooSpor",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "BTVault__vavooSpor",
       "kaynaklar": [
         {
@@ -2460,15 +2460,15 @@
           "src": "BTVault",
           "package": "verified",
           "version": 3,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "iptv-org.github.io",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "iptv-org.github.io",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -2477,7 +2477,7 @@
     },
     {
       "ad": "WebteIzle",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "BTVault__WebteIzle",
       "kaynaklar": [
         {
@@ -2487,15 +2487,15 @@
           "version": 18,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "webteizle.info",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         },
         {
@@ -2505,22 +2505,22 @@
           "version": 21,
           "pin": "",
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "reason": "no_result",
+          "host": "webteizle.info",
           "redirect": "",
           "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "FullHDFilm",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "Kekik__FullHDFilm",
       "kaynaklar": [
         {
@@ -2528,15 +2528,15 @@
           "src": "Kekik",
           "package": "verified",
           "version": 36,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "hdfilm.us",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "hdfilm.us",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -2545,7 +2545,7 @@
     },
     {
       "ad": "RecTV",
-      "durum": "bekliyor",
+      "durum": "oynadi",
       "secili": "Kekik__RecTV",
       "kaynaklar": [
         {
@@ -2553,15 +2553,15 @@
           "src": "Kekik",
           "package": "verified",
           "version": 118,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "a.psrectv80.xyz",
+          "site": "ok",
+          "search": "fail",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "a.psrectv80.xyz",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -2571,15 +2571,15 @@
           "src": "UlgenCS3",
           "package": "verified",
           "version": 26,
-          "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "pin": "m.prectv72.lol",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "m.prectv72.lol",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "fails": 0,
           "hold": false
@@ -2588,7 +2588,7 @@
     },
     {
       "ad": "CanliSporProvider",
-      "durum": "bekliyor",
+      "durum": "uyari",
       "secili": "UlgenCS3__CanliSporProvider",
       "kaynaklar": [
         {
@@ -2597,24 +2597,24 @@
           "package": "verified",
           "version": 12,
           "pin": "",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
+          "site": "ok",
+          "search": "fail",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "m.prectv72.lol",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
-          "fails": 0,
+          "tried": 2,
+          "failed": true,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "PatronSporProvider",
-      "durum": "bekliyor",
-      "secili": "UlgenCS3__PatronSporProvider",
+      "durum": "inceleme",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "UlgenCS3__PatronSporProvider",
@@ -2625,21 +2625,21 @@
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "patronyayin35.cfd",
+          "redirect": "patronspor.ch",
           "tried": 0,
           "failed": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         }
       ]
     },
     {
       "ad": "SelcukSporIzleProvider",
-      "durum": "bekliyor",
-      "secili": "UlgenCS3__SelcukSporIzleProvider",
+      "durum": "inceleme",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "UlgenCS3__SelcukSporIzleProvider",
@@ -2650,14 +2650,14 @@
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "unknown",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "selcuksporizle4.online",
+          "redirect": "selcuksporizle5.online",
           "tried": 0,
           "failed": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         }
       ]
     }
