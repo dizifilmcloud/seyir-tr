@@ -1,0 +1,69 @@
+name: Dizi adreslerini incele
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/adres.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  adres:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - name: Kaynakları al
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Onaylı alanların durumunu ölç
+        run: |
+          python3 - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          from pathlib import Path
+          from urllib.error import HTTPError
+          from urllib.parse import urljoin, urlsplit
+          import re
+          import guncelle as app
+
+          # This job never executes a provider, follows an unknown host or publishes a change.
+          class Inspect:
+              def __init__(self, brand):
+                  self.opener=app.build_opener(app.NoRedirect())
+                  self.rows=[]
+                  self.brand=brand
+
+              def open(self, req, timeout):
+                  name=urlsplit(req.full_url).hostname
+                  try:
+                      res=self.opener.open(req, timeout=timeout)
+                  except HTTPError as exc:
+                      target=urlsplit(urljoin(req.full_url,exc.headers.get("Location","")))
+                      dest=(target.hostname or "").removeprefix("www.")
+                      safe=dest if app.allowed_host(dest) else "-"
+                      self.rows.append(f"{name} HTTP {exc.code} {safe}, root={target.path in ('','/')}, query={bool(target.query)}")
+                      raise
+                  with res:
+                      b=res.read(1050000)
+                      s=b.decode("utf-8","replace").casefold().replace("i\u0307","i")
+                      titles=[m.start() for m in re.finditer(r"<title[^>]*>[^<]*"+re.escape(self.brand),s)]
+                      tags=[s.find(x) for x in ("bölüm","dizi/","/diziler","sezon","/bolum","/dizi-")]
+                      self.rows.append(f"{name} HTTP {res.status}, bytes={len(b)}, title={titles[:4]}, brand={s.count(self.brand)}, tags={tags}")
+                      from io import BytesIO
+                      copy=BytesIO(b)
+                      copy.code=res.status
+                      return copy
+
+          def inspect(item):
+              chain,brand=item
+              client=Inspect(brand)
+              result=app.check_route(chain,brand,client)
+              print(f"{brand} / {chain[0]} / {result} — "+" · ".join(client.rows),flush=True)
+
+          _,policy,groups=app.settings(Path("."))
+          roots={u:k for k,ids in groups.items() for u in ids}
+          routes={(tuple(ch),app.BRANDS[roots[u]]) for u,ch in policy["dizi_gecisleri"].items()}
+          with ThreadPoolExecutor(3) as pool:
+              list(pool.map(inspect,sorted(routes)))
+          PY
