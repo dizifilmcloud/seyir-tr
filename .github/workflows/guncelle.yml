@@ -1,0 +1,111 @@
+name: Seyir TR
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 0,6,12,18 * * *'
+  push:
+    paths:
+      - '.github/workflows/guncelle.yml'
+      - 'guncelle.py'
+      - 'ayarlar.json'
+      - 'esleme.json'
+      - 'android/**'
+      - 'testler/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: seyir-katalog
+  cancel-in-progress: false
+
+env:
+  SEYIR_RUN: ${{ github.run_id }}-${{ github.run_attempt }}
+
+jobs:
+  denetim:
+    if: github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 54
+    steps:
+      - name: Kaynakları al
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Kuralları test et
+        run: python3 -m unittest discover -s testler -v
+      - name: Paketleri kontrol et ve test aracını derle
+        run: |
+          python3 -I guncelle.py hazirla
+          bash android/build.sh
+      - name: Android hızlandırmasını aç
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Geçici Android cihazında CloudStream ile ilk kareyi kontrol et
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d
+        env:
+          SEYIR_ENVIRONMENT: ${{ runner.environment }}
+        with:
+          api-level: 28
+          target: default
+          arch: x86_64
+          ram-size: 4096M
+          disable-animations: true
+          script: python3 -I android/run.py
+      - name: Yalnızca ölçüm dosyasını aktar
+        if: always() && !cancelled() && hashFiles('.seyir/olcum.json') != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: olcum-${{ env.SEYIR_RUN }}
+          path: .seyir/olcum.json
+          include-hidden-files: true
+          retention-days: 1
+          if-no-files-found: error
+
+  yayin:
+    needs: denetim
+    if: always() && !cancelled() && github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    steps:
+      - name: Kaynakları al
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Kuralları test et
+        run: python3 -m unittest discover -s testler -v
+      - name: Bu çalışmaya ait sonuçları al
+        id: getir
+        continue-on-error: true
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: olcum-${{ env.SEYIR_RUN }}
+          path: .seyir
+      - name: Paketleri yeniden doğrula ve kataloğu oluştur
+        id: dizin
+        run: python3 -I guncelle.py yayinla
+      - name: Kataloğu kaydet
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- repo.json plugins.json durum.json kayit.json KATALOG.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Seyir TR yayın ve yedek kontrolü'
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w 0)
+          echo "::add-mask::$auth"
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" push origin "HEAD:$GITHUB_REF"
+      - name: Eksik Android testini bildir
+        if: steps.getir.outcome != 'success' || steps.dizin.outputs.guard == 'true'
+        run: |
+          echo "::error::Yetersiz oynatma sonucu. Güncel durumu KATALOG.md dosyasından kontrol edin."
+          exit 1
