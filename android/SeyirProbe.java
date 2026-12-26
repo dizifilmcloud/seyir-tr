@@ -13,6 +13,7 @@ import java.util.concurrent.*;
 import java.util.concurrent.atomic.*;
 import javax.net.ssl.HttpsURLConnection;
 import org.json.JSONObject;
+import org.json.JSONArray;
 import kotlin.Unit;
 import kotlin.ResultKt;
 import kotlin.coroutines.*;
@@ -94,10 +95,15 @@ public final class SeyirProbe extends Plugin {
     }
     static class Result {
         final String id; final String hash; final String pinned;
+        final List<String> route=new ArrayList<>();
+        final boolean series;
         volatile String host="",next="",site=NA,search=NA,detail=NA,video=NA,reason="provider_missing";
         volatile int tried=0;
         Result(String name,JSONObject plan)throws Exception{
             id=name; hash=plan.getString("hash");pinned=plan.optString("host","");
+            series=plan.optBoolean("series",false);
+            JSONArray path=plan.optJSONArray("route");
+            if(path!=null)for(int i=0;i<path.length();i++)route.add(path.getString(i));
         }
         void hold(String h){reason="domain"; next=h;video=HOLD;}
         void emit() throws Exception {
@@ -119,7 +125,11 @@ public final class SeyirProbe extends Plugin {
             if(code>=300&&code<400){
                 String dest=new URL(new URL(url),c.getHeaderField("Location")).toString();
                 String dst=domain(dest);
-                if(!dst.equals(r.host))r.hold(dst);
+                if(!dst.equals(r.host)){
+                    // Only a forward step along this provider's checked HTTPS migration.
+                    if(!r.route.contains(r.host)||r.route.indexOf(dst)<=r.route.indexOf(r.host))
+                        r.hold(dst);
+                }
             }else if(code>=200&&code<300)r.site=OK;
             else if(code==404||code==410||code>=500)r.site=FAIL;
         }catch(Exception ignored){}finally{if(c!=null)c.disconnect();}
@@ -167,6 +177,11 @@ public final class SeyirProbe extends Plugin {
     }
     static boolean review(Object api,Result r)throws Exception{
         String url=str(apiProp(api,"MainUrl")), h=domain(url);
+        if(!r.route.isEmpty()){
+            if(!r.route.contains(h)){r.hold(h);return true;}
+            r.host=h;
+            return false;
+        }
         if(!r.host.isEmpty()&&!r.host.equals(h)){r.hold(h);return true;}
         if(!r.pinned.isEmpty()&&!r.pinned.equals(h)){r.hold(h);return true;}
         if(!url.isEmpty()&&!url.equals("NONE")&&h.isEmpty()){r.hold("");return true;}
@@ -182,31 +197,40 @@ public final class SeyirProbe extends Plugin {
         boolean homeAnswered=false,searchAnswered=false;
         try{
             if(Boolean.TRUE.equals(apiProp(api,"HasMainPage"))){
+                int sections=0;
                 for(Object md:list(apiProp(api,"MainPage"))){
-                    Class<?> req=type("MainPageRequest");
-                    Object request=req.getConstructor(String.class,String.class,boolean.class)
-                            .newInstance(prop(md,"Name"),prop(md,"Data"),prop(md,"HorizontalImages"));
-                    Object page=suspendCall(api,"getMainPage",new Class[]{int.class,req},1,request);
-                    homeAnswered=page!=null;
-                    for(Object row:list(prop(page,"Items")))home.addAll(list(prop(row,"List")));
-                    if(!home.isEmpty())r.site=OK;
-                    break;
+                    if(++sections>(r.series?3:1))break;
+                    try{
+                        Class<?> req=type("MainPageRequest");
+                        Object request=req.getConstructor(String.class,String.class,boolean.class)
+                                .newInstance(prop(md,"Name"),prop(md,"Data"),prop(md,"HorizontalImages"));
+                        Object page=suspendCall(api,"getMainPage",new Class[]{int.class,req},1,request);
+                        homeAnswered|=page!=null;
+                        for(Object row:list(prop(page,"Items")))home.addAll(list(prop(row,"List")));
+                    }catch(Exception ignored){}
+                    if(review(api,r))return;
+                    if(!home.isEmpty()){r.site=OK;break;}
                 }
             }
         }catch(Exception ignored){}
         if(review(api,r))return;
         r.reason="search";
-        String term=live?"TRT":"a";
+        String term=live?"TRT":r.series?"Aşk":"a";
         if(!home.isEmpty()){
             String title=item(home.get(0),"Name").trim();
             if(!title.isEmpty())term=title.substring(0,Math.min(45,title.length()));
         }
-        try{
-            Object found=suspendCall(api,"search",new Class[]{String.class,int.class},term,1);
-            searchAnswered=found!=null;
-            hits.addAll(list(prop(found,"Items")));
-            if(searchAnswered)r.search=hits.isEmpty()?FAIL:OK;
-        }catch(Exception ignored){}
+        String[] queries=(r.series&&home.isEmpty())?new String[]{term,"The"}:new String[]{term};
+        for(String q:queries){
+            try{
+                Object found=suspendCall(api,"search",new Class[]{String.class,int.class},q,1);
+                searchAnswered|=found!=null;
+                hits.addAll(list(prop(found,"Items")));
+                if(searchAnswered)r.search=hits.isEmpty()?FAIL:OK;
+            }catch(Exception ignored){}
+            if(review(api,r))return;
+            if(!hits.isEmpty())break;
+        }
         if(review(api,r))return;
         if(live){
             List<Object> mix=new ArrayList<>(home);mix.addAll(hits);hits=mix;
@@ -214,7 +238,15 @@ public final class SeyirProbe extends Plugin {
             hits.sort(Comparator.comparingInt(x->{
                 try{return "Live".equals(String.valueOf(prop(x,"Type")))?0:1;}catch(Exception e){return 2;}
             }));
-        }else hits.addAll(home);
+        }else{
+            hits.addAll(home);
+            if(r.series)hits.sort(Comparator.comparingInt(x->{
+                try{
+                    String kind=String.valueOf(type("SearchResponse").getMethod("getType").invoke(x));
+                    return ("TvSeries".equals(kind)||"AsianDrama".equals(kind))?0:1;
+                }catch(Exception e){return 2;}
+            }));
+        }
         if(hits.isEmpty()){
             r.reason="no_result";
             if(homeAnswered||searchAnswered||FAIL.equals(r.site))r.video=FAIL;
@@ -231,6 +263,8 @@ public final class SeyirProbe extends Plugin {
                 r.reason="detail";
                 Object loaded=suspendCall(api,"load",new Class[]{String.class},itemUrl);
                 if(review(api,r))return;
+                if(r.series&&loaded!=null&&!type("TvSeriesLoadResponse").isInstance(loaded)
+                    &&!type("AnimeLoadResponse").isInstance(loaded)){r.reason="no_result";continue;}
                 if(live&&loaded!=null&&!type("LiveStreamLoadResponse").isInstance(loaded)
                     &&!"Live".equals(String.valueOf(prop(loaded,"Type")))){r.reason="no_live";continue;}
                 String token=content(loaded);
