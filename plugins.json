@@ -177,7 +177,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "BelgeselX · MRC v6 · Son örnek açılmadı",
+    "description": "BelgeselX · MRC v6 · Görüntü doğrulandı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Documentary"
@@ -490,7 +490,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DiziBox · MRC v21 · Son örnek açılmadı",
+    "description": "DiziBox · MRC v21 · Önceki kayıt korunuyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Movie",
@@ -503,7 +503,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziGom.cs3",
-    "status": 0,
+    "status": 1,
     "version": 19,
     "apiVersion": 1,
     "name": "Dizi · DiziGom",
@@ -511,7 +511,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DiziGom · Pasif",
+    "description": "DiziGom · MRC v19 · Cihazında dene · Görüntü doğrulanmadı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries",
@@ -532,7 +532,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DiziKorea · MRC v5 · Son örnek açılmadı",
+    "description": "DiziKorea · MRC v5 · Önceki kayıt korunuyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "AsianDrama"
@@ -544,7 +544,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziLife.cs3",
-    "status": 0,
+    "status": 1,
     "version": 7,
     "apiVersion": 1,
     "name": "Dizi · DiziLife",
@@ -552,7 +552,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DiziLife · Pasif",
+    "description": "DiziLife · MRC v7 · Görüntü doğrulandı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Movie",
@@ -585,7 +585,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziMag.cs3",
-    "status": 0,
+    "status": 1,
     "version": 4,
     "apiVersion": 1,
     "name": "Dizi · DiziMag",
@@ -593,7 +593,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DiziMag · Pasif",
+    "description": "DiziMag · MRC v4 · Cihazında dene · Görüntü doğrulanmadı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries"
@@ -605,7 +605,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziMom.cs3",
-    "status": 0,
+    "status": 1,
     "version": 14,
     "apiVersion": 1,
     "name": "Dizi · DiziMom",
@@ -613,7 +613,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DiziMom · Pasif",
+    "description": "DiziMom · MRC v14 · Cihazında dene · Görüntü doğrulanmadı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Movie",
@@ -668,7 +668,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziPalOrijinal.cs3",
-    "status": 0,
+    "status": 1,
     "version": 18,
     "apiVersion": 1,
     "name": "Dizi · DiziPalOrijinal",
@@ -676,7 +676,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DiziPalOrijinal · Pasif",
+    "description": "DiziPalOrijinal · MRC v18 · Cihazında dene · Görüntü doğrulanmadı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries"
@@ -696,7 +696,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DiziPod · MRC v2 · Son örnek açılmadı",
+    "description": "DiziPod · MRC v2 · Önceki kayıt korunuyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Movie",
@@ -717,7 +717,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DiziYou · MRC v11 · Son örnek açılmadı",
+    "description": "DiziYou · MRC v11 · Önceki kayıt korunuyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries"
@@ -737,7 +737,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DramaDizilerim · MRC v5 · Son örnek açılmadı",
+    "description": "DramaDizilerim · MRC v5 · Önceki kayıt korunuyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries"
@@ -817,7 +817,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "WebdramaTurkey2 · MRC v5 · Son örnek açılmadı",
+    "description": "WebdramaTurkey2 · MRC v5 · Önceki kayıt korunuyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "AsianDrama",
@@ -840,7 +840,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "YabanciDizi · MRC v18 · Son örnek açılmadı",
+    "description": "YabanciDizi · MRC v18 · Önceki kayıt korunuyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries"
@@ -924,7 +924,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "SelcukFlix · MRC v9 · Önceki kayıt korunuyor",
+    "description": "SelcukFlix · MRC v9 · Son örnek açılmadı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Movie",
@@ -945,7 +945,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "SetFilmIzle · MRC v7 · Son örnek açılmadı",
+    "description": "SetFilmIzle · MRC v7 · Önceki kayıt korunuyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Movie",
@@ -1185,7 +1185,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/JetFilmizle.cs3",
-    "status": 1,
+    "status": 0,
     "version": 4,
     "apiVersion": 1,
     "name": "Film · JetFilmizle",
@@ -1193,7 +1193,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "JetFilmizle · MRC v4 · Son örnek açılmadı",
+    "description": "JetFilmizle · Pasif",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Movie"
