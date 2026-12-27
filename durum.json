@@ -1,14 +1,14 @@
 {
   "surum": 2,
-  "saat": "2026-12-27T14:17:05+03:00",
-  "etkin": 42,
+  "saat": "2026-12-27T16:11:00+03:00",
+  "etkin": 44,
   "olcum": 125,
   "cihaz": 4,
   "denenen": 42,
   "paket": 125,
-  "goruntu": 23,
-  "yedek": 0,
-  "pasif": 28,
+  "goruntu": 25,
+  "yedek": 1,
+  "pasif": 26,
   "inceleme": 6,
   "koruma": false,
   "kaynaklar": {
@@ -82,7 +82,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -102,7 +102,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -157,7 +157,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -177,7 +177,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -225,7 +225,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -252,7 +252,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -272,7 +272,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -431,7 +431,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -451,7 +451,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -485,8 +485,8 @@
     },
     {
       "ad": "DDizi",
-      "durum": "pasif",
-      "secili": null,
+      "durum": "yedek",
+      "secili": "BTVault__DDizi",
       "kaynaklar": [
         {
           "id": "MRC__DDizi",
@@ -513,19 +513,20 @@
           "src": "BTVault",
           "package": "verified",
           "version": 3,
-          "pin": "",
+          "pin": "ddizi.tel",
           "gecis": null,
           "site": "ok",
           "search": "ok",
           "detail": "ok",
-          "video": "fail",
-          "reason": "video",
+          "video": "ok",
+          "reason": "frame",
           "host": "ddizi.tel",
           "redirect": "",
           "tried": 2,
-          "failed": true,
+          "player": "android",
+          "failed": false,
           "trial": false,
-          "fails": 2,
+          "fails": 0,
           "hold": false
         },
         {
@@ -841,7 +842,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -1212,7 +1213,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -1515,7 +1516,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -1589,7 +1590,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -1609,7 +1610,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -1636,7 +1637,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -1656,7 +1657,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -1703,7 +1704,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -1779,7 +1780,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -1799,7 +1800,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": true
         }
       ]
@@ -1873,7 +1874,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -1900,7 +1901,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -1920,7 +1921,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -2003,7 +2004,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -2030,7 +2031,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -2113,7 +2114,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -2133,7 +2134,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -2180,7 +2181,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -2207,7 +2208,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -2227,7 +2228,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -2247,7 +2248,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -2267,7 +2268,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -2322,7 +2323,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -2370,7 +2371,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -2417,7 +2418,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -2527,7 +2528,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -2547,7 +2548,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -2594,7 +2595,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -2621,7 +2622,7 @@
           "tried": 1,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -2645,10 +2646,10 @@
           "reason": "video",
           "host": "tvdiziler.tv",
           "redirect": "",
-          "tried": 2,
+          "tried": 1,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -2665,17 +2666,17 @@
           "version": 15,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
+          "site": "fail",
+          "search": "fail",
           "detail": "unknown",
-          "video": "review",
-          "reason": "domain",
+          "video": "unknown",
+          "reason": "no_result",
           "host": "ultraiz.net",
-          "redirect": "hdultrafilm.com",
+          "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 0,
+          "fails": 1,
           "hold": true
         }
       ]
@@ -2893,7 +2894,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -2913,7 +2914,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -2967,7 +2968,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -2994,7 +2995,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -3021,7 +3022,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -3076,7 +3077,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -3096,7 +3097,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         }
       ]
@@ -3180,27 +3181,28 @@
     },
     {
       "ad": "CanliSporProvider",
-      "durum": "pasif",
-      "secili": null,
+      "durum": "oynadi",
+      "secili": "UlgenCS3__CanliSporProvider",
       "kaynaklar": [
         {
           "id": "UlgenCS3__CanliSporProvider",
           "src": "UlgenCS3",
           "package": "verified",
           "version": 12,
-          "pin": "",
+          "pin": "m.prectv72.lol",
           "gecis": null,
           "site": "ok",
           "search": "fail",
           "detail": "ok",
-          "video": "fail",
-          "reason": "video",
+          "video": "ok",
+          "reason": "frame",
           "host": "m.prectv72.lol",
           "redirect": "",
-          "tried": 2,
-          "failed": true,
+          "tried": 1,
+          "player": "android",
+          "failed": false,
           "trial": false,
-          "fails": 2,
+          "fails": 0,
           "hold": false
         }
       ]
@@ -3227,7 +3229,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": true
         }
       ]

@@ -417,24 +417,24 @@
     "fileHash": "sha256-aa39efad65c980ce9e22373e71843419f7c1f3be74ed4537c8367e55458d3850"
   },
   {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DDizi.cs3",
-    "status": 0,
-    "version": 6,
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/a449173bf36ebeb6bc8f755e19bc472ee733a00e/DDizi.cs3",
+    "status": 1,
+    "version": -1,
     "apiVersion": 1,
     "name": "Dizi · DDizi",
     "internalName": "DDizi",
     "authors": [
-      "MRC"
+      "BTcozum"
     ],
-    "description": "DDizi · Pasif",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "description": "DDizi · BTVault v3 · Yedek kaynaktan görüntü geldi",
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "tvTypes": [
       "TvSeries"
     ],
     "language": "tr",
-    "iconUrl": null,
-    "fileSize": 25842,
-    "fileHash": "sha256-dd2f251490270b5a333b5d55a5004cddd01a6d6d9002916a8f9dc87417ece90c"
+    "iconUrl": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=%size%",
+    "fileSize": 17441,
+    "fileHash": "sha256-2ce6902206c1a65193a9e8e03e773f61365cd40bf0d9ff1fe63c438466a9dfee"
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziBal.cs3",
@@ -1369,7 +1369,7 @@
   },
   {
     "url": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/79bb39f54d7e14f112610b7e7420fac91e77d6d8/CanliSporProvider.cs3",
-    "status": 0,
+    "status": 1,
     "version": 12,
     "apiVersion": 1,
     "name": "Spor · Canlı Spor",
@@ -1377,7 +1377,7 @@
     "authors": [
       "ulgenzade"
     ],
-    "description": "CanliSporProvider · Pasif",
+    "description": "CanliSporProvider · UlgenCS3 v12 · Görüntü doğrulandı",
     "repositoryUrl": "https://gitlab.com/ulgenzade/ulgencs3",
     "tvTypes": [
       "Live"

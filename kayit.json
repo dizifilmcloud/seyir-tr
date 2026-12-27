@@ -2,19 +2,19 @@
   "aday": {
     "MRC__AnimeciX": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-47049e00722f8943e130987aa6c6b97e8aad07a6c2c71be0718d9bb8038cb6bc",
       "ver": 4
     },
     "BTVault__AnimeciX": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-e71c15f2b7dffa5ca04c291083a5fc10f4d1aef6b931e557fe5322faeabc4c22",
       "ver": 2
     },
@@ -23,25 +23,25 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-520e3a53ec22734382660c5c9eb3361955014ff144b23f632e6b573c4b7c8135",
       "ver": 7
     },
     "MRC__Anizm": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-6a82647e6ca643c811c7ed61accd8e098fbcd171b59e268a8f3f21a8bcd6fb16",
       "ver": 5
     },
     "UlgenCS3__AnizmProvider": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-a033b830b5443e0208388db44a3c3978a3d102e4365e7d3749950da15658fdea",
       "ver": 19
     },
@@ -50,34 +50,34 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-bec3f4f31ab9daf127edc70d06cec57bd89e804304bdcb48679ff43c6e1a4946",
       "ver": 6
     },
     "Kekik__AsyaAnimeleri": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-a9d6c39db58cf5d3cf79506724011ea62c1f9e2cb4d5ff64eaf1297375adf948",
       "ver": 1
     },
     "MRC__AsyaWatch": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-c9559ff0dd76dad76acaf14353baaacbc8f3a196005fcf129c3beaae1bc21718",
       "ver": 8
     },
     "BTVault__AsyaWatch": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-dfca24cf63c6e1a154b38f88a81837ffd68ed84a92af2955785a170fa92e6606",
       "ver": 4
     },
@@ -86,7 +86,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-0ccc679138a9b84a1b4e89df692b9bd5c312c15c30d65eb47138eb8324ada397",
       "ver": 8
     },
@@ -95,7 +95,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-0aec6301980ca17e24849c18fc24fdc3570e19df8832b0160b0292a83a279847",
       "ver": 6
     },
@@ -104,7 +104,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-8d25520b6686038ac35391dcd4fb3b7bc76d5c49246d1a79491c9a3869a2287f",
       "ver": 6
     },
@@ -113,7 +113,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-aa39efad65c980ce9e22373e71843419f7c1f3be74ed4537c8367e55458d3850",
       "ver": 5
     },
@@ -122,25 +122,25 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-5e3cc8d4d2b383dffc8574ac9dccfcb337a56f68580abb5ccc6844177f2b36d6",
       "ver": 5
     },
     "MRC__CizgiMax": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-a2e94d93612000caa0b0bff332bbe276abc27da6979b1fb36c037c99e509ff3f",
       "ver": 11
     },
     "Kekik__CizgiMax": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-0620c4d3b2ec4a279e988fe26e93bfaae98e5d378aab21b77bebc565b6848b7e",
       "ver": 17
     },
@@ -149,7 +149,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-58da1ec14b0403a4a3314decd80418ef4ce8f052fc7188796546bd62c9d04520",
       "ver": 7
     },
@@ -158,16 +158,16 @@
       "fails": 2,
       "last": 1798356022,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-dd2f251490270b5a333b5d55a5004cddd01a6d6d9002916a8f9dc87417ece90c",
       "ver": 6
     },
     "BTVault__DDizi": {
-      "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "host": "ddizi.tel",
+      "fails": 0,
+      "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-2ce6902206c1a65193a9e8e03e773f61365cd40bf0d9ff1fe63c438466a9dfee",
       "ver": 3
     },
@@ -176,7 +176,7 @@
       "fails": 2,
       "last": 1798356022,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-ebd3f272f1de40cafa4a4374d8fcf1fbc49387c8d2c103f29d2f14a860616897",
       "ver": 24
     },
@@ -185,7 +185,7 @@
       "fails": 2,
       "last": 1798356022,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-654da0e6ce74068844fe314cefc072843379fd3d342f31abd8a2fc5a10891fa4",
       "ver": 5
     },
@@ -194,7 +194,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-b0b129cb2b3f503435bc0500a504bc3e234dec9fb36ac54f8e33805686b8f986",
       "ver": 8
     },
@@ -203,7 +203,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-a82cafede9a753e21e541cc3eb4de581e23be4eadd68fd8fd695698624629468",
       "ver": 7
     },
@@ -212,7 +212,7 @@
       "fails": 1,
       "last": 1798323801,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-1fa16b50d36f8c986c860d8be9ce2f782a421229a15bc9d5afbc8b0c1520fe15",
       "ver": 21
     },
@@ -221,7 +221,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-e65017242f4149ccd9a86ed08cdcd1095e0bb3d41916d7728d1bb8ecd9d005ad",
       "ver": 4
     },
@@ -230,7 +230,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-d303d6973d0a26160e777c14048769196de0801a229393a5c5270a75654b09cc",
       "ver": 26
     },
@@ -239,7 +239,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-e46fd16d064e43c78d6273ab117231f54213561e240adf21ab3f1ac72ad7bf70",
       "ver": 5
     },
@@ -248,7 +248,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-fa6b3cab3c95ff75fcbc23309f51e9b78bd47b7f4d2749bbf86ea27e817125ee",
       "ver": 19
     },
@@ -257,7 +257,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-39d677260274829a42662035265c5c2c712420e110c3adfcca2a657196d21415",
       "ver": 3
     },
@@ -266,7 +266,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-86c271d3a7e846e305b95c4ce83dbc5a1d4ca062848f4b6b58e110905d701236",
       "ver": 4
     },
@@ -275,7 +275,7 @@
       "fails": 1,
       "last": 1798323801,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-66667efd764b6857f0842d51a1e499108460718cd3e90c3c6d0a3fcd721029a6",
       "ver": 5
     },
@@ -284,16 +284,16 @@
       "fails": 1,
       "last": 1798323801,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-1958c66dd0c32ab436adc333504c1183322653afa048425509a7dfc4898ba0da",
       "ver": 41
     },
     "UlgenCS3__DiziKoreaProvider": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-08cef48a2178bf114105649ba83ebceadd1392f659f3d472f70f42ea87d13360",
       "ver": 7
     },
@@ -302,7 +302,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-785db4c81185fd7857970205ee7bccac1cfb5e0062927c0484c1c165861f8a5c",
       "ver": 7
     },
@@ -311,7 +311,7 @@
       "fails": 0,
       "last": 0,
       "hold": true,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-1abaca4ae989d918c3272037c532011a5db30e79e26c1a74242a827710990f42",
       "ver": 12
     },
@@ -320,7 +320,7 @@
       "fails": 0,
       "last": 0,
       "hold": true,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-9ae3262fa0c6f1f7e1d70f1b3173b4f7150dd1fbb16d5c6d66596a390518f97f",
       "ver": 18
     },
@@ -329,7 +329,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-8c6dc593cde0ead736ced3c8c7ae81d980f52d8ad426d50545a6dd46b48652ba",
       "ver": 100
     },
@@ -338,7 +338,7 @@
       "fails": 0,
       "last": 0,
       "hold": true,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-8ed8a59b5c4b586fed7c5f734d5ed7651213184b81a94baf0e1636676528bb15",
       "ver": 5
     },
@@ -347,7 +347,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-b5ab494f34515ca182521d4b6215e542661734e2dfaa5e9df0bdff56f24b542c",
       "ver": 4
     },
@@ -356,7 +356,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-eaf8d0f743189850dbe485f807fb7d36dca5242ca4a819b27cce45fae84b0781",
       "ver": 4
     },
@@ -365,7 +365,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-8cd0e8a4f0cb88e83c915909766d59a1f27ebecb4a757a2348d56942ae7e78f1",
       "ver": 14
     },
@@ -374,7 +374,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-95ca49def313d96c75ff8f8ff7882a669e74c91e14f1bdcfa347d4e36c42f3f9",
       "ver": 64
     },
@@ -383,7 +383,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-9eee3828a1a4c0bff7de744d57db384c227ca7d7ec062233af2842b00859a9d3",
       "ver": 9
     },
@@ -392,7 +392,7 @@
       "fails": 1,
       "last": 1798369453,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-b03238d4d35f29cb1fa97bb624d60c526457405c3fdc24a6ecf72d841115fb31",
       "ver": 15
     },
@@ -401,7 +401,7 @@
       "fails": 1,
       "last": 1798323801,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-363cf2c2da63ba6b8055e0cd62811b288c1408326559e22151882d98f52852e2",
       "ver": 139
     },
@@ -410,7 +410,7 @@
       "fails": 1,
       "last": 1798369453,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-7d6b98fda083099bc5ab99b64dad047a65f97782fe337ff2cbe9b0cc199f6c29",
       "ver": 27
     },
@@ -419,7 +419,7 @@
       "fails": 1,
       "last": 1798370225,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-93c42668080b27a0c6b4d03d92022fd1a3aad0c2a1411b8c1ab4e7f6a7a6b19c",
       "ver": 9
     },
@@ -428,16 +428,16 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-aca5e7619390e022eba61aab59de28fa848e3975814522c900c84ef94af28c8f",
       "ver": 18
     },
     "Kekik__DiziPalOriginal": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-faa77d3eb220830710226352ef6d5fdb0d723fa7cd9b7f006fc70c149695d84c",
       "ver": 118
     },
@@ -446,7 +446,7 @@
       "fails": 1,
       "last": 1798323801,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-7842c5a6f7506a031d5bc464e70b95e4c9bcdcf71b4f1f29d08e9f78fad80ebf",
       "ver": 2
     },
@@ -455,7 +455,7 @@
       "fails": 1,
       "last": 1798323801,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-42b2af95cae159b246cd58b92c6a0bad9c639270611f43e97107b976567f7def",
       "ver": 4
     },
@@ -464,7 +464,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-2e2eb819e257fca9de853e1a11160b6e18bbba1f3e8530bb67ab45482b918941",
       "ver": 4
     },
@@ -473,7 +473,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-15a4dd73b0637f71c1fcc46f90bf6a989fed39f937147f72a1bd2d890b15076c",
       "ver": 1
     },
@@ -482,7 +482,7 @@
       "fails": 1,
       "last": 1798323801,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-5a534dcbc68874666283093c0ccf028921eb5946edf55ddb6a64de5d60ac57a5",
       "ver": 11
     },
@@ -491,7 +491,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-f0f2ed4b090c48cb84bc78a7a5653e2ee843bc04119559291406cfe9d52782e4",
       "ver": 9
     },
@@ -500,7 +500,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-5259d2d3443e93a0639c0407fc91c20f71cbad757408acaf31b4faf5ee8bab5b",
       "ver": 26
     },
@@ -509,7 +509,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-befafe163dfa9479500ea7443f4b02f869df726d963184007b70de61a08e2bfa",
       "ver": 5
     },
@@ -518,7 +518,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-164cc7cb7777404f2f416fac912aa0189f40494848044bddf653ba4f6b2f1f84",
       "ver": 3
     },
@@ -527,7 +527,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-426fa59c00a613af7032d4b4848d9d08c07ab2597050e4963e4216e8625b6426",
       "ver": 2
     },
@@ -536,7 +536,7 @@
       "fails": 1,
       "last": 1798323801,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-74e7bb2bee9264146229188bb5e8f89f68d32be9acd8e9fb0e51ab123a7b9bbd",
       "ver": 5
     },
@@ -545,16 +545,16 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-7b77f7461a894e368fc95e04c3f9f9688678b11f447faaac96f77f0f84891fae",
       "ver": 7
     },
     "MRC__FilmIzyon": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-6b9ecd621c0891a0d8830ade3aa4d85dcbba83f137bfd3a7b4906373acd0c2ec",
       "ver": 9
     },
@@ -563,7 +563,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-f46ed5557b7bea1d6e8841f94b615d144f47892276323ef3f6ce6d34d12a2235",
       "ver": 8
     },
@@ -572,43 +572,43 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-6d18ea79e240e902837c76fa17dbb309f64fd01a08e13382ca870ba6d16c7a28",
       "ver": 3
     },
     "MRC__FilmModu": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-5543ec9621a45c277463acfd0b808d7d9a2b686a5e50ff02e468982ec3851d7b",
       "ver": 8
     },
     "BTVault__FilmModu": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-83b2809ba3d7a6b21fa779302305494b0d8248013235f711570b1a6ad9253490",
       "ver": 10
     },
     "MRC__FullHDFilmizlesene": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-12a0896baa2decb332a0e66f3b011005708fdc2606263a6aeedb4f0b929cd47c",
       "ver": 7
     },
     "Kekik__FullHDFilmizlesene": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-45f64573ddab3b6a2bd2df899dc095a82a6d3ccf3c3bc10e619ba8466fee7e5b",
       "ver": 35
     },
@@ -617,16 +617,16 @@
       "fails": 0,
       "last": 0,
       "hold": true,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-2085640724a594024e6edc0bd325a464c47c8123db48d7c59a642cd89ccdd3d5",
       "ver": 11
     },
     "BTVault__HDFilmCehennemi": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-37b155cf61b8850a5596d5cb6c0a7c9535ce6d431e98980212840068d5e7c1af",
       "ver": 3
     },
@@ -635,7 +635,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-7ff77750b27ea0706bd5ac3d8f193cb07ac3c0ee7736482b241ebc7eace77d51",
       "ver": 6
     },
@@ -644,25 +644,25 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-353d86c4467f1b21d72b87e2d2ba0699ba628ff7b94aa05cb337d2561268d104",
       "ver": 6
     },
     "MRC__HDFilmDelisi": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-c7126ad1b82bc37f863072535904fcaed63c419510575c1299546164d78cffdb",
       "ver": 18
     },
     "Kekik__HDFilmDelisi": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": true,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-20329159ede070b4f6535bb501c5d4276262247574f27ef9740cdf2ab7175a95",
       "ver": 1
     },
@@ -671,7 +671,7 @@
       "fails": 1,
       "last": 1798323801,
       "hold": true,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-c2984def237aeb1c1243a3b0dc3427dbf21a46fec685f626917f2cd2b5830615",
       "ver": 4
     },
@@ -680,34 +680,34 @@
       "fails": 0,
       "last": 0,
       "hold": true,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-9e4af239204f618848d7fe281af06a7359a42531e1527bce3e7c743cba0630c0",
       "ver": 23
     },
     "MRC__KanalD": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-eb9a6c0209c9d4cafb6aec8f6167ee0ba547e03de5f22de5736034525960b8f1",
       "ver": 3
     },
     "MRC__KultFilmler": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-a727fb98ec4c6d3ba90cac1ed94d1face5fc1a65c81dd4c12071ad4386fc96c4",
       "ver": 9
     },
     "BTVault__KultFilmler": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-c283265bdcbe3a82fc0ddc6193a17f5b272dbe74ef35e6b109ef99911e955c79",
       "ver": 3
     },
@@ -716,7 +716,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-9b71369be8847f919efbd77b4d8cb6981a0d8db4c76be48655e06dea627c8a52",
       "ver": 7
     },
@@ -725,25 +725,25 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-764071d3aa827f4dc03d6495453ea51c29abaf8ec77a9a831b64dad281720079",
       "ver": 9
     },
     "MRC__MRC-Plus": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-ecdbee2cbcc53519fb390e7b6120d43712accd0a8b0ea5388110ae2b0301a6af",
       "ver": 7
     },
     "MRC__OpenAnime": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-3e171b47b658691d87d4fb36f0f18ab4011f01124f6edb2aa323e5d505ef0bd0",
       "ver": 15
     },
@@ -752,7 +752,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-e0656a7481d9777158b155f4078e34e5c24766545e55ad790ebb33bbe833bba7",
       "ver": 6
     },
@@ -761,25 +761,25 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-44a7bf5726e9b48768060319e43183fcc3fbd33670efb7d56e00a8e149755eff",
       "ver": 7
     },
     "MRC__SelcukFlix": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-8f4ad8a199dc7e7d09c2e1ad56a346f768723a619aad3f00b965006a59d533da",
       "ver": 9
     },
     "Kekik__SelcukFlix": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-e6dfc007606bdd3aa65089b55665a0e22b092b7f105a344fd2aba031abda594b",
       "ver": 6
     },
@@ -788,52 +788,52 @@
       "fails": 1,
       "last": 1798323801,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-66f99a80e06463dd87f7575ea3e4338aca8540ebb45ab9f416756ff56c267e20",
       "ver": 7
     },
     "Kekik__SetFilmIzle": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-23ec018dc44326b4fee742e2499ba8d42b4c0cac301e31f392b623499ba0a18a",
       "ver": 32
     },
     "MRC__SezonlukDizi": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-c8d7c37001525ccb7e87178f1f95aea69f0f1aba5522110e7fee2849acecfce7",
       "ver": 8
     },
     "BTVault__SezonlukDizi": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-e4e8f7b7041bc0bf303984bd36beed385c54837b9d6973c52f5766592a5b8337",
       "ver": 3
     },
     "Kekik__SezonlukDizi": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-d20e1936290d33d0aa1ea07a262b371bcfcd866e56363cc2dcf1c1abd60eb91a",
       "ver": 9
     },
     "UlgenCS3__SezonlukDiziProvider": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-8ce996e877a777a9e38eddf5df3d0aa6ecbf7e41de101d8bf3677366be773070",
       "ver": 5
     },
@@ -842,16 +842,16 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-2d6d2c3b91cc9a12e43decf459d91632269041f955ebc07d002269896402ffb6",
       "ver": 4
     },
     "MRC__Sinefy": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-86b71e60d2e529167f05d891cf7131b3b900fa8437c43e829e07e62f22b049e1",
       "ver": 6
     },
@@ -860,16 +860,16 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-87eef17ad1e68293cb8f837480d2c00bec314a2e1a16257458e7bf0a18e6b98b",
       "ver": 9
     },
     "Kekik__SinemaCX": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-f3cbca05555b5f02609b6c7c928d87402acca77df3081ca27f2b31a95c9b01bf",
       "ver": 26
     },
@@ -878,16 +878,16 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": null,
       "ver": null
     },
     "Kekik__Sinewix": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-83ed3793c81af8134bcec0c64be06a426165fda459e8d91db8fd0505e37a3696",
       "ver": 5
     },
@@ -896,7 +896,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-ef69e24a337216f6df78536c6b2dcebb13ea3c24cf867b43b70dba4b194658bc",
       "ver": 9
     },
@@ -905,7 +905,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-b35db70e53115665f037a6b69eac7bffaf8a174a9bd04edc7bc8530b2354acfe",
       "ver": 6
     },
@@ -914,25 +914,25 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": null,
       "ver": null
     },
     "MRC__TLC": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-ba22fe351be0a4d475c9268b36e506c602023ef5db973c1d2dcca9442c6c99c0",
       "ver": 3
     },
     "BTVault__TLC": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-71fe7111b8e587c71ee0c2d0c0059e294f95e80726dd660ca90e28d7fe93216c",
       "ver": 2
     },
@@ -941,43 +941,43 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": null,
       "ver": null
     },
     "Kekik__TRasyalog": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-f12369ff3781065c903933908ea07d43d2d1d6bcaf471eaac941656b9e0866e5",
       "ver": 66
     },
     "MRC__Tv8": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-b4dec70bd5efd61480b76d2bbce6141bf7a780e735cd79a445d1e33f16df40a8",
       "ver": 3
     },
     "MRC__TvDiziler": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-478bac108720bf51aa4c976023973c72b2518f3433f073059fff05065f30f6fb",
       "ver": 7
     },
     "MRC__UltraFilmizle": {
       "host": "",
-      "fails": 0,
-      "last": 0,
+      "fails": 1,
+      "last": 1798377060,
       "hold": true,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-d54232ff4ec08f5692641b13d8ab958f41d62200ca20466b8ea1421e4a0928b3",
       "ver": 15
     },
@@ -986,7 +986,7 @@
       "fails": 1,
       "last": 1798323801,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-11ec85f4fe81e6ebc66ee9f5d82eeab70c5e94c695e388f33ad30f6806afea6f",
       "ver": 5
     },
@@ -995,7 +995,7 @@
       "fails": 1,
       "last": 1798323801,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-ce827d142fd809a36c5e0e0d6db6fa928e8e0e30d90f2cd9042359e2a0b245fb",
       "ver": 1
     },
@@ -1004,7 +1004,7 @@
       "fails": 1,
       "last": 1798323801,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-68c8126424954f199fc6697d3af5fa66dde52dd26fedbe7e2120dbe3809dda43",
       "ver": 18
     },
@@ -1013,7 +1013,7 @@
       "fails": 1,
       "last": 1798323801,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-4ac265a37fd2931ba18919137d87c4b2f813da600239881c688d0d2a5b45499f",
       "ver": 3
     },
@@ -1022,7 +1022,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-7b95c1be1d7585a7ce0bdd12fa9d3e41c1a0b8f2fe6ef87a1ad6feb0f674286d",
       "ver": 1
     },
@@ -1031,7 +1031,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-98b4b1d62c53e005a03b0834900262db0f2fb0c497d088305b185dd5cc69eeb9",
       "ver": 4
     },
@@ -1040,7 +1040,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-0d95ea6ae4ccc97a711998bc523c7d25e3ffa673abdc4554b86d6228ff7764c1",
       "ver": 6
     },
@@ -1049,25 +1049,25 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-d4e8de61fd99275ecda7a2c1a53da5b1643cfa42e8f6bba0c32383b722de14db",
       "ver": 10
     },
     "BTVault__HDFilmIzle": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-b8af344f03ea6688e6d6306aa64ae0399a5cf3659a076ae0a84be6414e3e305c",
       "ver": 4
     },
     "UlgenCS3__HDFilmIzleProvider": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-9701f781fbd0c117a58cb7c309393353fed619468289487971072a99144560df",
       "ver": 1
     },
@@ -1076,34 +1076,34 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-94d07fc94653f9634d92cbd519de941c4123104f01fa4c06d2955eb4ae6cf61d",
       "ver": 8
     },
     "BTVault__powerDizi": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-dc34fa43d45e5ac7cc24c009b259c72b516be8bb71a16130c973c4b3de3baabc",
       "ver": 2
     },
     "BTVault__powerSinema": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-16b701845ccb5ae87a19bb75b77f243318e487d17322e2f7ed36d977b5e62c9d",
       "ver": 2
     },
     "BTVault__SporTV": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-c18a5b7cdc05e67eaaa312e6bbb63ba9ced6eb329f1554960b7b64b6184f999b",
       "ver": 2
     },
@@ -1112,25 +1112,25 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-3ac42de28edf9d6c53b9ddb81d27b418be04ba2eee1e9f14a978076e7c3cd20e",
       "ver": 3
     },
     "BTVault__WebteIzle": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-c2c9799ede3d741d6d088b6881008d6f6fa6d1ee7cde2938ea3b78a77b10b84f",
       "ver": 18
     },
     "Kekik__WebteIzle": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-c014c951be6263c0eea12449fa1ebf5b0cbd309bf7359afff7dc4f9720540d63",
       "ver": 21
     },
@@ -1139,7 +1139,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-83de6f5e436bc671aef7925683ffa870a8f8264513d032e23e64b2d0d59515a4",
       "ver": 36
     },
@@ -1148,7 +1148,7 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-a2214ae0f06c69a2bea97febf98a058e75fd5437161a8716d9f3f69496dea751",
       "ver": 118
     },
@@ -1157,25 +1157,25 @@
       "fails": 0,
       "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-fc980914c6e684d2bdc85354e2e8d4dc3a3242aa153408eccc516e986b0ab35f",
       "ver": 26
     },
     "UlgenCS3__CanliSporProvider": {
-      "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "host": "m.prectv72.lol",
+      "fails": 0,
+      "last": 0,
       "hold": false,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-f71d2575659f8b60cd4ecc14ce2cad435142b02757344d0f46855ba235a926e6",
       "ver": 12
     },
     "UlgenCS3__PatronSporProvider": {
       "host": "",
-      "fails": 2,
-      "last": 1798356022,
+      "fails": 3,
+      "last": 1798377060,
       "hold": true,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-58d17a2afdaf9ece5fc19a62748e0cde457d76c54dadf6ca0afab10c661e6442",
       "ver": 2
     },
@@ -1184,7 +1184,7 @@
       "fails": 0,
       "last": 0,
       "hold": true,
-      "run": "52099288880-1",
+      "run": "52112434135-1",
       "hash": "sha256-e53bcf3454b81e2b30daa84fa1699846dd600c2743798e9dde32da189be987ef",
       "ver": 1
     }
@@ -1290,12 +1290,12 @@
       "trial": false
     },
     "DDizi": {
-      "id": "MRC__DDizi",
-      "ver": 6,
-      "hash": "sha256-dd2f251490270b5a333b5d55a5004cddd01a6d6d9002916a8f9dc87417ece90c",
+      "id": "BTVault__DDizi",
+      "ver": 3,
+      "hash": "sha256-2ce6902206c1a65193a9e8e03e773f61365cd40bf0d9ff1fe63c438466a9dfee",
       "high": 6,
-      "forced": false,
-      "off": true,
+      "forced": true,
+      "off": false,
       "trial": false
     },
     "DiziBal": {
@@ -1844,7 +1844,7 @@
       "hash": "sha256-f71d2575659f8b60cd4ecc14ce2cad435142b02757344d0f46855ba235a926e6",
       "high": 12,
       "forced": false,
-      "off": true,
+      "off": false,
       "trial": false
     },
     "PatronSporProvider": {
