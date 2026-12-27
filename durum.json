@@ -1,23 +1,27 @@
 {
   "surum": 2,
-  "saat": "2026-12-27T04:26:45+03:00",
-  "etkin": 65,
-  "olcum": 88,
-  "cihaz": 3,
-  "denenen": 32,
-  "paket": 88,
-  "goruntu": 19,
-  "yedek": 1,
-  "pasif": 3,
-  "inceleme": 8,
+  "saat": "2026-12-27T10:20:22+03:00",
+  "etkin": 38,
+  "olcum": 122,
+  "cihaz": 1,
+  "denenen": 45,
+  "paket": 122,
+  "goruntu": 21,
+  "yedek": 0,
+  "pasif": 29,
+  "inceleme": 9,
   "koruma": false,
   "kaynaklar": {
-    "BTVault": null,
+    "BTVault": "a449173bf36ebeb6bc8f755e19bc472ee733a00e",
     "Kekik": "6179e143967d48885b38ec158f8d58381b48b900",
     "MRC": "a0dd9211b3cd5dabac877e30f957e927402233be",
     "UlgenCS3": "79bb39f54d7e14f112610b7e7420fac91e77d6d8"
   },
   "adaylar": {
+    "BTVault": [
+      "XPrime",
+      "YouTube"
+    ],
     "Kekik": [
       "AnimeciX",
       "BelgeselX",
@@ -58,8 +62,8 @@
   "liste": [
     {
       "ad": "AnimeciX",
-      "durum": "uyari",
-      "secili": "MRC__AnimeciX",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__AnimeciX",
@@ -78,34 +82,34 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
           "id": "BTVault__AnimeciX",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 2,
           "pin": "",
           "gecis": null,
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "no_result",
+          "host": "animecix.tv",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
     },
     {
       "ad": "Anizium",
-      "durum": "oynadi",
+      "durum": "uyari",
       "secili": "MRC__Anizium",
       "kaynaklar": [
         {
@@ -118,22 +122,22 @@
           "site": "ok",
           "search": "ok",
           "detail": "ok",
-          "video": "ok",
-          "reason": "frame",
+          "video": "unknown",
+          "reason": "links",
           "host": "api.anizium.online",
           "redirect": "",
-          "tried": 1,
-          "failed": false,
+          "tried": 0,
+          "failed": true,
           "trial": false,
-          "fails": 0,
+          "fails": 1,
           "hold": false
         }
       ]
     },
     {
       "ad": "Anizm",
-      "durum": "uyari",
-      "secili": "MRC__Anizm",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__Anizm",
@@ -145,14 +149,14 @@
           "site": "ok",
           "search": "ok",
           "detail": "ok",
-          "video": "unknown",
-          "reason": "links",
+          "video": "fail",
+          "reason": "video",
           "host": "anizm.com.tr",
           "redirect": "",
-          "tried": 0,
+          "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
@@ -172,7 +176,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -219,15 +223,15 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
     },
     {
       "ad": "AsyaWatch",
-      "durum": "uyari",
-      "secili": "MRC__AsyaWatch",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__AsyaWatch",
@@ -246,27 +250,27 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
           "id": "BTVault__AsyaWatch",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 4,
           "pin": "",
           "gecis": null,
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "no_result",
+          "host": "asyawatch.com",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -326,18 +330,18 @@
         {
           "id": "BTVault__BelgeselX",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 6,
           "pin": "belgeselx.com",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "belgeselx.com",
           "redirect": "",
-          "tried": 0,
+          "tried": 2,
           "failed": false,
           "trial": false,
           "fails": 0,
@@ -401,8 +405,8 @@
     },
     {
       "ad": "CizgiMax",
-      "durum": "uyari",
-      "secili": "MRC__CizgiMax",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__CizgiMax",
@@ -421,7 +425,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
@@ -441,7 +445,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -454,16 +458,16 @@
         {
           "id": "MRC__CizgiVeDizi",
           "src": "MRC",
-          "package": "network",
+          "package": "verified",
           "version": 7,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "fail",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "unsupported",
+          "host": "cizgivedizi.net",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -475,8 +479,8 @@
     },
     {
       "ad": "DDizi",
-      "durum": "uyari",
-      "secili": "MRC__DDizi",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DDizi",
@@ -495,27 +499,27 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
           "id": "BTVault__DDizi",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 3,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "ddizi.tel",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
+          "tried": 2,
+          "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
@@ -535,7 +539,7 @@
           "tried": 1,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
@@ -555,7 +559,7 @@
           "tried": 1,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -642,7 +646,7 @@
         {
           "id": "BTVault__DiziBox",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 4,
           "pin": "",
           "gecis": null,
@@ -650,8 +654,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "no_result",
+          "host": "dizibox.live",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -703,46 +707,46 @@
     },
     {
       "ad": "DiziGom",
-      "durum": "korundu",
+      "durum": "oynadi",
       "secili": "MRC__DiziGom",
       "kaynaklar": [
         {
           "id": "MRC__DiziGom",
           "src": "MRC",
-          "package": "network",
+          "package": "verified",
           "version": 19,
-          "pin": "",
+          "pin": "dizigom.news",
           "gecis": "ok",
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "dizigom.news",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
-          "trial": false,
-          "fails": 1,
+          "trial": true,
+          "fails": 0,
           "hold": false
         },
         {
           "id": "BTVault__DiziGom",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 3,
           "pin": "",
           "gecis": "ok",
-          "site": "unknown",
-          "search": "unknown",
+          "site": "ok",
+          "search": "ok",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "no_result",
+          "host": "dizigom.news",
           "redirect": "",
           "tried": 0,
           "failed": false,
-          "trial": false,
+          "trial": true,
           "fails": 0,
           "hold": false
         },
@@ -830,7 +834,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -951,8 +955,8 @@
     },
     {
       "ad": "DiziMag",
-      "durum": "cihaz",
-      "secili": "MRC__DiziMag",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziMag",
@@ -971,13 +975,13 @@
           "tried": 2,
           "failed": true,
           "trial": true,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
           "id": "BTVault__DiziMag",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 4,
           "pin": "",
           "gecis": null,
@@ -985,8 +989,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "no_result",
+          "host": "dizimag.best",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -1096,17 +1100,17 @@
           "pin": "",
           "gecis": null,
           "site": "unknown",
-          "search": "fail",
+          "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "no_result",
+          "video": "review",
+          "reason": "domain",
           "host": "dizipal1612.com",
-          "redirect": "",
+          "redirect": "dizipal1613.com",
           "tried": 0,
           "failed": false,
           "trial": false,
           "fails": 1,
-          "hold": false
+          "hold": true
         },
         {
           "id": "UlgenCS3__DiziPalProvider",
@@ -1159,28 +1163,28 @@
     },
     {
       "ad": "DiziPalOrijinal",
-      "durum": "cihaz",
-      "secili": "MRC__DiziPalOrijinal",
+      "durum": "inceleme",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziPalOrijinal",
           "src": "MRC",
-          "package": "verified",
+          "package": "domain",
           "version": 18,
           "pin": "",
-          "gecis": "limited",
+          "gecis": "domain",
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "no_result",
-          "host": "dizipal1596.com",
+          "video": "review",
+          "reason": "domain",
+          "host": "",
           "redirect": "",
           "tried": 0,
           "failed": false,
-          "trial": true,
+          "trial": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         },
         {
           "id": "Kekik__DiziPalOriginal",
@@ -1199,7 +1203,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -1232,16 +1236,16 @@
         {
           "id": "BTVault__Dizipod",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 4,
           "pin": "",
           "gecis": null,
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "no_result",
+          "host": "dizipod.com",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -1319,7 +1323,7 @@
         {
           "id": "BTVault__DiziYou",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 9,
           "pin": "",
           "gecis": null,
@@ -1327,8 +1331,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "no_result",
+          "host": "diziyou.one",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -1339,16 +1343,16 @@
         {
           "id": "Kekik__DiziYou",
           "src": "Kekik",
-          "package": "network",
+          "package": "verified",
           "version": 26,
           "pin": "",
           "gecis": null,
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "no_result",
+          "host": "diziyou.one",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -1406,7 +1410,7 @@
         {
           "id": "BTVault__DMax",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 2,
           "pin": "",
           "gecis": null,
@@ -1414,8 +1418,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "no_result",
+          "host": "dmax.com.tr",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -1481,8 +1485,8 @@
     },
     {
       "ad": "FilmIzyon",
-      "durum": "uyari",
-      "secili": "MRC__FilmIzyon",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__FilmIzyon",
@@ -1501,7 +1505,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -1534,7 +1538,7 @@
         {
           "id": "BTVault__FilmMakinesi",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 3,
           "pin": "",
           "gecis": null,
@@ -1542,8 +1546,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "no_result",
+          "host": "filmmakinesi.to",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -1555,8 +1559,8 @@
     },
     {
       "ad": "FilmModu",
-      "durum": "uyari",
-      "secili": "MRC__FilmModu",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__FilmModu",
@@ -1575,54 +1579,54 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
           "id": "BTVault__FilmModu",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 10,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "ok",
+          "detail": "fail",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "detail",
+          "host": "filmmodu.one",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
     },
     {
       "ad": "FullHDFilmizlesene",
-      "durum": "korundu",
-      "secili": "MRC__FullHDFilmizlesene",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__FullHDFilmizlesene",
           "src": "MRC",
-          "package": "network",
+          "package": "verified",
           "version": 7,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "fullhdfilmizlesene.now",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
+          "tried": 2,
+          "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
@@ -1635,14 +1639,14 @@
           "site": "ok",
           "search": "ok",
           "detail": "ok",
-          "video": "unknown",
-          "reason": "links",
+          "video": "fail",
+          "reason": "video",
           "host": "fullhdfilmizlesene.now",
           "redirect": "",
-          "tried": 0,
+          "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -1655,17 +1659,17 @@
         {
           "id": "MRC__HDFilmCehennemi",
           "src": "MRC",
-          "package": "network",
+          "package": "verified",
           "version": 11,
           "pin": "",
           "gecis": null,
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "network",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "hdfilmcehennemi.nl",
+          "redirect": "hdfilmcehennemi.is",
           "tried": 0,
           "failed": false,
           "trial": false,
@@ -1675,21 +1679,21 @@
         {
           "id": "BTVault__HDFilmCehennemi",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 3,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "fail",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "links",
+          "host": "hdfilmcehennemi.land",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -1722,18 +1726,18 @@
         {
           "id": "BTVault__HDFilmCehennemi2",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 6,
           "pin": "hdfilmcehennemi2.biz",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "site": "ok",
+          "search": "fail",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "hdfilmcehennemi2.biz",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "trial": false,
           "fails": 0,
@@ -1743,8 +1747,8 @@
     },
     {
       "ad": "HDFilmDelisi",
-      "durum": "uyari",
-      "secili": "MRC__HDFilmDelisi",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__HDFilmDelisi",
@@ -1763,7 +1767,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
@@ -1783,7 +1787,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": true
         }
       ]
@@ -1816,17 +1820,17 @@
         {
           "id": "BTVault__JetFilmizle",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 23,
           "pin": "",
           "gecis": null,
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "network",
-          "host": "",
-          "redirect": "",
+          "video": "review",
+          "reason": "domain",
+          "host": "jetfilmizle.app",
+          "redirect": "jetfilmizle.uk",
           "tried": 0,
           "failed": false,
           "trial": false,
@@ -1837,8 +1841,8 @@
     },
     {
       "ad": "KanalD",
-      "durum": "uyari",
-      "secili": "MRC__KanalD",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__KanalD",
@@ -1857,15 +1861,15 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
     },
     {
       "ad": "KultFilmler",
-      "durum": "uyari",
-      "secili": "MRC__KultFilmler",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__KultFilmler",
@@ -1884,27 +1888,27 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
           "id": "BTVault__KultFilmler",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 3,
           "pin": "",
           "gecis": null,
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "no_result",
+          "host": "kultfilmler.net",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -1965,35 +1969,35 @@
     },
     {
       "ad": "MRC-Plus",
-      "durum": "korundu",
-      "secili": "MRC__MRC-Plus",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__MRC-Plus",
           "src": "MRC",
-          "package": "network",
+          "package": "verified",
           "version": 7,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "fail",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "links",
+          "host": "seyirturk.net",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
     },
     {
       "ad": "OpenAnime",
-      "durum": "uyari",
-      "secili": "MRC__OpenAnime",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__OpenAnime",
@@ -2012,7 +2016,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -2036,7 +2040,7 @@
           "reason": "frame",
           "host": "rarefilmm.com",
           "redirect": "",
-          "tried": 1,
+          "tried": 2,
           "failed": false,
           "trial": false,
           "fails": 0,
@@ -2073,8 +2077,8 @@
     },
     {
       "ad": "SelcukFlix",
-      "durum": "uyari",
-      "secili": "MRC__SelcukFlix",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__SelcukFlix",
@@ -2093,7 +2097,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
@@ -2113,7 +2117,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -2160,15 +2164,15 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
     },
     {
       "ad": "SezonlukDizi",
-      "durum": "uyari",
-      "secili": "MRC__SezonlukDizi",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__SezonlukDizi",
@@ -2187,47 +2191,47 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
           "id": "BTVault__SezonlukDizi",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 3,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "links",
+          "host": "sezonlukdizi.cc",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
           "id": "Kekik__SezonlukDizi",
           "src": "Kekik",
-          "package": "network",
+          "package": "verified",
           "version": 9,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "links",
+          "host": "sezonlukdizi.cc",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
@@ -2247,7 +2251,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -2281,8 +2285,8 @@
     },
     {
       "ad": "Sinefy",
-      "durum": "uyari",
-      "secili": "MRC__Sinefy",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__Sinefy",
@@ -2301,7 +2305,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -2348,7 +2352,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -2395,7 +2399,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -2429,24 +2433,24 @@
     },
     {
       "ad": "Startv",
-      "durum": "korundu",
+      "durum": "oynadi",
       "secili": "MRC__Startv",
       "kaynaklar": [
         {
           "id": "MRC__Startv",
           "src": "MRC",
-          "package": "network",
+          "package": "verified",
           "version": 6,
           "pin": "startv.com.tr",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "startv.com.tr",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "trial": false,
           "fails": 0,
@@ -2483,8 +2487,8 @@
     },
     {
       "ad": "TLC",
-      "durum": "uyari",
-      "secili": "MRC__TLC",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__TLC",
@@ -2503,27 +2507,27 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
           "id": "BTVault__TLC",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 2,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "tlctv.com.tr",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
+          "tried": 2,
+          "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -2570,15 +2574,15 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
     },
     {
       "ad": "Tv8",
-      "durum": "uyari",
-      "secili": "MRC__Tv8",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__Tv8",
@@ -2597,15 +2601,15 @@
           "tried": 1,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
     },
     {
       "ad": "TvDiziler",
-      "durum": "uyari",
-      "secili": "MRC__TvDiziler",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__TvDiziler",
@@ -2624,7 +2628,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -2731,16 +2735,16 @@
         {
           "id": "BTVault__YabanciDizi",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 3,
           "pin": "",
           "gecis": null,
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "no_result",
+          "host": "yabancidizi.news",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -2799,24 +2803,24 @@
     },
     {
       "ad": "CanliTV",
-      "durum": "yedek",
-      "secili": "Kekik__CanliTV",
+      "durum": "oynadi",
+      "secili": "BTVault__CanliTV",
       "kaynaklar": [
         {
           "id": "BTVault__CanliTV",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 6,
           "pin": "iptv-org.github.io",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "iptv-org.github.io",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "trial": false,
           "fails": 0,
@@ -2846,27 +2850,27 @@
     },
     {
       "ad": "HDFilmIzle",
-      "durum": "korundu",
-      "secili": "BTVault__HDFilmIzle",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "BTVault__HDFilmIzle",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 4,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "fail",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "api",
+          "host": "hdfilmizle.live",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
@@ -2886,7 +2890,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -2899,7 +2903,7 @@
         {
           "id": "BTVault__IzleAI",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 8,
           "pin": "",
           "gecis": null,
@@ -2907,8 +2911,8 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "no_result",
+          "host": "selcukflix.app",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -2920,105 +2924,105 @@
     },
     {
       "ad": "powerDizi",
-      "durum": "korundu",
-      "secili": "BTVault__powerDizi",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "BTVault__powerDizi",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 2,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "raw.githubusercontent.com",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
+          "tried": 2,
+          "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
     },
     {
       "ad": "powerSinema",
-      "durum": "korundu",
-      "secili": "BTVault__powerSinema",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "BTVault__powerSinema",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 2,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "raw.githubusercontent.com",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
+          "tried": 2,
+          "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
     },
     {
       "ad": "SporTV",
-      "durum": "korundu",
-      "secili": "BTVault__SporTV",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "BTVault__SporTV",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 2,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
+          "host": "iptv-org.github.io",
           "redirect": "",
-          "tried": 0,
-          "failed": false,
+          "tried": 2,
+          "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
     },
     {
       "ad": "vavooSpor",
-      "durum": "korundu",
+      "durum": "oynadi",
       "secili": "BTVault__vavooSpor",
       "kaynaklar": [
         {
           "id": "BTVault__vavooSpor",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 3,
           "pin": "iptv-org.github.io",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "iptv-org.github.io",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": false,
           "trial": false,
           "fails": 0,
@@ -3028,27 +3032,27 @@
     },
     {
       "ad": "WebteIzle",
-      "durum": "korundu",
-      "secili": "BTVault__WebteIzle",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "BTVault__WebteIzle",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 18,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "network",
-          "host": "",
+          "reason": "links",
+          "host": "webteizle.info",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
@@ -3068,7 +3072,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -3149,8 +3153,8 @@
     },
     {
       "ad": "CanliSporProvider",
-      "durum": "uyari",
-      "secili": "UlgenCS3__CanliSporProvider",
+      "durum": "pasif",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "UlgenCS3__CanliSporProvider",
@@ -3169,7 +3173,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         }
       ]
@@ -3196,7 +3200,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": true
         }
       ]
