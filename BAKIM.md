@@ -27,6 +27,7 @@ Kırmızı bir Actions çalışmasında **denetim** ve **yayin** adımlarını a
 - Bir dizi sitesinin aramaya boş yanıt vermesi tek başına video hatası sayılmaz. İki ayrı oynatma hatası ve alan adı dışına yönlendirme kuralları korunur.
 - Kaynağın dal bilgisi geçici olarak alınamazsa güncel eklenti listesi son doğrulanmış sürümün listesiyle bayt bayt karşılaştırılır. Listeler aynıysa dosyalar sabit sürümden alınarak yeniden denetlenir. Listeler farklıysa kaynak bir sonraki çalışmaya bırakılır. Kaldırılan dal için bu yöntem kullanılmaz.
 - Planlanan adayların yarısından azı için Android sonucu gelirse genel koruma devreye girer. Hangi depodan kaç paketin teste girdiğini Actions kaydında görebilirsin. İlk adreste alınan 403 veya 429 yanıtı, yeni bir adrese geçildiğini göstermez. O turda bu adresten yeni ölçüm alınmaz.
+- En fazla 20 paketin aktarımı geçici olarak aksarsa denetleyici sekiz saniye sonra bu dosyaları iki paralel bağlantıyla tekrar ister. Aynı sabit sürüm ve özetler kullanılır. Alan adı sorunu, bozuk arşiv veya değişen dosya özeti bu yolla geçerli sayılmaz.
 
 ## Alan adı değişikliği
 

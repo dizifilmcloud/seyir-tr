@@ -419,7 +419,7 @@ def collect_v2(folder,write_packages=False,get=download,check=check_route):
         (folder/".seyir"/"packages").mkdir(parents=True,exist_ok=True)
         for p in (folder/".seyir").glob("tur-*.json"):p.unlink()
         (folder/".seyir"/"olcum.json").unlink(missing_ok=True)
-    with ThreadPoolExecutor(6) as pool:
+    with ThreadPoolExecutor(4) as pool:
         fetches={s:pool.submit(source_index,s,get,previous_revs.get(s)) for s in sorted(wanted)}
         for chain,brand in {(tuple(h),BRANDS[selected[uid][0]]) for uid,h in routes.items()}:
             checks[chain,brand]=pool.submit(check,chain,brand)
@@ -437,6 +437,17 @@ def collect_v2(folder,write_packages=False,get=download,check=check_route):
                 revisions[src]=None
                 print(f"{src} · Dizin denetlenemedi ({getattr(exc,'code',type(exc).__name__)}).",flush=True)
         for c in pool.map(candidate,selected):result[c["id"]]=c
+    # A short network problem in the second job should not discard a valid
+    # Android measurement. Only retry package transfers, never a rejected
+    # domain, a broken archive, a changed hash or an inactive upstream entry.
+    delayed=[uid for uid,c in result.items() if c["state"]=="network"
+             and c["src"] in sources and c.get("route_status") in (None,"ok","limited")]
+    if 0<len(delayed)<=20:
+        if get is download:
+            print(f"Geçici dosya hatası · {len(delayed)} paket yeniden denenecek",flush=True)
+            time.sleep(8)
+        with ThreadPoolExecutor(2) as slow:
+            for c in slow.map(candidate,delayed):result[c["id"]]=c
     if get is download:
         for s in sorted(wanted):
             counts=Counter(c["state"] for c in result.values() if c["src"]==s)
@@ -582,7 +593,9 @@ def resolve(bundle,old_state,old_list,rows,now,run):
         elif obs[prev]["fails"]>=policy["pasif_esigi"]:
             why="pasif"
         elif (prev==ids[0] and obs[prev]["trial"] and allowed(prev)
-              and (last.get("trial") or (old and old["status"]==0 and old_keys.get(prev,{}).get("hold")))):
+              and (last.get("trial") or (old and old["status"]==0 and old_keys.get(prev,{}).get("hold"))
+                   or (old and old["status"]==1 and not old_keys.get(prev,{}).get("host")
+                       and old["fileHash"]==items[prev]["item"]["fileHash"]))):
             active=dict(items[prev]["item"])
             why="cihaz"
         elif old and old["status"]==1:
