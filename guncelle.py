@@ -123,11 +123,27 @@ def download(url, limit=2 * 1024 * 1024):
                 raise
             time.sleep(2 ** attempt)
 
-def source_index(src, get):
-    info = parse(get(head_url(src)))
-    commit = info["commit"]["id" if gitlab(src) else "sha"]
-    require(SHA.fullmatch(commit), "Kaynak sürümü okunamadı")
-    rows = parse(get(raw(src, commit) + "plugins.json"))
+def source_index(src, get, previous=None):
+    # No credentials in the test job. If the public branch API is temporarily
+    # unavailable, use the last verified commit only for an identical live index.
+    try:
+        info = parse(get(head_url(src)))
+    except (URLError, TimeoutError, OSError) as exc:
+        if isinstance(exc, HTTPError) and exc.code < 500 and exc.code not in (403,408,429):
+            raise
+        if not isinstance(previous,str) or not SHA.fullmatch(previous):
+            raise
+        commit = previous
+        live = get(raw(src, "builds") + "plugins.json")
+        body = get(raw(src, commit) + "plugins.json")
+        require(live == body, "Dal dizini değişmiş, eski sürümle test yapılmadı")
+        print(f"{src} · Dal bilgisi alınamadı ({getattr(exc,'code',type(exc).__name__)}). "
+              f"Güncel dizin kayıtlı {commit[:9]} sürümüyle eşleşti.",flush=True)
+    else:
+        commit = info["commit"]["id" if gitlab(src) else "sha"]
+        require(isinstance(commit,str) and SHA.fullmatch(commit), "Kaynak sürümü okunamadı")
+        body = get(raw(src, commit) + "plugins.json")
+    rows = parse(body)
     require(isinstance(rows, list) and 0 < len(rows) <= 1500, "Boş veya hatalı kaynak")
     index = {}
     for row in rows:
@@ -287,7 +303,10 @@ def check_route(chain,brand,opener=None):
                 if status>=500:return "network"
                 # GitHub regions may stop at different, previously reviewed hops.
                 # Never follow a 403. It is not evidence that a player works.
-                if status in (403,429) and chain.index(current)>0:return "limited"
+                if status in (403,429):
+                    # An unavailable first hop reveals no target at all. Do not
+                    # follow it, and don't misreport it as a changed hostname.
+                    return "limited" if chain.index(current)>0 else "network"
                 if status!=200:return "domain"
                 if current==chain[0]:return "domain"
                 # The document title can occur after large inline resources and SVG titles.
@@ -347,6 +366,7 @@ def settings(folder):
 def collect_v2(folder,write_packages=False,get=download,check=check_route):
     cfg,policy,groups=settings(folder)
     state=read(folder/"kayit.json",{})
+    previous_revs=read(folder/"durum.json",{}).get("kaynaklar",{})
     known=state.get("aday",{})
     selected={uid:(key,n) for key,items in groups.items() for n,uid in enumerate(items)}
     wanted={k.split("__",1)[0] for k in selected}
@@ -400,7 +420,7 @@ def collect_v2(folder,write_packages=False,get=download,check=check_route):
         for p in (folder/".seyir").glob("tur-*.json"):p.unlink()
         (folder/".seyir"/"olcum.json").unlink(missing_ok=True)
     with ThreadPoolExecutor(6) as pool:
-        fetches={s:pool.submit(source_index,s,get) for s in sorted(wanted)}
+        fetches={s:pool.submit(source_index,s,get,previous_revs.get(s)) for s in sorted(wanted)}
         for chain,brand in {(tuple(h),BRANDS[selected[uid][0]]) for uid,h in routes.items()}:
             checks[chain,brand]=pool.submit(check,chain,brand)
         for src,task in fetches.items():
@@ -413,9 +433,14 @@ def collect_v2(folder,write_packages=False,get=download,check=check_route):
                 other[src]=sorted(k for k,v in rows.items() if ID.fullmatch(k) and not forbidden(k)
                     and v.get("status")==1 and v.get("language")=="tr" and isinstance(v.get("tvTypes"),list)
                     and "NSFW" not in v["tvTypes"] and src+"__"+k not in selected)
-            except Exception:
+            except Exception as exc:
                 revisions[src]=None
+                print(f"{src} · Dizin denetlenemedi ({getattr(exc,'code',type(exc).__name__)}).",flush=True)
         for c in pool.map(candidate,selected):result[c["id"]]=c
+    if get is download:
+        for s in sorted(wanted):
+            counts=Counter(c["state"] for c in result.values() if c["src"]==s)
+            print(f"{s} · "+", ".join(f"{k}={v}" for k,v in sorted(counts.items())),flush=True)
     require(sources and any(x["state"]=="verified" for x in result.values()),
             "Yeni paket doğrulanamadı. Eski yayın korunuyor.")
     if write_packages:
@@ -495,7 +520,12 @@ def resolve(bundle,old_state,old_list,rows,now,run):
             x["failed"]=x["site"]=="fail" or (not series and (x["site"]=="ok" or x["search"]=="fail"))
     measured=sum(x["video"]=="ok" or (x["failed"] and x["reason"] not in ("api","provider_missing","timeout"))
                  for x in obs.values())
-    guard=len(groups)>=5 and (valid_frames==0 or measured<max(3,len(groups)//5))
+    # Protect against a partial runner outage even if the remaining source
+    # alone can satisfy the minimum number of measurements.
+    returned=sum(x["reason"] not in ("unknown","offline","broken","network","new")
+                 and items[u]["state"]=="verified" for u,x in obs.items())
+    guard=len(groups)>=5 and (valid_frames==0 or measured<max(3,len(groups)//5)
+                              or returned*2<len(items))
     new_keys={}
     state_groups={}
     output=[]
@@ -598,8 +628,7 @@ def resolve(bundle,old_state,old_list,rows,now,run):
     counts=Counter(x["durum"] for x in dashboard)
     stamp=datetime.fromtimestamp(now,timezone(timedelta(hours=3))).isoformat(timespec="seconds")
     report={"surum":2,"saat":stamp,"etkin":sum(p["status"] for p in output),
-            "olcum":sum(x["reason"] not in ("unknown","offline","broken","network","new")
-                        and items[u]["state"]=="verified" for u,x in obs.items()),
+            "olcum":returned,
             "cihaz":counts["cihaz"],
             "denenen":sum(x["tried"]>0 for x in obs.values()),
             "paket":sum(c["state"]=="verified" for c in items.values()),

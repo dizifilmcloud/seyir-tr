@@ -25,6 +25,8 @@ Kırmızı bir Actions çalışmasında **denetim** ve **yayin** adımlarını a
 - Kullanımdaki eklentinin yerine başka geliştiricinin paketi seçildiğinde ana `internalName` korunur. Yeni sürüm numarası önceki en yüksek numarayı aşmıyorsa CloudStream 4.9.1’in `-1` güncelleme değeri kullanılır. Bu durumda uygulama aynı paketi açılışlarda tekrar indirebilir. Asıl paket sürümü panelde yer alır.
 - `status=0` yalnızca daha önce listelenen kayıtlar için gönderilir. İlk listeye hiç girmeyen bir kaynağın durumu yalnızca panelde yer alabilir.
 - Bir dizi sitesinin aramaya boş yanıt vermesi tek başına video hatası sayılmaz. İki ayrı oynatma hatası ve alan adı dışına yönlendirme kuralları korunur.
+- Kaynağın dal bilgisi geçici olarak alınamazsa güncel eklenti listesi son doğrulanmış sürümün listesiyle bayt bayt karşılaştırılır. Listeler aynıysa dosyalar sabit sürümden alınarak yeniden denetlenir. Listeler farklıysa kaynak bir sonraki çalışmaya bırakılır. Kaldırılan dal için bu yöntem kullanılmaz.
+- Planlanan adayların yarısından azı için Android sonucu gelirse genel koruma devreye girer. Hangi depodan kaç paketin teste girdiğini Actions kaydında görebilirsin. İlk adreste alınan 403 veya 429 yanıtı, yeni bir adrese geçildiğini göstermez. O turda bu adresten yeni ölçüm alınmaz.
 
 ## Alan adı değişikliği
 
