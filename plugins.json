@@ -417,24 +417,24 @@
     "fileHash": "sha256-aa39efad65c980ce9e22373e71843419f7c1f3be74ed4537c8367e55458d3850"
   },
   {
-    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/a449173bf36ebeb6bc8f755e19bc472ee733a00e/DDizi.cs3",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DDizi.cs3",
     "status": 1,
     "version": -1,
     "apiVersion": 1,
     "name": "Dizi · DDizi",
     "internalName": "DDizi",
     "authors": [
-      "BTcozum"
+      "MRC"
     ],
-    "description": "DDizi · BTVault v3 · Yedek kaynaktan görüntü geldi",
-    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
+    "description": "DDizi · MRC v6 · Görüntü doğrulandı",
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries"
     ],
     "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=%size%",
-    "fileSize": 17441,
-    "fileHash": "sha256-2ce6902206c1a65193a9e8e03e773f61365cd40bf0d9ff1fe63c438466a9dfee"
+    "iconUrl": null,
+    "fileSize": 25842,
+    "fileHash": "sha256-dd2f251490270b5a333b5d55a5004cddd01a6d6d9002916a8f9dc87417ece90c"
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziBal.cs3",
@@ -593,7 +593,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DiziMag · MRC v4 · Görüntü doğrulandı",
+    "description": "DiziMag · MRC v4 · Son örnek açılmadı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries"
@@ -626,7 +626,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziPal.cs3",
-    "status": 1,
+    "status": 0,
     "version": 15,
     "apiVersion": 1,
     "name": "Dizi · DiziPal",
@@ -634,7 +634,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DiziPal · MRC v15 · Cihazında dene · Görüntü doğrulanmadı",
+    "description": "DiziPal · Pasif",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries",
@@ -647,7 +647,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziPal2.cs3",
-    "status": 1,
+    "status": 0,
     "version": 9,
     "apiVersion": 1,
     "name": "Dizi · DiziPal2",
@@ -655,7 +655,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DiziPal2 · MRC v9 · Cihazında dene · Görüntü doğrulanmadı",
+    "description": "DiziPal2 · Pasif",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Movie",
@@ -1060,7 +1060,7 @@
     "fileHash": "sha256-5543ec9621a45c277463acfd0b808d7d9a2b686a5e50ff02e468982ec3851d7b"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/6179e143967d48885b38ec158f8d58381b48b900/FullHDFilm.cs3",
+    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/a24c1a000715c41c151295d83767ce880438c925/FullHDFilm.cs3",
     "status": 1,
     "version": 36,
     "apiVersion": 1,
@@ -1408,7 +1408,7 @@
     "fileHash": "sha256-58d17a2afdaf9ece5fc19a62748e0cde457d76c54dadf6ca0afab10c661e6442"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/6179e143967d48885b38ec158f8d58381b48b900/RecTV.cs3",
+    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/a24c1a000715c41c151295d83767ce880438c925/RecTV.cs3",
     "status": 1,
     "version": -1,
     "apiVersion": 1,
