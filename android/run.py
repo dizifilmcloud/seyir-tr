@@ -33,7 +33,10 @@ def clean(s,plan):
         if row["reason"] not in REASONS or type(row["tried"])!=int or not 0<=row["tried"]<=2:return
         if any(row[k] not in ("ok","fail","review","unknown") for k in PHASES):return
         if any(not re.fullmatch("[a-z0-9.-]{0,190}",row[k]) for k in ("host","redirect")):return
-        return {k:row[k] for k in ("id","hash","reason","host","redirect","tried",*PHASES)}
+        out={k:row[k] for k in ("id","hash","reason","host","redirect","tried",*PHASES)}
+        if row["video"]=="ok" and row.get("player") in ("android","media3"):
+            out["player"]=row["player"]
+        return out
     except (KeyError,ValueError,TypeError):return
 
 def run_test(plan,rows):
@@ -76,6 +79,7 @@ def run_test(plan,rows):
         found[entry["id"]]=entry
     rows.extend(found.values())
     print(f"{len(plan)} aday, {len(found)} ölçüm, {sum(a['video']=='ok' for a in found.values())} ilk kare",flush=True)
+    print(f"Media3 ile doğrulanan ek bölüm sayısı {sum(a.get('player')=='media3' for a in found.values())}",flush=True)
     return done and len(found)==len(plan) and any(x["reason"]!="provider_missing" for x in found.values())
 
 def main():

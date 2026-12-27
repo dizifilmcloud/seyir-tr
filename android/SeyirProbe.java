@@ -99,6 +99,7 @@ public final class SeyirProbe extends Plugin {
         final boolean series;
         volatile String host="",next="",site=NA,search=NA,detail=NA,video=NA,reason="provider_missing";
         volatile int tried=0;
+        volatile String player="";
         Result(String name,JSONObject plan)throws Exception{
             id=name; hash=plan.getString("hash");pinned=plan.optString("host","");
             series=plan.optBoolean("series",false);
@@ -109,7 +110,7 @@ public final class SeyirProbe extends Plugin {
         void emit() throws Exception {
             JSONObject x=new JSONObject().put("id",id).put("hash",hash).put("host",host)
                 .put("redirect",next).put("site",site).put("search",search).put("detail",detail)
-                .put("video",video).put("reason",reason).put("tried",tried);
+                .put("video",video).put("reason",reason).put("tried",tried).put("player",player);
             write(new File(DIR,"results.ndjson"),x.toString(),true);
         }
     }
@@ -161,14 +162,85 @@ public final class SeyirProbe extends Plugin {
             p.release();surface.release();tex.release();
         }
     }
-    static String content(Object x) throws Exception{
+    // Use the Media3 bundled with CloudStream. No extra codec, CDM or plugin is installed.
+    static Class<?> media(String name)throws ClassNotFoundException{
+        return Class.forName("androidx.media3."+name);
+    }
+    static boolean renderSeries(String uri,Map<String,String> headers,boolean hls)throws InterruptedException{
+        android.os.Handler ui=new android.os.Handler(android.os.Looper.getMainLooper());
+        CountDownLatch done=new CountDownLatch(1);
+        AtomicBoolean frame=new AtomicBoolean(false),closed=new AtomicBoolean(false);
+        AtomicReference<Object> active=new AtomicReference<>();
+        AtomicReference<SurfaceTexture> texture=new AtomicReference<>();
+        AtomicReference<Surface> screen=new AtomicReference<>();
+        ui.post(()->{
+            if(closed.get())return;
+            try{
+                Class<?> player=media("common.Player"),listener=media("common.Player$Listener");
+                Class<?> http=media("datasource.DefaultHttpDataSource$Factory");
+                Object data=http.getConstructor().newInstance();
+                http.getMethod("setDefaultRequestProperties",Map.class).invoke(data,headers);
+                Class<?> source=media("exoplayer.source.DefaultMediaSourceFactory");
+                Object factory=source.getConstructor(media("datasource.DataSource$Factory")).newInstance(data);
+                Class<?> builder=media("exoplayer.ExoPlayer$Builder");
+                Object instance=builder.getConstructor(Context.class,media("exoplayer.source.MediaSource$Factory"))
+                        .newInstance(app,factory);
+                Object exo=builder.getMethod("build").invoke(instance);
+                active.set(exo);
+                Object callback=java.lang.reflect.Proxy.newProxyInstance(listener.getClassLoader(),
+                    new Class<?>[]{listener},(p,m,a)->{
+                        switch(m.getName()){
+                            case "hashCode":return System.identityHashCode(p);
+                            case "equals":return p==a[0];
+                            case "toString":return "SeyirListener";
+                            case "onRenderedFirstFrame":if(!closed.get())frame.set(true);done.countDown();break;
+                            case "onPlayerError":done.countDown();break;
+                        }
+                        return null;
+                    });
+                player.getMethod("addListener",listener).invoke(exo,callback);
+                player.getMethod("setVolume",float.class).invoke(exo,0f);
+                texture.set(new SurfaceTexture(false));
+                screen.set(new Surface(texture.get()));
+                player.getMethod("setVideoSurface",Surface.class).invoke(exo,screen.get());
+                Class<?> item=media("common.MediaItem$Builder");
+                Object b=item.getConstructor().newInstance();
+                item.getMethod("setUri",String.class).invoke(b,uri);
+                if(hls)item.getMethod("setMimeType",String.class).invoke(b,"application/x-mpegURL");
+                player.getMethod("setMediaItem",media("common.MediaItem")).invoke(exo,item.getMethod("build").invoke(b));
+                player.getMethod("setPlayWhenReady",boolean.class).invoke(exo,true);
+                player.getMethod("prepare").invoke(exo);
+            }catch(Exception|LinkageError e){done.countDown();}
+        });
+        try{
+            return done.await(12,TimeUnit.SECONDS)&&frame.get();
+        }finally{
+            closed.set(true);
+            ui.post(()->{
+                try{
+                    if(active.get()!=null)media("common.Player").getMethod("release").invoke(active.get());
+                }catch(Exception|LinkageError ignored){}
+                if(screen.get()!=null)screen.get().release();
+                if(texture.get()!=null)texture.get().release();
+            });
+        }
+    }
+    static String content(Object x,int sample) throws Exception{
         if(x==null)return "";
         if(type("MovieLoadResponse").isInstance(x)||type("LiveStreamLoadResponse").isInstance(x))
             return str(prop(x,"DataUrl"));
         Object parts=prop(x,"Episodes");
         Collection<?> lists=parts instanceof Map?((Map<?,?>)parts).values():Collections.singletonList(parts);
-        for(Object group:lists)for(Object ep:list(group)){
-            String s=str(prop(ep,"Data"));if(!s.isEmpty())return s;
+        for(Object group:lists){
+            List<?> episodes=list(group);
+            int size=episodes.size();
+            if(size==0)continue;
+            // Alternate between recent episodes and the beginning of a series.
+            int start=sample<0?0:(sample%3==0?0:size-1-sample%Math.min(3,size));
+            for(int i=0;i<Math.min(12,size);i++){
+                String s=str(prop(episodes.get((start+i)%size),"Data"));
+                if(!s.isEmpty())return s;
+            }
         }
         return "";
     }
@@ -252,8 +324,21 @@ public final class SeyirProbe extends Plugin {
             if(homeAnswered||searchAnswered||FAIL.equals(r.site))r.video=FAIL;
             return;
         }
+        int sample=(int)(System.currentTimeMillis()/21600000L);
+        if(r.series&&hits.size()>2){
+            // Rotate within the top series, keeping episodes ahead of film hits.
+            int top=0;
+            for(Object hit:hits){
+                try{
+                    Object t=type("SearchResponse").getMethod("getType").invoke(hit);
+                    if(!("TvSeries".equals(String.valueOf(t))||"AsianDrama".equals(String.valueOf(t))))break;
+                    if(++top>=6)break;
+                }catch(Exception e){break;}
+            }
+            if(top>1)Collections.rotate(hits.subList(0,top),-(sample%top));
+        }
         int n=0; boolean noLinks=false, noDetails=false;
-        Set<String> seen=new HashSet<>();
+        Set<String> seen=new HashSet<>(),testedLinks=new HashSet<>();
         for(Object choice:hits){
             if(Thread.currentThread().isInterrupted())return;
             String itemUrl=item(choice,"Url");
@@ -267,7 +352,7 @@ public final class SeyirProbe extends Plugin {
                     &&!type("AnimeLoadResponse").isInstance(loaded)){r.reason="no_result";continue;}
                 if(live&&loaded!=null&&!type("LiveStreamLoadResponse").isInstance(loaded)
                     &&!"Live".equals(String.valueOf(prop(loaded,"Type")))){r.reason="no_live";continue;}
-                String token=content(loaded);
+                String token=content(loaded,r.series?sample+n:-1);
                 if(token.isEmpty()){noDetails=true;continue;}
                 r.detail=OK;r.reason="links";
                 List<Object> links=new CopyOnWriteArrayList<>();
@@ -277,10 +362,13 @@ public final class SeyirProbe extends Plugin {
                     token,false,captions,handler);
                 if(review(api,r))return;
                 if(links.isEmpty())noLinks=true;
+                int before=r.tried;
                 for(Object link:links){
                     if(r.tried>=2)break;
+                    if(r.series&&n==1&&hits.size()>1&&r.tried>before)break;
                     String format=String.valueOf(prop(link,"Type"));
                     String u=str(prop(link,"Url"));
+                    if(!testedLinks.add(u))continue;
                     if(type("utils.DrmExtractorLink").isInstance(link)||
                        !("M3U8".equals(format)||"VIDEO".equals(format))||!external(u)){
                         r.reason="unsupported";continue;
@@ -293,7 +381,16 @@ public final class SeyirProbe extends Plugin {
                             h.put(key,value);
                     }
                     r.reason="video";r.tried++;
-                    if(render(u,h)){if(review(api,r))return; r.video=OK;r.reason="frame";return;}
+                    boolean played=false;
+                    try{played=render(u,h);}
+                    catch(InterruptedException stop){throw stop;}
+                    catch(Exception ignored){}
+                    if(played)r.player="android";
+                    if(!played&&r.series&&!Thread.currentThread().isInterrupted()){
+                        played=renderSeries(u,h,"M3U8".equals(format));
+                        if(played)r.player="media3";
+                    }
+                    if(played){if(review(api,r))return; r.video=OK;r.reason="frame";return;}
                 }
             }catch(Exception ignored){}
             if(r.tried>=2)break;
