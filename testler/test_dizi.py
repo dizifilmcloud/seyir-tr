@@ -33,7 +33,7 @@ class Routes(unittest.TestCase):
     def test_verified_hops_only(self):
         path=['dizi90.life','dizi91.life','dizi92.life']
         self.assertEqual(app.check_route(path,'dizi.life',Client(['https://dizi91.life/'],403)),'limited')
-        self.assertEqual(app.check_route(path,'dizi.life',Client([],403)),'domain')
+        self.assertEqual(app.check_route(path,'dizi.life',Client([],403)),'network')
         self.assertEqual(app.check_route(path,'dizi.life',Client(['https://dizi92.life/'],
                          body=b'<title>Dizi.Life</title>/bolum')),'ok')
         self.assertEqual(app.check_route(path,'dizi.life',Client(['https://dizi93.life/'])),'domain')
@@ -56,6 +56,9 @@ class Routes(unittest.TestCase):
     def test_denial_is_not_video(self):
         for code in (403,429):
             self.assertEqual(app.check_route(CHAIN,'dizilla',Client(['https://dizilla.so/'],code)),'limited')
+            first=Client([],code)
+            self.assertEqual(app.check_route(CHAIN,'dizilla',first),'network')
+            self.assertEqual(first.urls,['https://dizilla.la/'])
 
     def test_unapproved_locations_are_never_requested(self):
         for loc in ('https://new.org/','http://dizilla.so/','https://dizilla.so.attacker.org/',
@@ -123,3 +126,38 @@ class Routes(unittest.TestCase):
             before[0]['url']='https://invalid.example/sample.apk'
             app.save(file,before)
             with self.assertRaises(ValueError):app.audit_community(folder,lambda *_:self.fail())
+
+class SourceFallback(unittest.TestCase):
+    rev="b"*40
+    index=b'[{"internalName":"Test"}]'
+
+    def fetch(self,live,code=403):
+        def get(url):
+            self.requests.append(url)
+            if url==app.head_url("MRC"):
+                raise HTTPError(url,code,"status",{},BytesIO())
+            if url==app.raw("MRC","builds")+"plugins.json":return live
+            if url==app.raw("MRC",self.rev)+"plugins.json":return self.index
+            self.fail("Beklenmeyen istek")
+        self.requests=[]
+        return get
+
+    def test_identical_index_uses_pinned_revision(self):
+        for c in (403,429,503):
+            rev,index=app.source_index("MRC",self.fetch(self.index,c),self.rev)
+            self.assertEqual(rev,self.rev)
+            self.assertEqual(list(index),["Test"])
+            self.assertEqual(len(self.requests),3)
+
+    def test_changed_index_never_falls_back(self):
+        with self.assertRaisesRegex(ValueError,"değişmiş"):
+            app.source_index("MRC",self.fetch(b'[{"internalName":"Other"}]'),self.rev)
+
+    def test_missing_ref_and_invalid_revision_stop(self):
+        for c,ref in [(404,self.rev),(429,"builds"),(403,None)]:
+            with self.assertRaises(HTTPError):
+                app.source_index("MRC",self.fetch(self.index,c),ref)
+            self.assertEqual(self.requests,[app.head_url("MRC")])
+
+if __name__=="__main__":
+    unittest.main()

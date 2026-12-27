@@ -145,6 +145,24 @@ class Catalog(unittest.TestCase):
         self.assertTrue(a[2]["koruma"])
         self.assertEqual(self.step("fail","unknown",a,6)[1]["aday"]["MRC__Film"]["fails"],0)
 
+    def test_missing_majority_even_with_valid_frames(self):
+        for k in ("One","Two","Three","Four","Five","Six"):
+            self.cfg["secim"]["MRC"].append(k)
+            self.add("MRC",k)
+        bund=self.bundle()
+        def sample(uid,v):
+            return dict(id=uid,hash=bund[3][uid]["item"]["fileHash"],site="ok",search="ok",
+                        detail="ok",video=v,reason="frame" if v=="ok" else "video",host="film.net",tried=1)
+        obs={u:sample(u,"ok") for u in ("MRC__One","MRC__Two","MRC__Three")}
+        obs["MRC__Four"]=sample("MRC__Four","fail")
+        _,state,report=app.resolve(bund,{},[],obs,1800000000,"1")
+        self.assertTrue(report["koruma"])
+        self.assertEqual(state["aday"]["MRC__Four"]["fails"],0)
+        obs["MRC__Five"]=sample("MRC__Five","ok")
+        _,state,report=app.resolve(bund,{},[],obs,1800000000,"2")
+        self.assertFalse(report["koruma"])
+        self.assertEqual(state["aday"]["MRC__Four"]["fails"],1)
+
     def test_upstream_pause(self):
         old=self.step()
         self.meta()["status"]=0
