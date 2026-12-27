@@ -613,7 +613,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DiziMom · MRC v14 · Önceki kayıt korunuyor",
+    "description": "DiziMom · MRC v14 · Cihazında dene · Görüntü doğrulanmadı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Movie",
@@ -647,7 +647,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziPal2.cs3",
-    "status": 0,
+    "status": 1,
     "version": 9,
     "apiVersion": 1,
     "name": "Dizi · DiziPal2",
@@ -655,7 +655,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DiziPal2 · Pasif",
+    "description": "DiziPal2 · MRC v9 · Cihazında dene · Görüntü doğrulanmadı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Movie",
@@ -777,7 +777,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "Startv · MRC v6 · Önceki kayıt korunuyor",
+    "description": "Startv · MRC v6 · Görüntü doğrulandı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries"

@@ -1,16 +1,16 @@
 # Seyir TR · Yayın kontrolü
 
-**2026-12-27 14:04 · Türkiye saati**
+**2026-12-27 14:17 · Türkiye saati**
 
 [CloudStream depo adresi](https://raw.githubusercontent.com/dizifilmcloud/seyir-tr/main/repo.json) · [Tüm ölçümler](https://raw.githubusercontent.com/dizifilmcloud/seyir-tr/main/durum.json)
 
 | Etkin | İlk kare geldi | Yedekte | Pasif | İncelemede |
 |---:|---:|---:|---:|---:|
-| 41 | 22 | 0 | 28 | 7 |
+| 42 | 23 | 0 | 28 | 6 |
 
-119 paket dosya denetiminden geçti. Android’den 119 sonuç geldi. 39 adayda video denemesi başlatıldı. İlk kare sayısına seçilen yedekler dâhil. Her ölçüm o andaki örnekle sınırlı. Çizgi, o aşama için kesin sonuç alınamadığını gösterir.
+125 paket dosya denetiminden geçti. Android’den 125 sonuç geldi. 42 adayda video denemesi başlatıldı. İlk kare sayısına seçilen yedekler dâhil. Her ölçüm o andaki örnekle sınırlı. Çizgi, o aşama için kesin sonuç alınamadığını gösterir.
 
-**Cihazında dene** yazan 2 eklenti indirilebilir. Bunlarda oynatma doğrulanmadı. Video sütununda Geçti yazanlara öncelik ver.
+**Cihazında dene** yazan 4 eklenti indirilebilir. Bunlarda oynatma doğrulanmadı. Video sütununda Geçti yazanlara öncelik ver.
 
 **Ayrı topluluk listesi** · Kekik İnatBox v30, sabit paket özeti eşleşti. Oynatma ve beIN Sports erişimi doğrulanmadı. Bu paket ana tablonun dışındadır.
 
@@ -40,9 +40,9 @@
 | DiziLife | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | Dizilla | İncelemede | — | — | — | — | — | Kaynak okunamadı |
 | DiziMag | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı (Media3) |
-| DiziMom | Önceki sürüm | MRC | — | Hata | — | — | Örnek bulunamadı |
+| DiziMom | Cihazında dene | MRC | — | Hata | — | — | Örnek bulunamadı |
 | DiziPal | Cihazında dene | MRC | Geçti | Hata | Geçti | — | Video bağlantısı yok |
-| DiziPal2 | İncelemede | — | — | — | — | — | Kaynak okunamadı |
+| DiziPal2 | Cihazında dene | MRC | Geçti | Hata | Geçti | — | Video bağlantısı yok |
 | DiziPalOrijinal | Cihazında dene | MRC | — | — | — | — | Örnek bulunamadı |
 | DiziPod | Önceki sürüm | MRC | — | Hata | — | — | Örnek bulunamadı |
 | DiziYou | Önceki sürüm | MRC | — | Hata | — | — | Örnek bulunamadı |
@@ -67,8 +67,8 @@
 | MRC-Plus | Pasif | — | Geçti | Hata | Geçti | — | Video bağlantısı yok |
 | OpenAnime | Pasif | — | — | Hata | — | — | Örnek bulunamadı |
 | PatronSporProvider | İncelemede | — | Geçti | Geçti | Geçti | Hata | Görüntü başlamadı |
-| powerDizi | Pasif | — | — | — | — | — | Kaynak okunamadı |
-| powerSinema | Pasif | — | — | — | — | — | Kaynak okunamadı |
+| powerDizi | Pasif | — | Geçti | Geçti | Geçti | Hata | Görüntü başlamadı |
+| powerSinema | Pasif | — | Geçti | Geçti | Geçti | Hata | Görüntü başlamadı |
 | RareFilmm | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | RecTV | Görüntü geldi | Kekik | Geçti | Hata | Geçti | Geçti | İlk görüntü karesi alındı |
 | RecTVBC | Görüntü geldi | MRC | Geçti | Hata | Geçti | Geçti | İlk görüntü karesi alındı |
@@ -82,7 +82,7 @@
 | SineWix | Pasif | — | — | — | — | — | Kaynak depoda pasif |
 | Sinezy | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | SporTV | Pasif | — | Geçti | Geçti | Geçti | Hata | Görüntü başlamadı |
-| Startv | Önceki sürüm | MRC | — | — | — | — | Kaynak okunamadı |
+| Startv | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | Taraftarium24 | Pasif | — | — | — | — | — | Kaynak depoda pasif |
 | TLC | Pasif | — | Geçti | Geçti | Geçti | Hata | Görüntü başlamadı |
 | TRasyalog | Pasif | — | — | — | — | — | Kaynak depoda pasif |
@@ -135,7 +135,7 @@ Alan adı ilk başarılı örnekle kaydedilir. Değişiklikler kontrol gerektiri
 | `BTVault__DiziGom` | Yedek | 3 | — | 0 | 0 | — | Örnek bulunamadı |
 | `UlgenCS3__DiziGomProvider` | Yedek | 4 | — | 0 | 0 | — | Örnek bulunamadı |
 | `MRC__DiziKorea` | Ana | 5 | — | 0 | 1 | — | Örnek bulunamadı |
-| `Kekik__DiziKorea` | Yedek | 41 | — | 0 | 1 | — | Kaynak okunamadı |
+| `Kekik__DiziKorea` | Yedek | 41 | — | 0 | 1 | — | Örnek bulunamadı |
 | `UlgenCS3__DiziKoreaProvider` | Yedek | 7 | — | 0 | 2 | — | Video bağlantısı yok |
 | `MRC__DiziLife` | Ana | 7 | Geçti | 1 | 0 | `dizi90.life` | İlk görüntü karesi alındı |
 | `MRC__Dizilla` | Ana | 12 | — | 0 | 0 | — | İncele · Kaynak okunamadı |
@@ -150,7 +150,7 @@ Alan adı ilk başarılı örnekle kaydedilir. Değişiklikler kontrol gerektiri
 | `MRC__DiziPal` | Ana | 15 | — | 0 | 1 | — | Video bağlantısı yok |
 | `Kekik__DiziPal` | Yedek | 139 | — | 0 | 1 | — | Örnek bulunamadı |
 | `UlgenCS3__DiziPalProvider` | Yedek | 27 | — | 0 | 1 | — | Video bağlantısı yok |
-| `MRC__DiziPal2` | Ana | 9 | — | 0 | 0 | — | İncele · Kaynak okunamadı |
+| `MRC__DiziPal2` | Ana | 9 | — | 0 | 1 | — | Video bağlantısı yok |
 | `MRC__DiziPalOrijinal` | Ana | 18 | — | 0 | 0 | — | Örnek bulunamadı |
 | `Kekik__DiziPalOriginal` | Yedek | 118 | — | 0 | 2 | — | Video bağlantısı yok |
 | `MRC__DiziPod` | Ana | 2 | — | 0 | 1 | — | Örnek bulunamadı |
@@ -170,7 +170,7 @@ Alan adı ilk başarılı örnekle kaydedilir. Değişiklikler kontrol gerektiri
 | `BTVault__FilmMakinesi` | Yedek | 3 | — | 0 | 0 | — | Örnek bulunamadı |
 | `MRC__FilmModu` | Ana | 8 | Hata | 2 | 2 | — | Görüntü başlamadı |
 | `BTVault__FilmModu` | Yedek | 10 | — | 0 | 2 | — | İçerik açılamadı |
-| `Kekik__FullHDFilm` | Ana | 36 | Geçti | 2 | 0 | `hdfilm.us` | İlk görüntü karesi alındı |
+| `Kekik__FullHDFilm` | Ana | 36 | Geçti | 1 | 0 | `hdfilm.us` | İlk görüntü karesi alındı |
 | `MRC__FullHDFilmizlesene` | Ana | 7 | Hata | 2 | 2 | — | Görüntü başlamadı |
 | `Kekik__FullHDFilmizlesene` | Yedek | 35 | — | 0 | 2 | — | Video bağlantısı yok |
 | `MRC__HDFilmCehennemi` | Ana | 11 | İncele | 0 | 0 | — | İncele · Alan adı incelemede |
@@ -178,12 +178,12 @@ Alan adı ilk başarılı örnekle kaydedilir. Değişiklikler kontrol gerektiri
 | `MRC__HdFilmCehennemi2` | Ana | 6 | Geçti | 1 | 0 | `hdfilmcehennemi2.biz` | İlk görüntü karesi alındı |
 | `BTVault__HDFilmCehennemi2` | Yedek | 6 | Geçti | 1 | 0 | `hdfilmcehennemi2.biz` | İlk görüntü karesi alındı |
 | `MRC__HDFilmDelisi` | Ana | 18 | — | 0 | 2 | — | Örnek bulunamadı |
-| `Kekik__HDFilmDelisi` | Yedek | 1 | İncele | 0 | 2 | — | İncele · Alan adı incelemede |
+| `Kekik__HDFilmDelisi` | Yedek | 1 | — | 0 | 2 | — | İncele · Örnek bulunamadı |
 | `BTVault__HDFilmIzle` | Ana | 4 | — | 0 | 2 | — | Video bağlantısı yok |
 | `UlgenCS3__HDFilmIzleProvider` | Yedek | 1 | — | 0 | 2 | — | Video bağlantısı yok |
 | `BTVault__IzleAI` | Ana | 8 | — | 0 | 0 | — | Örnek bulunamadı |
 | `MRC__JetFilmizle` | Ana | 4 | İncele | 0 | 1 | — | İncele · Alan adı incelemede |
-| `BTVault__JetFilmizle` | Yedek | 23 | — | 0 | 0 | — | İncele · Kaynak okunamadı |
+| `BTVault__JetFilmizle` | Yedek | 23 | İncele | 0 | 0 | — | İncele · Alan adı incelemede |
 | `MRC__KanalD` | Ana | 3 | Hata | 2 | 2 | — | Görüntü başlamadı |
 | `MRC__KultFilmler` | Ana | 9 | — | 0 | 2 | — | Örnek bulunamadı |
 | `BTVault__KultFilmler` | Yedek | 3 | — | 0 | 2 | — | Örnek bulunamadı |
@@ -192,8 +192,8 @@ Alan adı ilk başarılı örnekle kaydedilir. Değişiklikler kontrol gerektiri
 | `MRC__MRC-Plus` | Ana | 7 | — | 0 | 2 | — | Video bağlantısı yok |
 | `MRC__OpenAnime` | Ana | 15 | — | 0 | 2 | — | Örnek bulunamadı |
 | `UlgenCS3__PatronSporProvider` | Ana | 2 | Hata | 2 | 2 | — | İncele · Görüntü başlamadı |
-| `BTVault__powerDizi` | Ana | 2 | — | 0 | 2 | — | Kaynak okunamadı |
-| `BTVault__powerSinema` | Ana | 2 | — | 0 | 2 | — | Kaynak okunamadı |
+| `BTVault__powerDizi` | Ana | 2 | Hata | 2 | 2 | — | Görüntü başlamadı |
+| `BTVault__powerSinema` | Ana | 2 | Hata | 2 | 2 | — | Görüntü başlamadı |
 | `MRC__RareFilmm` | Ana | 6 | Geçti | 1 | 0 | `rarefilmm.com` | İlk görüntü karesi alındı |
 | `Kekik__RecTV` | Ana | 118 | Geçti | 1 | 0 | `a.psrectv80.xyz` | İlk görüntü karesi alındı |
 | `UlgenCS3__RecTVProvider` | Yedek | 26 | Geçti | 1 | 0 | `m.prectv72.lol` | İlk görüntü karesi alındı |
@@ -215,7 +215,7 @@ Alan adı ilk başarılı örnekle kaydedilir. Değişiklikler kontrol gerektiri
 | `Kekik__Sinewix` | Yedek | 5 | — | 0 | 2 | — | Örnek bulunamadı |
 | `MRC__Sinezy` | Ana | 9 | Geçti | 1 | 0 | `sinezy.si` | İlk görüntü karesi alındı |
 | `BTVault__SporTV` | Ana | 2 | Hata | 2 | 2 | — | Görüntü başlamadı |
-| `MRC__Startv` | Ana | 6 | — | 0 | 0 | `startv.com.tr` | Kaynak okunamadı |
+| `MRC__Startv` | Ana | 6 | Geçti | 1 | 0 | `startv.com.tr` | İlk görüntü karesi alındı |
 | `MRC__Taraftarium24` | Ana | — | — | 0 | 0 | — | Kaynak depoda pasif |
 | `MRC__TLC` | Ana | 3 | Hata | 2 | 2 | — | Görüntü başlamadı |
 | `BTVault__TLC` | Yedek | 2 | Hata | 2 | 2 | — | Görüntü başlamadı |
