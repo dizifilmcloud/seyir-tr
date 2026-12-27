@@ -32,7 +32,7 @@ Sağlayıcının açıkladığı ana adres ve ana sayfadaki ilk HTTP yönlendirm
 
 Yeni adrese otomatik güvenilmez. `durum.json` içindeki `pin`, `host`, `gecis` ve `redirect` alanlarını karşılaştır. Doğrulanmış bir ana alan değiştiyse, doğrudan o alanı kullanan eklentiler için `esleme.json` içindeki `onayli_alanlar` nesnesinde karşılık gelen aday kimliğiyle yeni alan adını belirt.
 
-Dizi sitelerinde alan geçişleri her aday için `dizi_gecisleri` içinde sıralanır. Yalnızca listelenmiş HTTPS adresleri, kök dizin ve ileri yöndeki geçişler kabul edilir. Tanınmayan alan, beklenmedik dosya veya geriye yönlendirme incelemeye alınır. Son sayfadaki başlık ve dizi ibareleri kontrol edilir. Son adres HTTP 403 veya 429 verirse sonuç `limited` olur. Bu durumda site içeriği doğrulanamaz. Yönlendirme için daha önce durdurulan ve paketi değişmeyen ana eklenti, Android kontrolü de bilinen bir alan gösterirse cihazda denenebilir. Bu işlem video başarısı sayılmaz ve yedek seçtirmez. Alınan yanıt tek başına sitenin güvenilirliğini kanıtlamaz.
+Dizi sitelerinde alan geçişleri her aday için `dizi_gecisleri` içinde sıralanır. Yalnızca listelenmiş HTTPS adresleri, kök dizin ve ileri yöndeki geçişler kabul edilir. Tanınmayan alan, beklenmedik dosya veya geriye yönlendirme incelemeye alınır. Son sayfadaki başlık ve dizi ibareleri kontrol edilir. Onaylı geçiş sonrasında HTTP 403 veya 429 alınırsa sonuç `limited` olur. Bu durumda site içeriği doğrulanamaz. Yönlendirme için daha önce durdurulan ve paketi değişmeyen ana eklenti, Android kontrolü de bilinen bir alan gösterirse cihazda denenebilir. Bu işlem video başarısı sayılmaz ve yedek seçtirmez. Alınan yanıt tek başına sitenin güvenilirliğini kanıtlamaz.
 
 Ayrı topluluk listesindeki tek paket `topluluk-eklentileri.json` içinde tutulur. Her yayında aynı dosyanın sürümü, arşivi, boyutu ve SHA-256 özeti kontrol edilir. Dosyanın kaldırıldığı veya değiştirildiği saptanırsa pasifleştirilir. Geçici ağ hatasında son durum korunur. Bu paket kendiliğinden başka bir sürümle değiştirilmez ve emülatöre yüklenmez.
 
@@ -46,3 +46,9 @@ Ayrı topluluk listesindeki tek paket `topluluk-eklentileri.json` içinde tutulu
 - `KATALOG.md`, `plugins.json`, `durum.json` ve `kayit.json` her tur yenilenir. Aynı dalda başka bir değişiklik olursa zorla yazılmaz. Başarısız güncellemeyi en son sürümden yeniden başlat.
 
 Bir maç oynanmıyorken kanal örneği bulunamaması, bölge kısıtı, giriş ekranı ve Android medya uyumsuzluğu farklı sonuçlar üretebilir. Durum paneli ev internetinde yaşanabilecek kesintileri önceden tespit edemez.
+
+## Dizi denemelerinin kapsamı
+
+Bir bölümün süreli bağlantısı veya tek bir sunucunun kesintisi bütün dizileri etkilemeyebilir. Denetleyici her altı saatlik dönemde örneklerin sırasını değiştirir. Uygun olduğunda iki farklı dizinin bölümlerini dener. Bir testte en fazla iki video bağlantısı denenir. Bir başlığın oynatılması tüm arşiv için garanti sağlamaz.
+
+Sadece alan adı geçişlerini görmek için [Dizi adreslerini incele](https://github.com/dizifilmcloud/seyir-tr/actions/workflows/adres.yml) sayfasında **Run workflow** seçeneğini kullan. Bu incelemenin depoya yazma izni yoktur.

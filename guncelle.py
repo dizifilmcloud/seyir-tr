@@ -285,12 +285,16 @@ def check_route(chain,brand,opener=None):
                     url=dest
                     continue
                 if status>=500:return "network"
-                if current!=chain[-1]:return "domain"
-                if status in (403,429):return "limited"
+                # GitHub regions may stop at different, previously reviewed hops.
+                # Never follow a 403. It is not evidence that a player works.
+                if status in (403,429) and chain.index(current)>0:return "limited"
                 if status!=200:return "domain"
-                html=response.read(256000).decode("utf-8","replace").lower().replace("i\u0307","i")
-                title=re.search(r"<title[^>]*>(.*?)</title>",html,re.S)
-                if not title or brand not in title[1] or not any(w in html for w in ("bölüm","dizi/","/diziler")):
+                if current==chain[0]:return "domain"
+                # The document title can occur after large inline resources and SVG titles.
+                html=response.read(1050000).decode("utf-8","replace").casefold().replace("i\u0307","i")
+                titles=re.finditer(r"<title\b[^>]{0,256}>([^<]{1,512})</title\s*>",html)
+                if not any(brand in m[1] for m in titles) or not any(
+                    w in html for w in ("bölüm","dizi/","/diziler","/bolum","/sezon","/dizi-")):
                     return "domain"
                 return "ok"
         except (URLError,OSError,TimeoutError):return "network"
@@ -462,6 +466,8 @@ def observation(c,row):
     if not v["tried"] and v["video"]=="fail":
         v["video"]="unknown"
     if v["video"]=="unknown" and v["reason"]=="frame":return base
+    if v["video"]=="ok" and row.get("player") in ("android","media3"):
+        v["player"]=row["player"]
     return {**base,**v,"host":host}
 
 def valid_previous(item,ids):
@@ -635,7 +641,7 @@ def panel(rep,base=None):
     for row in sorted(rep["liste"],key=lambda x:x["ad"].casefold()):
         c=next((s for s in row["kaynaklar"] if s["id"]==row["secili"]),row["kaynaklar"][0])
         lines.append("| "+" | ".join([row["ad"],LABEL[row["durum"]],c["src"] if row["secili"] else "—",
-                      *(PHASE[c[k]] for k in STEPS),REASONS[c["reason"]]])+" |")
+                      *(PHASE[c[k]] for k in STEPS),REASONS[c["reason"]]+(" (Media3)" if c.get("player")=="media3" else "")])+" |")
     lines+=["","## Ana ve yedek kaynaklar","",
             "Alan adı ilk başarılı örnekle kaydedilir. Değişiklikler kontrol gerektirir. "
             "Alan adı tek başına yayıncı kimliğini kanıtlamaz.","",
