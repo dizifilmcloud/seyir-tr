@@ -26,6 +26,28 @@ class Client:
         return f
 
 class Routes(unittest.TestCase):
+    def test_long_page_with_svg_title(self):
+        page=b'<svg><title>logo</title></svg>'+b' '*365000+b'<title>Dizilla</title><a href="/dizi/1">'
+        self.assertEqual(app.check_route(CHAIN,'dizilla',Client(['https://dizilla.so/'],body=page)),'ok')
+
+    def test_verified_hops_only(self):
+        path=['dizi90.life','dizi91.life','dizi92.life']
+        self.assertEqual(app.check_route(path,'dizi.life',Client(['https://dizi91.life/'],403)),'limited')
+        self.assertEqual(app.check_route(path,'dizi.life',Client([],403)),'domain')
+        self.assertEqual(app.check_route(path,'dizi.life',Client(['https://dizi92.life/'],
+                         body=b'<title>Dizi.Life</title>/bolum')),'ok')
+        self.assertEqual(app.check_route(path,'dizi.life',Client(['https://dizi93.life/'])),'domain')
+
+    def test_player_marker_is_not_proof(self):
+        candidate=dict(id=UID,state='verified',item=dict(fileHash=HASH),host=CHAIN[0],route=CHAIN)
+        row=dict(id=UID,hash=HASH,host=CHAIN[0],site='ok',search='ok',detail='ok',
+                 player='media3',video='ok',tried=0,reason='frame')
+        self.assertEqual(app.observation(candidate,row)['video'],'unknown')
+        row['tried']=1
+        self.assertEqual(app.observation(candidate,row)['player'],'media3')
+        row['redirect']='untrusted.org'
+        self.assertEqual(app.observation(candidate,row)['video'],'review')
+
     def test_chain(self):
         c=Client(['https://dizilla.so/'])
         self.assertEqual(app.check_route(CHAIN,'dizilla',c),'ok')
