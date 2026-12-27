@@ -177,6 +177,25 @@ class Catalog(unittest.TestCase):
         self.assertIsNone(a[2]["kaynaklar"]["MRC"])
         self.assertEqual(a[2]["goruntu"],0)
 
+    def test_retry_only_transient_file_failure(self):
+        get=self.get
+        attempts=[]
+        def partial(url,limit=0):
+            if url.endswith(".cs3"):
+                attempts.append(url)
+                if url==app.raw("MRC",REV)+"Film.cs3" and attempts.count(url)==1:
+                    raise TimeoutError()
+                if url==app.raw("BTVault",REV)+"Film.cs3":
+                    return b"broken"
+            return get(url,limit)
+        self.get=partial
+        items=self.bundle()[3]
+        self.assertEqual(items["MRC__Film"]["state"],"verified")
+        self.assertEqual(items["BTVault__Film"]["state"],"broken")
+        self.assertEqual(attempts.count(app.raw("MRC",REV)+"Film.cs3"),2)
+        self.assertEqual(attempts.count(app.raw("BTVault",REV)+"Film.cs3"),1)
+        self.assertEqual(attempts.count(app.raw("BTVault",REV)+"SporTV.cs3"),1)
+
     def test_inat_excluded(self):
         for k in ("InatBox","InatBoxBC","inat-tv","InatBoxProvider","İnat Box","INAT.TV","MRC-Naughty"):
             self.assertTrue(app.forbidden(k))
