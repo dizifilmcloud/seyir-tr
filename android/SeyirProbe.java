@@ -96,13 +96,14 @@ public final class SeyirProbe extends Plugin {
     static class Result {
         final String id; final String hash; final String pinned;
         final List<String> route=new ArrayList<>();
-        final boolean series;
+        final boolean series,movie;
         volatile String host="",next="",site=NA,search=NA,detail=NA,video=NA,reason="provider_missing";
         volatile int tried=0;
         volatile String player="";
         Result(String name,JSONObject plan)throws Exception{
             id=name; hash=plan.getString("hash");pinned=plan.optString("host","");
             series=plan.optBoolean("series",false);
+            movie=plan.optBoolean("movie",false);
             JSONArray path=plan.optJSONArray("route");
             if(path!=null)for(int i=0;i<path.length();i++)route.add(path.getString(i));
         }
@@ -166,7 +167,7 @@ public final class SeyirProbe extends Plugin {
     static Class<?> media(String name)throws ClassNotFoundException{
         return Class.forName("androidx.media3."+name);
     }
-    static boolean renderSeries(String uri,Map<String,String> headers,boolean hls)throws InterruptedException{
+    static boolean renderMedia3(String uri,Map<String,String> headers,boolean hls)throws InterruptedException{
         android.os.Handler ui=new android.os.Handler(android.os.Looper.getMainLooper());
         CountDownLatch done=new CountDownLatch(1);
         AtomicBoolean frame=new AtomicBoolean(false),closed=new AtomicBoolean(false);
@@ -271,7 +272,7 @@ public final class SeyirProbe extends Plugin {
             if(Boolean.TRUE.equals(apiProp(api,"HasMainPage"))){
                 int sections=0;
                 for(Object md:list(apiProp(api,"MainPage"))){
-                    if(++sections>(r.series?3:1))break;
+                    if(++sections>((r.series||r.movie)?3:1))break;
                     try{
                         Class<?> req=type("MainPageRequest");
                         Object request=req.getConstructor(String.class,String.class,boolean.class)
@@ -292,7 +293,13 @@ public final class SeyirProbe extends Plugin {
             String title=item(home.get(0),"Name").trim();
             if(!title.isEmpty())term=title.substring(0,Math.min(45,title.length()));
         }
-        String[] queries=(r.series&&home.isEmpty())?new String[]{term,"The"}:new String[]{term};
+        // Short generic queries can return empty lists even when title search works.
+        String[] queries=new String[]{term};
+        if(home.isEmpty()){
+            if(r.series)queries=r.id.toLowerCase(Locale.ROOT).contains("dizibox")
+                ?new String[]{"Sherlock","Dark","Breaking Bad"}:new String[]{term,"The","Sherlock"};
+            else if(r.movie)queries=new String[]{"Matrix","Inception","Aşk"};
+        }
         for(String q:queries){
             try{
                 Object found=suspendCall(api,"search",new Class[]{String.class,int.class},q,1);
@@ -312,9 +319,10 @@ public final class SeyirProbe extends Plugin {
             }));
         }else{
             hits.addAll(home);
-            if(r.series)hits.sort(Comparator.comparingInt(x->{
+            if(r.series||r.movie)hits.sort(Comparator.comparingInt(x->{
                 try{
                     String kind=String.valueOf(type("SearchResponse").getMethod("getType").invoke(x));
+                    if(r.movie)return "Movie".equals(kind)?0:1;
                     return ("TvSeries".equals(kind)||"AsianDrama".equals(kind))?0:1;
                 }catch(Exception e){return 2;}
             }));
@@ -325,13 +333,14 @@ public final class SeyirProbe extends Plugin {
             return;
         }
         int sample=(int)(System.currentTimeMillis()/21600000L);
-        if(r.series&&hits.size()>2){
-            // Rotate within the top series, keeping episodes ahead of film hits.
+        if((r.series||r.movie)&&hits.size()>2){
+            // Rotate within the requested content type.
             int top=0;
             for(Object hit:hits){
                 try{
                     Object t=type("SearchResponse").getMethod("getType").invoke(hit);
-                    if(!("TvSeries".equals(String.valueOf(t))||"AsianDrama".equals(String.valueOf(t))))break;
+                    if(r.movie?!"Movie".equals(String.valueOf(t)):
+                       !("TvSeries".equals(String.valueOf(t))||"AsianDrama".equals(String.valueOf(t))))break;
                     if(++top>=6)break;
                 }catch(Exception e){break;}
             }
@@ -350,6 +359,9 @@ public final class SeyirProbe extends Plugin {
                 if(review(api,r))return;
                 if(r.series&&loaded!=null&&!type("TvSeriesLoadResponse").isInstance(loaded)
                     &&!type("AnimeLoadResponse").isInstance(loaded)){r.reason="no_result";continue;}
+                if(r.movie&&loaded!=null&&!type("MovieLoadResponse").isInstance(loaded)){
+                    r.reason="no_result";continue;
+                }
                 if(live&&loaded!=null&&!type("LiveStreamLoadResponse").isInstance(loaded)
                     &&!"Live".equals(String.valueOf(prop(loaded,"Type")))){r.reason="no_live";continue;}
                 String token=content(loaded,r.series?sample+n:-1);
@@ -365,7 +377,7 @@ public final class SeyirProbe extends Plugin {
                 int before=r.tried;
                 for(Object link:links){
                     if(r.tried>=2)break;
-                    if(r.series&&n==1&&hits.size()>1&&r.tried>before)break;
+                    if((r.series||r.movie)&&n==1&&hits.size()>1&&r.tried>before)break;
                     String format=String.valueOf(prop(link,"Type"));
                     String u=str(prop(link,"Url"));
                     if(!testedLinks.add(u))continue;
@@ -386,8 +398,8 @@ public final class SeyirProbe extends Plugin {
                     catch(InterruptedException stop){throw stop;}
                     catch(Exception ignored){}
                     if(played)r.player="android";
-                    if(!played&&r.series&&!Thread.currentThread().isInterrupted()){
-                        played=renderSeries(u,h,"M3U8".equals(format));
+                    if(!played&&!live&&!Thread.currentThread().isInterrupted()){
+                        played=renderMedia3(u,h,"M3U8".equals(format));
                         if(played)r.player="media3";
                     }
                     if(played){if(review(api,r))return; r.video=OK;r.reason="frame";return;}

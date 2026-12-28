@@ -79,7 +79,7 @@ def run_test(plan,rows):
         found[entry["id"]]=entry
     rows.extend(found.values())
     print(f"{len(plan)} aday, {len(found)} ölçüm, {sum(a['video']=='ok' for a in found.values())} ilk kare",flush=True)
-    print(f"Media3 ile doğrulanan ek bölüm sayısı {sum(a.get('player')=='media3' for a in found.values())}",flush=True)
+    print(f"Media3 ile doğrulanan ek örnek sayısı {sum(a.get('player')=='media3' for a in found.values())}",flush=True)
     return done and len(found)==len(plan) and any(x["reason"]!="provider_missing" for x in found.values())
 
 def main():
