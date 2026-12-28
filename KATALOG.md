@@ -1,6 +1,6 @@
 # Seyir TR · Yayın kontrolü
 
-**2026-12-28 09:44 · Türkiye saati**
+**2026-12-28 10:54 · Türkiye saati**
 
 [CloudStream depo adresi](https://raw.githubusercontent.com/dizifilmcloud/seyir-tr/main/repo.json) · [Tüm ölçümler](https://raw.githubusercontent.com/dizifilmcloud/seyir-tr/main/durum.json)
 
@@ -8,7 +8,7 @@
 |---:|---:|---:|---:|---:|---:|
 | 30 | 30 | 2 | 52 | 22 | 9 |
 
-175 paket dosya denetiminden geçti. Android’den 171 sonuç geldi. 44 adayda video denemesi başlatıldı. İlk kare sayısına seçilen yedekler dâhil. Her ölçüm o andaki örnekle sınırlı. Çizgi, o aşama için kesin sonuç alınamadığını gösterir.
+175 paket dosya denetiminden geçti. Android’den 171 sonuç geldi. 45 adayda video denemesi başlatıldı. İlk kare sayısına seçilen yedekler dâhil. Her ölçüm o andaki örnekle sınırlı. Çizgi, o aşama için kesin sonuç alınamadığını gösterir.
 
 CloudStream yalnızca indirilebilir listedeki eklentileri gösterir. Gizlenenler arasında 21 doğrulama bekleyen, 22 pasif ve 9 incelemede olan kaynak var. Denetimler sürer. Bir örnek oynatılınca uygun kaynak listeye otomatik döner.
 
@@ -20,7 +20,7 @@ CloudStream yalnızca indirilebilir listedeki eklentileri gösterir. Gizlenenler
 |---|---|---|---|---|---|---|---|
 | Anizium | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | Anizm | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
-| AsyaAnimeleri | Görüntü geldi | MRC | Geçti | Hata | Geçti | Geçti | İlk görüntü karesi alındı (Media3) |
+| AsyaAnimeleri | Görüntü geldi | MRC | Geçti | Hata | Geçti | Geçti | İlk görüntü karesi alındı |
 | Atv | Görüntü geldi | MRC | Geçti | Hata | Geçti | Geçti | İlk görüntü karesi alındı |
 | BelgeselX | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | BirAsyaDizi | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
@@ -92,7 +92,7 @@ CloudStream yalnızca indirilebilir listedeki eklentileri gösterir. Gizlenenler
 | Sinefy | Pasif | — | — | Hata | — | — | Örnek bulunamadı |
 | SineWix | Pasif | — | — | — | — | — | Kaynak depoda pasif |
 | SporTV | Pasif | — | Geçti | Geçti | Geçti | Hata | Görüntü başlamadı |
-| SuperFilmGeldi | İncelemede | — | — | — | — | İncele | Alan adı incelemede |
+| SuperFilmGeldi | İncelemede | — | — | — | — | — | Örnek bulunamadı |
 | Taraftarium24 | Pasif | — | — | — | — | — | Kaynak depoda pasif |
 | TRanimaci | Gizli | — | — | Hata | — | — | Örnek bulunamadı |
 | TRasyalog | Pasif | — | — | — | — | — | Kaynak depoda pasif |
@@ -126,10 +126,10 @@ Alan adı ilk başarılı örnekle kaydedilir. Değişiklikler kontrol gerektiri
 | `MRC__Atv` | Ana | 8 | Geçti | 1 | 0 | `atv.com.tr` | İlk görüntü karesi alındı |
 | `MRC__BelgeselX` | Ana | 6 | Geçti | 2 | 0 | `belgeselx.com` | İlk görüntü karesi alındı |
 | `BTVault__BelgeselX` | Yedek | 6 | Geçti | 2 | 0 | `belgeselx.com` | İlk görüntü karesi alındı |
-| `Kekik__BelgeselX` | Yedek | 17 | — | 0 | 1 | — | Video bağlantısı yok |
+| `Kekik__BelgeselX` | Yedek | 17 | Hata | 2 | 1 | — | Görüntü başlamadı |
 | `KekikArsiv__BelgeselX` | Yedek | 4 | — | 0 | 1 | — | İçerik açılamadı |
 | `MRC__BirAsyaDizi` | Ana | 5 | Geçti | 1 | 0 | `birasyadizi.cx` | İlk görüntü karesi alındı |
-| `UlgenCS3__CanliSporProvider` | Ana | 12 | Geçti | 1 | 0 | `m.prectv72.lol` | İlk görüntü karesi alındı |
+| `UlgenCS3__CanliSporProvider` | Ana | 12 | Geçti | 2 | 0 | `m.prectv72.lol` | İlk görüntü karesi alındı |
 | `BTVault__CanliTV` | Ana | 6 | Geçti | 1 | 0 | `iptv-org.github.io` | İlk görüntü karesi alındı |
 | `Kekik__CanliTV` | Yedek | 10 | Geçti | 1 | 0 | `raw.githubusercontent.com` | İlk görüntü karesi alındı |
 | `MRC__CizgiDizi` | Ana | 5 | — | 0 | 0 | — | Örnek bulunamadı |
@@ -248,7 +248,7 @@ Alan adı ilk başarılı örnekle kaydedilir. Değişiklikler kontrol gerektiri
 | `MRC__SetFilmIzle` | Ana | 7 | — | 0 | 1 | — | Desteklenmeyen veya korumalı akış |
 | `Kekik__SetFilmIzle` | Yedek | 32 | — | 0 | 6 | — | Örnek bulunamadı |
 | `UlgenCS3__SetFilmIzleProvider` | Yedek | 5 | — | 0 | 1 | — | Video bağlantısı yok |
-| `KekikArsiv__SetFilmIzle` | Yedek | 9 | İncele | 0 | 0 | — | İncele · Alan adı incelemede |
+| `KekikArsiv__SetFilmIzle` | Yedek | 9 | — | 0 | 0 | — | İncele · Örnek bulunamadı |
 | `MRC__SezonlukDizi` | Ana | 8 | — | 0 | 6 | — | Video bağlantısı yok |
 | `BTVault__SezonlukDizi` | Yedek | 3 | — | 0 | 6 | — | Video bağlantısı yok |
 | `Kekik__SezonlukDizi` | Yedek | 9 | — | 0 | 6 | — | Video bağlantısı yok |
@@ -267,7 +267,7 @@ Alan adı ilk başarılı örnekle kaydedilir. Değişiklikler kontrol gerektiri
 | `MRC__Sinezy` | Ana | 9 | Geçti | 1 | 0 | `sinezy.si` | İlk görüntü karesi alındı |
 | `BTVault__SporTV` | Ana | 2 | Hata | 2 | 6 | — | Görüntü başlamadı |
 | `MRC__Startv` | Ana | 6 | Geçti | 1 | 0 | `startv.com.tr` | İlk görüntü karesi alındı |
-| `KekikArsiv__SuperFilmGeldi` | Ana | 3 | İncele | 0 | 0 | — | İncele · Alan adı incelemede |
+| `KekikArsiv__SuperFilmGeldi` | Ana | 3 | — | 0 | 0 | — | İncele · Örnek bulunamadı |
 | `MRC__Taraftarium24` | Ana | — | — | 0 | 0 | — | Kaynak depoda pasif |
 | `MRC__TLC` | Ana | 3 | Geçti | 1 | 0 | `tlctv.com.tr` | İlk görüntü karesi alındı |
 | `BTVault__TLC` | Yedek | 2 | Geçti | 1 | 0 | `tlctv.com.tr` | İlk görüntü karesi alındı |
