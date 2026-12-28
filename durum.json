@@ -1,39 +1,29 @@
 {
   "surum": 3,
-  "saat": "2026-12-28T04:34:06+03:00",
-  "etkin": 25,
-  "olcum": 122,
+  "saat": "2026-12-28T09:44:34+03:00",
+  "etkin": 30,
+  "olcum": 171,
   "cihaz": 0,
-  "denenen": 42,
-  "paket": 122,
-  "goruntu": 25,
-  "yedek": 0,
-  "pasif": 25,
-  "inceleme": 8,
+  "denenen": 44,
+  "paket": 175,
+  "goruntu": 30,
+  "yedek": 2,
+  "pasif": 22,
+  "inceleme": 9,
   "koruma": false,
   "kaynaklar": {
     "BTVault": "a449173bf36ebeb6bc8f755e19bc472ee733a00e",
     "Kekik": "a24c1a000715c41c151295d83767ce880438c925",
+    "KekikArsiv": "264903a5655eebe93992f96af84586e6eb4c94d2",
     "MRC": "a0dd9211b3cd5dabac877e30f957e927402233be",
     "UlgenCS3": "79bb39f54d7e14f112610b7e7420fac91e77d6d8"
   },
   "adaylar": {
     "BTVault": [
-      "XPrime",
       "YouTube"
     ],
-    "Kekik": [
-      "AnimeciX",
-      "BelgeselX",
-      "FilmMakinesi",
-      "FilmModu",
-      "HDFilmCehennemi",
-      "JetFilmizle",
-      "KultFilmler",
-      "TLCtr",
-      "TRanimaci",
-      "TurkAnime"
-    ],
+    "Kekik": [],
+    "KekikArsiv": [],
     "MRC": [],
     "UlgenCS3": [
       "AnimeCixProvider",
@@ -42,21 +32,9 @@
       "CanliTVProvider",
       "CizgiMaxProvider",
       "DeokwaveProvider",
-      "FilmMakinesiProvider",
-      "FilmModuProvider",
-      "FullHDFilmizleseneProvider",
-      "HDFilmCehennemi2Provider",
-      "HDFilmCehennemiProvider",
-      "JetFilmizleProvider",
-      "KultFilmlerProvider",
       "OpenAnimeProvider",
-      "SelcukFlixProvider",
-      "SetFilmIzleProvider",
-      "SinemaCXProvider",
-      "SinewixProvider",
       "TrAnimeIzleProvider",
-      "TurkAnimeProvider",
-      "WebteIzleProvider"
+      "TurkAnimeProvider"
     ]
   },
   "liste": [
@@ -82,7 +60,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         },
         {
@@ -102,8 +80,48 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
+        },
+        {
+          "id": "Kekik__AnimeciX",
+          "src": "Kekik",
+          "package": "verified",
+          "version": 21,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "animecix.tv",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__AnimeciX",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 7,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "review",
+          "reason": "domain",
+          "host": "anm.cx",
+          "redirect": "animecix.tv",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": true
         }
       ]
     },
@@ -178,7 +196,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         }
       ]
@@ -202,8 +220,8 @@
           "reason": "frame",
           "host": "asyaanimeleri.top",
           "redirect": "",
-          "tried": 2,
-          "player": "android",
+          "tried": 1,
+          "player": "media3",
           "failed": false,
           "trial": false,
           "fails": 0,
@@ -214,19 +232,20 @@
           "src": "Kekik",
           "package": "verified",
           "version": 1,
-          "pin": "",
+          "pin": "asyaanimeleri.top",
           "gecis": null,
           "site": "ok",
           "search": "ok",
           "detail": "ok",
-          "video": "fail",
-          "reason": "video",
+          "video": "ok",
+          "reason": "frame",
           "host": "asyaanimeleri.top",
           "redirect": "",
-          "tried": 2,
-          "failed": true,
+          "tried": 1,
+          "player": "media3",
+          "failed": false,
           "trial": false,
-          "fails": 5,
+          "fails": 0,
           "hold": false
         }
       ]
@@ -253,7 +272,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         },
         {
@@ -273,7 +292,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         }
       ]
@@ -351,6 +370,46 @@
           "failed": false,
           "trial": false,
           "fails": 0,
+          "hold": false
+        },
+        {
+          "id": "Kekik__BelgeselX",
+          "src": "Kekik",
+          "package": "verified",
+          "version": 17,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "unknown",
+          "reason": "links",
+          "host": "belgeselx.com",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__BelgeselX",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 4,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "ok",
+          "detail": "fail",
+          "video": "unknown",
+          "reason": "detail",
+          "host": "belgeselx.com",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
           "hold": false
         }
       ]
@@ -432,7 +491,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         },
         {
@@ -452,7 +511,27 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__CizgiMax",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 5,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "cizgimax.online",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
           "hold": false
         }
       ]
@@ -486,8 +565,8 @@
     },
     {
       "ad": "DDizi",
-      "durum": "gizli",
-      "secili": null,
+      "durum": "yedek",
+      "secili": "BTVault__DDizi",
       "kaynaklar": [
         {
           "id": "MRC__DDizi",
@@ -506,7 +585,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
@@ -519,14 +598,15 @@
           "site": "ok",
           "search": "ok",
           "detail": "ok",
-          "video": "fail",
-          "reason": "video",
+          "video": "ok",
+          "reason": "frame",
           "host": "ddizi.tel",
           "redirect": "",
           "tried": 2,
-          "failed": true,
+          "player": "media3",
+          "failed": false,
           "trial": false,
-          "fails": 2,
+          "fails": 0,
           "hold": false
         },
         {
@@ -546,7 +626,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 1,
+          "fails": 2,
           "hold": false
         },
         {
@@ -566,7 +646,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 4,
+          "fails": 5,
           "hold": false
         }
       ]
@@ -587,13 +667,13 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "timeout",
           "host": "dizibal.org",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 0,
+          "fails": 1,
           "hold": false
         }
       ]
@@ -614,13 +694,13 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "timeout",
           "host": "dizibol.org",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 0,
+          "fails": 1,
           "hold": false
         }
       ]
@@ -661,13 +741,13 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "timeout",
           "host": "dizibox.live",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 0,
+          "fails": 1,
           "hold": false
         },
         {
@@ -681,13 +761,13 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "timeout",
           "host": "dizibox.live",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 0,
+          "fails": 1,
           "hold": false
         },
         {
@@ -699,6 +779,26 @@
           "gecis": null,
           "site": "unknown",
           "search": "unknown",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "timeout",
+          "host": "dizibox.live",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__DiziBox",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 3,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
           "reason": "no_result",
@@ -842,7 +942,27 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__DiziKorea",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 4,
+          "pin": "",
+          "gecis": null,
+          "site": "fail",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "dizikorea.info",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
           "hold": false
         }
       ]
@@ -883,15 +1003,15 @@
         {
           "id": "MRC__Dizilla",
           "src": "MRC",
-          "package": "network",
+          "package": "verified",
           "version": 12,
           "pin": "",
-          "gecis": "network",
+          "gecis": "limited",
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
+          "reason": "unknown",
           "host": "",
           "redirect": "",
           "tried": 0,
@@ -903,15 +1023,15 @@
         {
           "id": "BTVault__Dizilla",
           "src": "BTVault",
-          "package": "network",
+          "package": "verified",
           "version": 18,
           "pin": "",
-          "gecis": "network",
+          "gecis": "limited",
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
+          "reason": "unknown",
           "host": "",
           "redirect": "",
           "tried": 0,
@@ -923,15 +1043,15 @@
         {
           "id": "Kekik__Dizilla",
           "src": "Kekik",
-          "package": "network",
+          "package": "verified",
           "version": 100,
           "pin": "",
-          "gecis": "network",
+          "gecis": "limited",
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
+          "reason": "unknown",
           "host": "",
           "redirect": "",
           "tried": 0,
@@ -943,15 +1063,15 @@
         {
           "id": "UlgenCS3__DizillaProvider",
           "src": "UlgenCS3",
-          "package": "network",
+          "package": "verified",
           "version": 5,
           "pin": "",
-          "gecis": "network",
+          "gecis": "limited",
           "site": "unknown",
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "network",
+          "reason": "unknown",
           "host": "",
           "redirect": "",
           "tried": 0,
@@ -959,6 +1079,26 @@
           "trial": false,
           "fails": 0,
           "hold": true
+        },
+        {
+          "id": "KekikArsiv__Dizilla",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 14,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "dizilla.nl",
+          "redirect": "",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": false
         }
       ]
     },
@@ -1046,13 +1186,13 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "timeout",
           "host": "dizidad.com",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 0,
+          "fails": 1,
           "hold": false
         },
         {
@@ -1066,8 +1206,28 @@
           "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "timeout",
           "host": "dizidad.com",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__DiziMom",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 10,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "dizimom.plus",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -1141,6 +1301,26 @@
           "trial": false,
           "fails": 2,
           "hold": true
+        },
+        {
+          "id": "KekikArsiv__DiziPal",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 28,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "dizipal950.com",
+          "redirect": "",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": false
         }
       ]
     },
@@ -1213,7 +1393,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         }
       ]
@@ -1389,6 +1569,26 @@
           "trial": false,
           "fails": 0,
           "hold": false
+        },
+        {
+          "id": "KekikArsiv__DiziYou",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 7,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "diziyou3.com",
+          "redirect": "",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": false
         }
       ]
     },
@@ -1516,15 +1716,15 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         }
       ]
     },
     {
       "ad": "FilmMakinesi",
-      "durum": "gizli",
-      "secili": null,
+      "durum": "yedek",
+      "secili": "UlgenCS3__FilmMakinesiProvider",
       "kaynaklar": [
         {
           "id": "MRC__FilmMakinesi",
@@ -1534,16 +1734,16 @@
           "pin": "",
           "gecis": null,
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
           "reason": "no_result",
           "host": "filmmakinesi.to",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 0,
+          "fails": 1,
           "hold": false
         },
         {
@@ -1565,32 +1765,94 @@
           "trial": false,
           "fails": 0,
           "hold": false
+        },
+        {
+          "id": "Kekik__FilmMakinesi",
+          "src": "Kekik",
+          "package": "verified",
+          "version": 59,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "filmmakinesi.to",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "UlgenCS3__FilmMakinesiProvider",
+          "src": "UlgenCS3",
+          "package": "verified",
+          "version": 6,
+          "pin": "filmmakinesi.co",
+          "gecis": null,
+          "site": "ok",
+          "search": "fail",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "filmmakinesi.co",
+          "redirect": "",
+          "tried": 1,
+          "player": "android",
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__FilmMakinesi",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 6,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "review",
+          "reason": "domain",
+          "host": "filmmakinesi.de",
+          "redirect": "filmmakinesi.to",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": true
         }
       ]
     },
     {
       "ad": "FilmModu",
-      "durum": "pasif",
-      "secili": null,
+      "durum": "oynadi",
+      "secili": "MRC__FilmModu",
       "kaynaklar": [
         {
           "id": "MRC__FilmModu",
           "src": "MRC",
           "package": "verified",
           "version": 8,
-          "pin": "",
+          "pin": "filmmodu.cc",
           "gecis": null,
           "site": "ok",
           "search": "ok",
           "detail": "ok",
-          "video": "fail",
-          "reason": "video",
+          "video": "ok",
+          "reason": "frame",
           "host": "filmmodu.cc",
           "redirect": "",
-          "tried": 2,
-          "failed": true,
+          "tried": 1,
+          "player": "media3",
+          "failed": false,
           "trial": false,
-          "fails": 5,
+          "fails": 0,
           "hold": false
         },
         {
@@ -1602,7 +1864,7 @@
           "gecis": null,
           "site": "ok",
           "search": "ok",
-          "detail": "fail",
+          "detail": "ok",
           "video": "unknown",
           "reason": "detail",
           "host": "filmmodu.one",
@@ -1610,34 +1872,95 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
+        },
+        {
+          "id": "Kekik__FilmModu",
+          "src": "Kekik",
+          "package": "verified",
+          "version": 19,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "unknown",
+          "reason": "detail",
+          "host": "filmmodu.one",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "UlgenCS3__FilmModuProvider",
+          "src": "UlgenCS3",
+          "package": "verified",
+          "version": 5,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "fail",
+          "detail": "ok",
+          "video": "unknown",
+          "reason": "unsupported",
+          "host": "filmmodu.one",
+          "redirect": "",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__FilmModu",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 8,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "review",
+          "reason": "domain",
+          "host": "filmmodu.io",
+          "redirect": "hhookahtobacco.com",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": true
         }
       ]
     },
     {
       "ad": "FullHDFilmizlesene",
-      "durum": "pasif",
-      "secili": null,
+      "durum": "oynadi",
+      "secili": "MRC__FullHDFilmizlesene",
       "kaynaklar": [
         {
           "id": "MRC__FullHDFilmizlesene",
           "src": "MRC",
           "package": "verified",
           "version": 7,
-          "pin": "",
+          "pin": "fullhdfilmizlesene.now",
           "gecis": null,
           "site": "ok",
           "search": "ok",
           "detail": "ok",
-          "video": "fail",
-          "reason": "video",
+          "video": "ok",
+          "reason": "frame",
           "host": "fullhdfilmizlesene.now",
           "redirect": "",
-          "tried": 2,
-          "failed": true,
+          "tried": 1,
+          "player": "media3",
+          "failed": false,
           "trial": false,
-          "fails": 5,
+          "fails": 0,
           "hold": false
         },
         {
@@ -1657,8 +1980,48 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
+        },
+        {
+          "id": "UlgenCS3__FullHDFilmizleseneProvider",
+          "src": "UlgenCS3",
+          "package": "verified",
+          "version": 4,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "unknown",
+          "reason": "links",
+          "host": "fullhdfilmizlesene.now",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__FullHDFilmizlesene",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 4,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "review",
+          "reason": "domain",
+          "host": "fullhdfilmizlesene.de",
+          "redirect": "fullhdfilmizlesene.now",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": true
         }
       ]
     },
@@ -1704,8 +2067,68 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
+        },
+        {
+          "id": "Kekik__HDFilmCehennemi",
+          "src": "Kekik",
+          "package": "verified",
+          "version": 63,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "hdfilmcehennemi.is",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "UlgenCS3__HDFilmCehennemiProvider",
+          "src": "UlgenCS3",
+          "package": "verified",
+          "version": 5,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "fail",
+          "detail": "fail",
+          "video": "unknown",
+          "reason": "detail",
+          "host": "hdfilmcehennemi.land",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__HDFilmCehennemi",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 18,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "review",
+          "reason": "domain",
+          "host": "hdfilmcehennemi.nl",
+          "redirect": "hdfilmcehennemi.is",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": true
         }
       ]
     },
@@ -1755,6 +2178,26 @@
           "trial": false,
           "fails": 0,
           "hold": false
+        },
+        {
+          "id": "UlgenCS3__HDFilmCehennemi2Provider",
+          "src": "UlgenCS3",
+          "package": "verified",
+          "version": 3,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "fail",
+          "detail": "ok",
+          "video": "unknown",
+          "reason": "links",
+          "host": "hdfilmcehennemi2.biz",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
         }
       ]
     },
@@ -1780,7 +2223,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         },
         {
@@ -1827,7 +2270,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": true
         },
         {
@@ -1847,8 +2290,68 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": true
+        },
+        {
+          "id": "Kekik__JetFilmizle",
+          "src": "Kekik",
+          "package": "verified",
+          "version": 50,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "jetfilmizle.uk",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "UlgenCS3__JetFilmizleProvider",
+          "src": "UlgenCS3",
+          "package": "verified",
+          "version": 24,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "jetfilmizle.eu",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__JetFilmizle",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 19,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "jetfilmizle.io",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
         }
       ]
     },
@@ -1874,7 +2377,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         }
       ]
@@ -1901,7 +2404,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         },
         {
@@ -1921,7 +2424,67 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
+          "hold": false
+        },
+        {
+          "id": "Kekik__KultFilmler",
+          "src": "Kekik",
+          "package": "verified",
+          "version": 16,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "kultfilmler.net",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "UlgenCS3__KultFilmlerProvider",
+          "src": "UlgenCS3",
+          "package": "verified",
+          "version": 4,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "timeout",
+          "host": "kultfilmler.net",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__KultFilmler",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 7,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "kultfilmler.net",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
           "hold": false
         }
       ]
@@ -1939,7 +2502,7 @@
           "pin": "lovefilmizle.net",
           "gecis": null,
           "site": "ok",
-          "search": "fail",
+          "search": "ok",
           "detail": "ok",
           "video": "ok",
           "reason": "frame",
@@ -2004,7 +2567,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         }
       ]
@@ -2031,7 +2594,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         }
       ]
@@ -2114,7 +2677,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         },
         {
@@ -2134,7 +2697,27 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
+          "hold": false
+        },
+        {
+          "id": "UlgenCS3__SelcukFlixProvider",
+          "src": "UlgenCS3",
+          "package": "verified",
+          "version": 6,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "selcukflix.app",
+          "redirect": "",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
           "hold": false
         }
       ]
@@ -2181,8 +2764,48 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
+        },
+        {
+          "id": "UlgenCS3__SetFilmIzleProvider",
+          "src": "UlgenCS3",
+          "package": "verified",
+          "version": 5,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "unknown",
+          "reason": "links",
+          "host": "setfilmizle.ltd",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__SetFilmIzle",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 9,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "review",
+          "reason": "domain",
+          "host": "setfilmizle.nl",
+          "redirect": "",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": true
         }
       ]
     },
@@ -2208,7 +2831,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         },
         {
@@ -2228,7 +2851,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         },
         {
@@ -2248,7 +2871,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         },
         {
@@ -2268,8 +2891,28 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
+        },
+        {
+          "id": "KekikArsiv__SezonlukDizi",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 2,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "review",
+          "reason": "domain",
+          "host": "sezonlukdizi6.com",
+          "redirect": "",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": true
         }
       ]
     },
@@ -2323,7 +2966,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         }
       ]
@@ -2371,7 +3014,48 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
+          "hold": false
+        },
+        {
+          "id": "UlgenCS3__SinemaCXProvider",
+          "src": "UlgenCS3",
+          "package": "verified",
+          "version": 7,
+          "pin": "sinemacc.com",
+          "gecis": null,
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
+          "host": "sinemacc.com",
+          "redirect": "",
+          "tried": 1,
+          "player": "android",
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__SinemaCX",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 2,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "sinema.cx",
+          "redirect": "",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
           "hold": false
         }
       ]
@@ -2418,7 +3102,47 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
+          "hold": false
+        },
+        {
+          "id": "UlgenCS3__SinewixProvider",
+          "src": "UlgenCS3",
+          "package": "verified",
+          "version": 5,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "ydfvfdizipanel.ru",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__SineWix",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 11,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "ythls.kekikakademi.org",
+          "redirect": "",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
           "hold": false
         }
       ]
@@ -2508,27 +3232,28 @@
     },
     {
       "ad": "TLC",
-      "durum": "pasif",
-      "secili": null,
+      "durum": "oynadi",
+      "secili": "MRC__TLC",
       "kaynaklar": [
         {
           "id": "MRC__TLC",
           "src": "MRC",
           "package": "verified",
           "version": 3,
-          "pin": "",
+          "pin": "tlctv.com.tr",
           "gecis": null,
           "site": "ok",
           "search": "ok",
           "detail": "ok",
-          "video": "fail",
-          "reason": "video",
+          "video": "ok",
+          "reason": "frame",
           "host": "tlctv.com.tr",
           "redirect": "",
-          "tried": 2,
-          "failed": true,
+          "tried": 1,
+          "player": "media3",
+          "failed": false,
           "trial": false,
-          "fails": 5,
+          "fails": 0,
           "hold": false
         },
         {
@@ -2536,19 +3261,40 @@
           "src": "BTVault",
           "package": "verified",
           "version": 2,
-          "pin": "",
+          "pin": "tlctv.com.tr",
           "gecis": null,
           "site": "ok",
           "search": "ok",
           "detail": "ok",
-          "video": "fail",
-          "reason": "video",
+          "video": "ok",
+          "reason": "frame",
           "host": "tlctv.com.tr",
           "redirect": "",
-          "tried": 2,
+          "tried": 1,
+          "player": "media3",
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": false
+        },
+        {
+          "id": "Kekik__TLCtr",
+          "src": "Kekik",
+          "package": "verified",
+          "version": 19,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "ok",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "tlctv.com.tr",
+          "redirect": "",
+          "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 1,
           "hold": false
         }
       ]
@@ -2595,7 +3341,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         }
       ]
@@ -2622,7 +3368,7 @@
           "tried": 1,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         }
       ]
@@ -2649,7 +3395,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         }
       ]
@@ -2894,7 +3640,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         },
         {
@@ -2914,7 +3660,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         }
       ]
@@ -2937,6 +3683,26 @@
           "video": "unknown",
           "reason": "no_result",
           "host": "selcukflix.app",
+          "redirect": "",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__IzleAI",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 5,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "selcukflix.com",
           "redirect": "",
           "tried": 0,
           "failed": false,
@@ -2968,7 +3734,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         }
       ]
@@ -2995,7 +3761,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         }
       ]
@@ -3022,7 +3788,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         }
       ]
@@ -3077,7 +3843,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": false
         },
         {
@@ -3097,7 +3863,74 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
+          "hold": false
+        },
+        {
+          "id": "UlgenCS3__WebteIzleProvider",
+          "src": "UlgenCS3",
+          "package": "verified",
+          "version": 8,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "unknown",
+          "reason": "links",
+          "host": "webteizle.info",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__WebteIzle",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 15,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "webteizle.click",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        }
+      ]
+    },
+    {
+      "ad": "XPrime",
+      "durum": "gizli",
+      "secili": null,
+      "kaynaklar": [
+        {
+          "id": "BTVault__XPrime",
+          "src": "BTVault",
+          "package": "verified",
+          "version": 2,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "unknown",
+          "reason": "links",
+          "host": "api.themoviedb.org",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
           "hold": false
         }
       ]
@@ -3123,6 +3956,26 @@
           "redirect": "",
           "tried": 1,
           "player": "android",
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__FullHDFilm",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 12,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "fullhdfilm.site",
+          "redirect": "",
+          "tried": 0,
           "failed": false,
           "trial": false,
           "fails": 0,
@@ -3180,6 +4033,80 @@
       ]
     },
     {
+      "ad": "TRanimaci",
+      "durum": "gizli",
+      "secili": null,
+      "kaynaklar": [
+        {
+          "id": "Kekik__TRanimaci",
+          "src": "Kekik",
+          "package": "verified",
+          "version": 19,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "tranimaci.com",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        }
+      ]
+    },
+    {
+      "ad": "TurkAnime",
+      "durum": "gizli",
+      "secili": null,
+      "kaynaklar": [
+        {
+          "id": "Kekik__TurkAnime",
+          "src": "Kekik",
+          "package": "verified",
+          "version": 14,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "turkanime.tv",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        },
+        {
+          "id": "KekikArsiv__TurkAnime",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 1,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "turkanime.co",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 1,
+          "hold": false
+        }
+      ]
+    },
+    {
       "ad": "CanliSporProvider",
       "durum": "oynadi",
       "secili": "UlgenCS3__CanliSporProvider",
@@ -3229,7 +4156,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 5,
+          "fails": 6,
           "hold": true
         }
       ]
@@ -3260,6 +4187,87 @@
           "hold": true
         }
       ]
+    },
+    {
+      "ad": "KoreanTurk",
+      "durum": "gizli",
+      "secili": null,
+      "kaynaklar": [
+        {
+          "id": "KekikArsiv__KoreanTurk",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 5,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "koreanturk.com",
+          "redirect": "",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": false
+        }
+      ]
+    },
+    {
+      "ad": "SuperFilmGeldi",
+      "durum": "inceleme",
+      "secili": null,
+      "kaynaklar": [
+        {
+          "id": "KekikArsiv__SuperFilmGeldi",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 3,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "review",
+          "reason": "domain",
+          "host": "superfilmgeldi.me",
+          "redirect": "",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": true
+        }
+      ]
+    },
+    {
+      "ad": "UgurFilm",
+      "durum": "gizli",
+      "secili": null,
+      "kaynaklar": [
+        {
+          "id": "KekikArsiv__UgurFilm",
+          "src": "KekikArsiv",
+          "package": "verified",
+          "version": 3,
+          "pin": "",
+          "gecis": null,
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "ugurfilm8.com",
+          "redirect": "",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": false
+        }
+      ]
     }
   ],
   "engelli": [
@@ -3267,8 +4275,8 @@
     "InatBoxBC",
     "InatBoxProvider"
   ],
-  "topluluk": "ok",
   "korunan": 0,
-  "gizli": 51,
-  "bekleyen": 18
+  "gizli": 52,
+  "bekleyen": 21,
+  "topluluk": "ok"
 }
