@@ -262,5 +262,111 @@ class Catalog(unittest.TestCase):
         self.assertEqual(r[2]["adaylar"]["MRC"],["Yeni"])
         self.assertEqual(len(r[0]),2)
 
+    def visible(self, result, prior=None, now=1800000000):
+        return app.installable(*result,prior or {},now)
+
+    def test_public_downloads_never_include_disabled_or_unmeasured(self):
+        old=self.step()
+        self.assertEqual([p["internalName"] for p in self.visible(old)],["Film"])
+        self.assertEqual(old[2]["gizli"],1)
+        a=self.step("fail",old=old,hours=6)
+        self.assertEqual(self.visible(a),[])
+        self.assertEqual(a[2]["etkin"],0)
+        b=self.step("fail",old=a,hours=12)
+        self.assertTrue(any(p["status"]==0 for p in b[0]))
+        self.assertEqual(self.visible(b),[])
+        self.assertTrue(all(not x["secili"] for x in b[2]["liste"]))
+
+    def test_hidden_returns_only_on_a_frame(self):
+        a=self.step("fail")
+        b=self.step("fail",old=a,hours=6)
+        self.assertEqual(self.visible(b),[])
+        b=([],b[1],b[2])
+        c=self.step("unknown",old=b,hours=12)
+        self.assertEqual(self.visible(c),[])
+        d=self.step("unknown","ok",old=([],c[1],c[2]),hours=18)
+        public=self.visible(d)
+        self.assertEqual(len(public),1)
+        self.assertEqual(public[0]["status"],1)
+        self.assertEqual(public[0]["internalName"],"Film")
+        self.assertEqual(public[0]["repositoryUrl"],app.SOURCES["BTVault"])
+        self.assertEqual(d[2]["yedek"],1)
+        e=self.step("ok","ok",old=(public,d[1],d[2]),hours=24)
+        self.assertEqual(self.visible(e)[0]["repositoryUrl"],app.SOURCES["MRC"])
+
+    def test_protection_for_recent_verified_package_only(self):
+        old=self.step()
+        self.visible(old)
+        prev=old[1]["son_kare"]
+        for hours,expect in [(6,1),(13,0)]:
+            r=self.step("unknown",old=old,hours=hours)
+            r[2]["koruma"]=True
+            self.assertEqual(len(self.visible(r,prev,1800000000+hours*3600)),expect)
+            self.assertEqual(r[2]["goruntu"],0)
+            self.assertEqual(r[2]["korunan"],expect)
+        r=self.step("fail",old=old,hours=6)
+        r[2]["koruma"]=True
+        self.assertEqual(self.visible(r,prev,1800021600),[])
+
+    def test_mismatched_file_or_held_domain_excluded_from_public(self):
+        for mode in ("hash","review","disabled","no_frame","trial"):
+            a=self.step()
+            p=self.film(a)
+            r=next(x for x in a[2]["liste"] if x["ad"]=="Film")
+            if mode=="hash":p["fileHash"]="sha256-"+"c"*64
+            if mode=="review":r["kaynaklar"][0]["hold"]=True
+            if mode=="disabled":p["status"]=0
+            if mode=="no_frame":r["kaynaklar"][0]["tried"]=0
+            if mode=="trial":r["durum"]="cihaz"
+            self.assertEqual(self.visible(a),[])
+
+    def test_real_publication_writes_clean_files(self):
+        bun=self.bundle()
+        item=bun[3]["MRC__Film"]["item"]
+        obs=dict(id="MRC__Film",hash=item["fileHash"],site="ok",detail="ok",
+                 search="ok",host="film.net",reason="frame",video="ok",tried=1)
+        base=app.target("test/seyir","main")
+        from unittest.mock import patch
+        with patch.dict(app.os.environ,{"GITHUB_STEP_SUMMARY":""}):
+            rep=app.publish(self.folder,bun,base,"10-1",1800000000,{obs["id"]:obs})
+        self.assertEqual(rep["etkin"],1)
+        self.assertEqual(app.read(self.folder/"repo.json",{})["pluginLists"],[base+"/plugins.json"])
+        self.assertEqual([p["status"] for p in app.read(self.folder/"plugins.json",[])],[1])
+        self.assertEqual(len(app.read(self.folder/"kayit.json",{})["aday"]),3)
+        self.assertIn("İndirme listesinden gizlenenler",(self.folder/"KATALOG.md").read_text())
+
+    def test_archive_is_exactly_pinned(self):
+        self.cfg["secim"]["KekikArsiv"]=["UgurFilm"]
+        r=self.add("KekikArsiv","UgurFilm")
+        dest=app.raw("KekikArsiv",app.ARCHIVE_REV)
+        orig=app.raw("KekikArsiv",REV)
+        self.policy["arsiv_ozetleri"]={"UgurFilm":r.pop("fileHash")}
+        self.rows[dest+"plugins.json"]=self.rows.pop(orig+"plugins.json")
+        self.files[dest+"UgurFilm.cs3"]=self.files.pop(orig+"UgurFilm.cs3")
+        index=self.get(dest+"plugins.json").encode()
+        self.files[dest+"plugins.json"]=index
+        del self.rows[dest+"plugins.json"]
+        from unittest.mock import patch
+        with patch.object(app,"ARCHIVE_INDEX",hashlib.sha256(index).hexdigest()):
+            item=self.bundle()[3]["KekikArsiv__UgurFilm"]
+            self.assertEqual(item["state"],"verified")
+            self.assertIn(app.ARCHIVE_REV,item["item"]["url"])
+            self.policy["arsiv_ozetleri"]["UgurFilm"]="sha256-"+"e"*64
+            self.assertEqual(self.bundle()[3]["KekikArsiv__UgurFilm"]["state"],"broken")
+            self.files[dest+"plugins.json"]=index+b" "
+            with self.assertRaises(ValueError):
+                app.source_index("KekikArsiv",self.get)
+        self.policy["arsiv_ozetleri"].clear()
+        with self.assertRaises(ValueError):self.bundle()
+
+    def test_expected_movie_and_series_candidates(self):
+        _,rules,groups=app.settings(Path(app.__file__).parent)
+        self.assertIn("KekikArsiv__DiziBox",groups["DiziBox"])
+        self.assertIn("BTVault__DiziBox",groups["DiziBox"])
+        self.assertIn("KekikArsiv__FullHDFilm",groups["FullHDFilm"])
+        self.assertIn("UlgenCS3__FullHDFilmizleseneProvider",groups["FullHDFilmizlesene"])
+        self.assertNotIn("InatBox",rules["arsiv_ozetleri"])
+        self.assertEqual(len(groups["DiziBox"]),len(set(groups["DiziBox"])))
+
 if __name__=="__main__":
     unittest.main()
