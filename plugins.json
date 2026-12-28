@@ -42,7 +42,7 @@
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/Anizm.cs3",
-    "status": 0,
+    "status": 1,
     "version": 5,
     "apiVersion": 1,
     "name": "Anime ve çizgi film · Anizm",
@@ -50,7 +50,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "Anizm · Pasif",
+    "description": "Anizm · MRC v5 · Görüntü doğrulandı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Anime"
@@ -426,7 +426,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DDizi · MRC v6 · Görüntü doğrulandı",
+    "description": "DDizi · MRC v6 · Son örnek açılmadı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries"
@@ -593,7 +593,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DiziMag · MRC v4 · Son örnek açılmadı",
+    "description": "DiziMag · MRC v4 · Görüntü doğrulandı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries"
