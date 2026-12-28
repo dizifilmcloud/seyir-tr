@@ -4,13 +4,13 @@
 
 [CloudStream depo adresi](https://raw.githubusercontent.com/dizifilmcloud/seyir-tr/main/repo.json) · [Tüm ölçümler](https://raw.githubusercontent.com/dizifilmcloud/seyir-tr/main/durum.json)
 
-| Etkin | İlk kare geldi | Yedekte | Pasif | İncelemede |
-|---:|---:|---:|---:|---:|
-| 43 | 25 | 0 | 25 | 8 |
+| İndirilebilir | İlk kare geldi | Seçilen yedek | Listeden gizli | Pasif | İncelemede |
+|---:|---:|---:|---:|---:|---:|
+| 25 | 25 | 0 | 51 | 25 | 8 |
 
 122 paket dosya denetiminden geçti. Android’den 122 sonuç geldi. 42 adayda video denemesi başlatıldı. İlk kare sayısına seçilen yedekler dâhil. Her ölçüm o andaki örnekle sınırlı. Çizgi, o aşama için kesin sonuç alınamadığını gösterir.
 
-**Cihazında dene** yazan 2 eklenti indirilebilir. Bunlarda oynatma doğrulanmadı. Video sütununda Geçti yazanlara öncelik ver.
+CloudStream yalnızca indirilebilir listedeki eklentileri gösterir. Gizlenenler arasında 18 doğrulama bekleyen, 25 pasif ve 8 incelemede olan kaynak var. Denetimler sürer. Bir örnek oynatılınca uygun kaynak listeye otomatik döner.
 
 **Ayrı topluluk listesi** · Kekik İnatBox v30, sabit paket özeti eşleşti. Oynatma ve beIN Sports erişimi doğrulanmadı. Bu paket ana tablonun dışındadır.
 
@@ -18,82 +18,87 @@
 
 | Eklenti | Durum | Seçilen | Site | Arama | İçerik | Video | Açıklama |
 |---|---|---|---|---|---|---|---|
-| AnimeciX | Pasif | — | — | Hata | — | — | Örnek bulunamadı |
 | Anizium | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | Anizm | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | AsyaAnimeleri | Görüntü geldi | MRC | Geçti | Hata | Geçti | Geçti | İlk görüntü karesi alındı |
-| AsyaWatch | Pasif | — | — | Hata | — | — | Örnek bulunamadı |
 | Atv | Görüntü geldi | MRC | Geçti | Hata | Geçti | Geçti | İlk görüntü karesi alındı |
 | BelgeselX | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | BirAsyaDizi | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | CanliSporProvider | Görüntü geldi | UlgenCS3 | Geçti | Hata | Geçti | Geçti | İlk görüntü karesi alındı |
 | CanliTV | Görüntü geldi | BTVault | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
-| CizgiDizi | Önceki sürüm | MRC | — | — | — | — | Örnek bulunamadı |
-| CizgiMax | Pasif | — | — | Hata | — | — | Örnek bulunamadı |
-| CizgiVeDizi | Önceki sürüm | MRC | Geçti | Hata | Geçti | — | Desteklenmeyen veya korumalı akış |
-| DDizi | Tek hata | MRC | Geçti | Hata | Geçti | — | Video bağlantısı yok |
-| DiziBal | Önceki sürüm | MRC | — | — | — | — | Örnek bulunamadı |
-| DiziBol | Önceki sürüm | MRC | — | — | — | — | Örnek bulunamadı |
-| DiziBox | Önceki sürüm | MRC | — | Hata | — | — | Örnek bulunamadı |
 | DiziGom | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı (Media3) |
-| DiziKorea | Önceki sürüm | MRC | Geçti | Geçti | — | — | Örnek bulunamadı |
 | DiziLife | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
-| Dizilla | İncelemede | — | — | — | — | — | Kaynak okunamadı |
 | DiziMag | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı (Media3) |
-| DiziMom | Cihazında dene | MRC | — | Hata | — | — | Örnek bulunamadı |
+| FilmEkseni | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
+| FullHDFilm | Görüntü geldi | Kekik | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
+| HdFilmCehennemi2 | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
+| LoveFilm | Görüntü geldi | MRC | Geçti | Hata | Geçti | Geçti | İlk görüntü karesi alındı |
+| MRC-Live | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
+| RareFilmm | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
+| RecTV | Görüntü geldi | Kekik | Geçti | Hata | Geçti | Geçti | İlk görüntü karesi alındı |
+| RecTVBC | Görüntü geldi | MRC | Geçti | Hata | Geçti | Geçti | İlk görüntü karesi alındı |
+| Showtv | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
+| SinemaCX | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
+| Sinezy | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
+| Startv | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
+| vavooSpor | Görüntü geldi | BTVault | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
+| YesilCamTv | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
+
+## İndirme listesinden gizlenenler
+
+| Eklenti | Durum | Seçilen | Site | Arama | İçerik | Video | Açıklama |
+|---|---|---|---|---|---|---|---|
+| AnimeciX | Pasif | — | — | Hata | — | — | Örnek bulunamadı |
+| AsyaWatch | Pasif | — | — | Hata | — | — | Örnek bulunamadı |
+| CizgiDizi | Gizli | — | — | — | — | — | Örnek bulunamadı |
+| CizgiMax | Pasif | — | — | Hata | — | — | Örnek bulunamadı |
+| CizgiVeDizi | Gizli | — | Geçti | Hata | Geçti | — | Desteklenmeyen veya korumalı akış |
+| DDizi | Gizli | — | Geçti | Hata | Geçti | — | Video bağlantısı yok |
+| DiziBal | Gizli | — | — | — | — | — | Örnek bulunamadı |
+| DiziBol | Gizli | — | — | — | — | — | Örnek bulunamadı |
+| DiziBox | Gizli | — | — | Hata | — | — | Örnek bulunamadı |
+| DiziKorea | Gizli | — | Geçti | Geçti | — | — | Örnek bulunamadı |
+| Dizilla | İncelemede | — | — | — | — | — | Kaynak okunamadı |
+| DiziMom | Gizli | — | — | Hata | — | — | Örnek bulunamadı |
 | DiziPal | İncelemede | — | — | — | — | İncele | Alan adı incelemede |
 | DiziPal2 | İncelemede | — | — | — | — | İncele | Alan adı incelemede |
-| DiziPalOrijinal | Cihazında dene | MRC | — | — | — | — | Örnek bulunamadı |
-| DiziPod | Önceki sürüm | MRC | — | Hata | — | — | Örnek bulunamadı |
-| DiziYou | Önceki sürüm | MRC | — | Hata | — | — | Örnek bulunamadı |
-| DMax | Önceki sürüm | MRC | — | — | — | — | Örnek bulunamadı |
-| DramaDizilerim | Önceki sürüm | MRC | — | Hata | — | — | Örnek bulunamadı |
-| FilmEkseni | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
+| DiziPalOrijinal | Gizli | — | — | — | — | — | Örnek bulunamadı |
+| DiziPod | Gizli | — | — | Hata | — | — | Örnek bulunamadı |
+| DiziYou | Gizli | — | — | Hata | — | — | Örnek bulunamadı |
+| DMax | Gizli | — | — | — | — | — | Örnek bulunamadı |
+| DramaDizilerim | Gizli | — | — | Hata | — | — | Örnek bulunamadı |
 | FilmIzyon | Pasif | — | Geçti | Geçti | Geçti | Hata | Görüntü başlamadı |
-| FilmMakinesi | Önceki sürüm | MRC | — | — | — | — | Örnek bulunamadı |
+| FilmMakinesi | Gizli | — | — | — | — | — | Örnek bulunamadı |
 | FilmModu | Pasif | — | Geçti | Geçti | Geçti | Hata | Görüntü başlamadı |
-| FullHDFilm | Görüntü geldi | Kekik | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | FullHDFilmizlesene | Pasif | — | Geçti | Geçti | Geçti | Hata | Görüntü başlamadı |
 | HDFilmCehennemi | İncelemede | — | — | — | — | İncele | Alan adı incelemede |
-| HdFilmCehennemi2 | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | HDFilmDelisi | Pasif | — | Geçti | Hata | — | — | Örnek bulunamadı |
 | HDFilmIzle | Pasif | — | Geçti | Hata | Geçti | — | Video bağlantısı yok |
-| IzleAI | Önceki sürüm | BTVault | — | — | — | — | Örnek bulunamadı |
+| IzleAI | Gizli | — | — | — | — | — | Örnek bulunamadı |
 | JetFilmizle | İncelemede | — | Geçti | Hata | — | — | Örnek bulunamadı |
 | KanalD | Pasif | — | Geçti | Geçti | Geçti | Hata | Görüntü başlamadı |
 | KultFilmler | Pasif | — | — | Hata | — | — | Örnek bulunamadı |
-| LoveFilm | Görüntü geldi | MRC | Geçti | Hata | Geçti | Geçti | İlk görüntü karesi alındı |
-| MRC-Live | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | MRC-Plus | Pasif | — | Geçti | Hata | Geçti | — | Video bağlantısı yok |
 | OpenAnime | Pasif | — | — | Hata | — | — | Örnek bulunamadı |
 | PatronSporProvider | İncelemede | — | Geçti | Geçti | Geçti | Hata | Görüntü başlamadı |
 | powerDizi | Pasif | — | Geçti | Geçti | Geçti | Hata | Görüntü başlamadı |
 | powerSinema | Pasif | — | Geçti | Geçti | Geçti | Hata | Görüntü başlamadı |
-| RareFilmm | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
-| RecTV | Görüntü geldi | Kekik | Geçti | Hata | Geçti | Geçti | İlk görüntü karesi alındı |
-| RecTVBC | Görüntü geldi | MRC | Geçti | Hata | Geçti | Geçti | İlk görüntü karesi alındı |
 | SelcukFlix | Pasif | — | — | Hata | — | — | Örnek bulunamadı |
 | SelcukSporIzleProvider | İncelemede | — | — | — | — | İncele | Alan adı incelemede |
-| SetFilmIzle | Önceki sürüm | MRC | Geçti | Geçti | Geçti | — | Desteklenmeyen veya korumalı akış |
+| SetFilmIzle | Gizli | — | Geçti | Geçti | Geçti | — | Desteklenmeyen veya korumalı akış |
 | SezonlukDizi | Pasif | — | Geçti | Geçti | Geçti | — | Video bağlantısı yok |
-| Showtv | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | Sinefy | Pasif | — | — | Hata | — | — | Örnek bulunamadı |
-| SinemaCX | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | SineWix | Pasif | — | — | — | — | — | Kaynak depoda pasif |
-| Sinezy | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | SporTV | Pasif | — | Geçti | Geçti | Geçti | Hata | Görüntü başlamadı |
-| Startv | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
 | Taraftarium24 | Pasif | — | — | — | — | — | Kaynak depoda pasif |
 | TLC | Pasif | — | Geçti | Geçti | Geçti | Hata | Görüntü başlamadı |
 | TRasyalog | Pasif | — | — | — | — | — | Kaynak depoda pasif |
 | Tv8 | Pasif | — | Geçti | Hata | Geçti | Hata | Görüntü başlamadı |
 | TvDiziler | Pasif | — | Geçti | Geçti | Geçti | — | Video bağlantısı yok |
 | UltraFilmizle | İncelemede | — | — | — | — | İncele | Alan adı incelemede |
-| vavooSpor | Görüntü geldi | BTVault | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
-| WebdramaTurkey2 | Önceki sürüm | MRC | — | Hata | — | — | Örnek bulunamadı |
+| WebdramaTurkey2 | Gizli | — | — | Hata | — | — | Örnek bulunamadı |
 | WebteIzle | Pasif | — | Geçti | Geçti | Geçti | — | Video bağlantısı yok |
-| YabanciDizi | Önceki sürüm | MRC | — | Hata | — | — | Örnek bulunamadı |
-| YesilCamTv | Görüntü geldi | MRC | Geçti | Geçti | Geçti | Geçti | İlk görüntü karesi alındı |
+| YabanciDizi | Gizli | — | — | Hata | — | — | Örnek bulunamadı |
 
 ## Ana ve yedek kaynaklar
 

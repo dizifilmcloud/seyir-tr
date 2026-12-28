@@ -1,6 +1,24 @@
 # Kaynaklar ve denetim kapsamı
 
-**26 Aralık 2026** · Dört dağıtım kaynağında 76 ana ve 38 yedek kayıt incelendi. 111 paket dosya denetiminden geçti. Son Android ölçümlerini görmek için [durum panelini](KATALOG.md) aç.
+## 28 Aralık 2026 güncellemesi
+
+82 kaynak için ana ve yedek sürümler dahil 181 aday tanımlı. Bu sayı dağıtım kaynaklarında kapatılmış paketleri de kapsar. Denetimi tamamlayan ve görüntü verenlerin sayısı her çalışmada değişir. [Son ölçümlere bak](KATALOG.md).
+
+| Dağıtım | Aday | Seçim |
+|---|---:|---|
+| MRC | 63 | Ana kaynaklar |
+| BTVault | 29 | Türkçe film, dizi, animasyon, belgesel ve canlı TV |
+| Kekik (feroxx) | 34 | Güncel sürümler ve yedekler |
+| UlgenCS3 | 29 | Aynı siteler için ek sürümler ve canlı yayınlar |
+| Kekik arşivi (keyiflerolsun) | 26 | Dosya özetleri sabitlenmiş arşiv sürümleri |
+
+[Arşiv dalının son halinde](https://github.com/keyiflerolsun/Kekik-cloudstream/tree/fa8b4a7fbcabf11a78eb7802bdb3ff9e1849f728) eklenti listesi duruyor ancak paket dosyaları kaldırılmış. Aynı listeyi içeren [12 Mart 2025 tarihli tam dağıtım](https://github.com/keyiflerolsun/Kekik-cloudstream/tree/264903a5655eebe93992f96af84586e6eb4c94d2) ve [kaynak kodu](https://github.com/keyiflerolsun/Kekik-cloudstream/tree/5c6cef5499fa571e22d1adc6f4503143cd9fd8a1) esas alındı. [Lisans](https://github.com/keyiflerolsun/Kekik-cloudstream/blob/master/LICENSE). Paketler değiştirilmeden kendi kaynaklarına yönlendirilir. Arşiv dizini ve her seçili dosya SHA-256 özetiyle kontrol edilir. Arşiv sürümlerine güncel sürümlerden sonra bakılır. Dosya eşleşmesi tek başına kod güvenliği veya site güncelliği kanıtı değildir.
+
+DiziBox için beş, FullHDFilm için iki, FullHDFilmizlesene için dört, HDFilmIzle için iki aday var. Aynı ad altındaki sürümler aynı siteye bağlanabilir. Bir siteye ulaşılamaması tüm sürümleri etkileyebilir. Kimlik ve paket denetimlerinden sonra örnek video karesini alan bir sürüm gösterilir. Ana listede pasif ve doğrulanamayan kayıtlar görünmez. Üçüncü taraf topluluk listesi ayrıdır.
+
+## İlk inceleme · 26 Aralık 2026
+
+Dört dağıtım kaynağında 76 ana ve 38 yedek kayıt incelendi. 111 paket dosya denetiminden geçti. Son Android ölçümlerini görmek için [durum panelini](KATALOG.md) aç.
 
 | Kaynak | Dosya kontrolünü geçen | Ana | Yedek adayı | İncelenen dizin |
 |---|---:|---:|---:|---|
@@ -25,7 +43,7 @@ Eklenti adresi izinli depo ve sabit commit üzerinden kurulur. Dosya boyutu, ar�
 
 1. [CloudStream v4.9.1](https://github.com/recloudstream/cloudstream/releases/tag/v4.9.1) ve derleme bağımlılığı sabit özetlerle doğrulanır. Denetleyici sadece geçici Android ortamına eklenir. Katalogda yer almaz.
 2. Sağlayıcının ana sayfası ve eklentinin döndürdüğü sayfa sonuçları kontrol edilir. Örneğin başlığıyla arama denenir. Sonuç yoksa ana sayfadaki örnek de kullanılabilir. Filmlerde içerik, dizilerde bir bölüm açılır. Canlı spor ve belirlenen canlı TV sağlayıcılarında canlı türü aranır.
-3. Bir kaynakta en fazla iki içerik ve toplam iki video bağlantısı denenir. Desteklenen HTTPS video ve HLS akışlarıyla sınırlıdır. Dizi örneğinde Android oynatıcıdan sonuç gelmezse uygulamanın içindeki Media3 oynatıcı da aynı bağlantıyı dener. Media3 için yalnızca ilk video karesi bildirimi başarı sayılır. DRM korumalı yayınlar denenmez. Android oynatıcı [ilk görüntü karesini](https://developer.android.com/reference/android/media/MediaPlayer#MEDIA_INFO_VIDEO_RENDERING_START) bildirdiğinde oynatma durdurulur.
+3. Bir kaynakta en fazla iki içerik ve toplam iki video bağlantısı denenir. Desteklenen HTTPS video ve HLS akışlarıyla sınırlıdır. Film veya dizi örneğinde Android oynatıcıdan sonuç gelmezse uygulamanın içindeki Media3 oynatıcı da aynı bağlantıyı dener. Media3 için yalnızca ilk video karesi bildirimi başarı sayılır. DRM korumalı yayınlar denenmez. Android oynatıcı [ilk görüntü karesini](https://developer.android.com/reference/android/media/MediaPlayer#MEDIA_INFO_VIDEO_RENDERING_START) bildirdiğinde oynatma durdurulur.
 4. Rapor yalnızca kaynak bilgilerini, paket özetlerini, alan adlarını, durum kodlarını ve sayaçları kullanır. Video, çerez veya doğrudan medya bağlantısı kataloğa kaydedilmez.
 5. İkinci makine adayları yeniden denetler ve seçimi yayımlar. CloudStream’in [güncelleme kuralları](https://github.com/recloudstream/cloudstream/blob/v4.9.1/app/src/main/java/com/lagradost/cloudstream3/plugins/PluginManager.kt) geçerlidir.
 

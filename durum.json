@@ -1,9 +1,9 @@
 {
-  "surum": 2,
+  "surum": 3,
   "saat": "2026-12-28T04:34:06+03:00",
-  "etkin": 43,
+  "etkin": 25,
   "olcum": 122,
-  "cihaz": 2,
+  "cihaz": 0,
   "denenen": 42,
   "paket": 122,
   "goruntu": 25,
@@ -385,8 +385,8 @@
     },
     {
       "ad": "CizgiDizi",
-      "durum": "korundu",
-      "secili": "MRC__CizgiDizi",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__CizgiDizi",
@@ -459,8 +459,8 @@
     },
     {
       "ad": "CizgiVeDizi",
-      "durum": "korundu",
-      "secili": "MRC__CizgiVeDizi",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__CizgiVeDizi",
@@ -486,8 +486,8 @@
     },
     {
       "ad": "DDizi",
-      "durum": "uyari",
-      "secili": "MRC__DDizi",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DDizi",
@@ -573,8 +573,8 @@
     },
     {
       "ad": "DiziBal",
-      "durum": "korundu",
-      "secili": "MRC__DiziBal",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziBal",
@@ -600,8 +600,8 @@
     },
     {
       "ad": "DiziBol",
-      "durum": "korundu",
-      "secili": "MRC__DiziBol",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziBol",
@@ -627,8 +627,8 @@
     },
     {
       "ad": "DiziBox",
-      "durum": "korundu",
-      "secili": "MRC__DiziBox",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziBox",
@@ -782,8 +782,8 @@
     },
     {
       "ad": "DiziKorea",
-      "durum": "korundu",
-      "secili": "MRC__DiziKorea",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziKorea",
@@ -1012,8 +1012,8 @@
     },
     {
       "ad": "DiziMom",
-      "durum": "cihaz",
-      "secili": "MRC__DiziMom",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziMom",
@@ -1173,8 +1173,8 @@
     },
     {
       "ad": "DiziPalOrijinal",
-      "durum": "cihaz",
-      "secili": "MRC__DiziPalOrijinal",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziPalOrijinal",
@@ -1220,8 +1220,8 @@
     },
     {
       "ad": "DiziPod",
-      "durum": "korundu",
-      "secili": "MRC__DiziPod",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziPod",
@@ -1307,8 +1307,8 @@
     },
     {
       "ad": "DiziYou",
-      "durum": "korundu",
-      "secili": "MRC__DiziYou",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziYou",
@@ -1394,8 +1394,8 @@
     },
     {
       "ad": "DMax",
-      "durum": "korundu",
-      "secili": "MRC__DMax",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DMax",
@@ -1441,8 +1441,8 @@
     },
     {
       "ad": "DramaDizilerim",
-      "durum": "korundu",
-      "secili": "MRC__DramaDizilerim",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DramaDizilerim",
@@ -1523,8 +1523,8 @@
     },
     {
       "ad": "FilmMakinesi",
-      "durum": "korundu",
-      "secili": "MRC__FilmMakinesi",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__FilmMakinesi",
@@ -2141,8 +2141,8 @@
     },
     {
       "ad": "SetFilmIzle",
-      "durum": "korundu",
-      "secili": "MRC__SetFilmIzle",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__SetFilmIzle",
@@ -2683,8 +2683,8 @@
     },
     {
       "ad": "WebdramaTurkey2",
-      "durum": "korundu",
-      "secili": "MRC__WebdramaTurkey2",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__WebdramaTurkey2",
@@ -2730,8 +2730,8 @@
     },
     {
       "ad": "YabanciDizi",
-      "durum": "korundu",
-      "secili": "MRC__YabanciDizi",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__YabanciDizi",
@@ -2921,8 +2921,8 @@
     },
     {
       "ad": "IzleAI",
-      "durum": "korundu",
-      "secili": "BTVault__IzleAI",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "BTVault__IzleAI",
@@ -3267,5 +3267,8 @@
     "InatBoxBC",
     "InatBoxProvider"
   ],
-  "topluluk": "ok"
+  "topluluk": "ok",
+  "korunan": 0,
+  "gizli": 51,
+  "bekleyen": 18
 }

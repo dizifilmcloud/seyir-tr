@@ -74,16 +74,24 @@
       "powerSinema",
       "SporTV",
       "vavooSpor",
-      "WebteIzle"
+      "WebteIzle",
+      "XPrime"
     ],
     "Kekik": [
       "FullHDFilm",
-      "RecTV"
+      "RecTV",
+      "TRanimaci",
+      "TurkAnime"
     ],
     "UlgenCS3": [
       "CanliSporProvider",
       "PatronSporProvider",
       "SelcukSporIzleProvider"
+    ],
+    "KekikArsiv": [
+      "KoreanTurk",
+      "SuperFilmGeldi",
+      "UgurFilm"
     ]
   }
 }

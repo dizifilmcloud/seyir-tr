@@ -1,7 +1,9 @@
 {
   "yedekler": {
     "AnimeciX": {
-      "BTVault": "AnimeciX"
+      "BTVault": "AnimeciX",
+      "Kekik": "AnimeciX",
+      "KekikArsiv": "AnimeciX"
     },
     "Anizm": {
       "UlgenCS3": "AnizmProvider"
@@ -13,13 +15,16 @@
       "BTVault": "AsyaWatch"
     },
     "BelgeselX": {
-      "BTVault": "BelgeselX"
+      "BTVault": "BelgeselX",
+      "Kekik": "BelgeselX",
+      "KekikArsiv": "BelgeselX"
     },
     "CanliTV": {
       "Kekik": "CanliTV"
     },
     "CizgiMax": {
-      "Kekik": "CizgiMax"
+      "Kekik": "CizgiMax",
+      "KekikArsiv": "CizgiMax"
     },
     "DDizi": {
       "BTVault": "DDizi",
@@ -29,7 +34,8 @@
     "DiziBox": {
       "BTVault": "DiziBox",
       "Kekik": "DiziBox",
-      "UlgenCS3": "DiziBoxProvider"
+      "UlgenCS3": "DiziBoxProvider",
+      "KekikArsiv": "DiziBox"
     },
     "DiziGom": {
       "BTVault": "DiziGom",
@@ -37,23 +43,27 @@
     },
     "DiziKorea": {
       "Kekik": "DiziKorea",
-      "UlgenCS3": "DiziKoreaProvider"
+      "UlgenCS3": "DiziKoreaProvider",
+      "KekikArsiv": "DiziKorea"
     },
     "Dizilla": {
       "BTVault": "Dizilla",
       "Kekik": "Dizilla",
-      "UlgenCS3": "DizillaProvider"
+      "UlgenCS3": "DizillaProvider",
+      "KekikArsiv": "Dizilla"
     },
     "DiziMag": {
       "BTVault": "DiziMag"
     },
     "DiziMom": {
       "Kekik": "DiziMom",
-      "UlgenCS3": "DiziMomProvider"
+      "UlgenCS3": "DiziMomProvider",
+      "KekikArsiv": "DiziMom"
     },
     "DiziPal": {
       "Kekik": "DiziPal",
-      "UlgenCS3": "DiziPalProvider"
+      "UlgenCS3": "DiziPalProvider",
+      "KekikArsiv": "DiziPal"
     },
     "DiziPalOrijinal": {
       "Kekik": "DiziPalOriginal"
@@ -66,25 +76,41 @@
     "DiziYou": {
       "BTVault": "DiziYou",
       "Kekik": "DiziYou",
-      "UlgenCS3": "DiziYouProvider"
+      "UlgenCS3": "DiziYouProvider",
+      "KekikArsiv": "DiziYou"
     },
     "DMax": {
       "BTVault": "DMax"
     },
     "FilmMakinesi": {
-      "BTVault": "FilmMakinesi"
+      "BTVault": "FilmMakinesi",
+      "Kekik": "FilmMakinesi",
+      "UlgenCS3": "FilmMakinesiProvider",
+      "KekikArsiv": "FilmMakinesi"
     },
     "FilmModu": {
-      "BTVault": "FilmModu"
+      "BTVault": "FilmModu",
+      "Kekik": "FilmModu",
+      "UlgenCS3": "FilmModuProvider",
+      "KekikArsiv": "FilmModu"
+    },
+    "FullHDFilm": {
+      "KekikArsiv": "FullHDFilm"
     },
     "FullHDFilmizlesene": {
-      "Kekik": "FullHDFilmizlesene"
+      "Kekik": "FullHDFilmizlesene",
+      "UlgenCS3": "FullHDFilmizleseneProvider",
+      "KekikArsiv": "FullHDFilmizlesene"
     },
     "HDFilmCehennemi": {
-      "BTVault": "HDFilmCehennemi"
+      "BTVault": "HDFilmCehennemi",
+      "Kekik": "HDFilmCehennemi",
+      "UlgenCS3": "HDFilmCehennemiProvider",
+      "KekikArsiv": "HDFilmCehennemi"
     },
     "HdFilmCehennemi2": {
-      "BTVault": "HDFilmCehennemi2"
+      "BTVault": "HDFilmCehennemi2",
+      "UlgenCS3": "HDFilmCehennemi2Provider"
     },
     "HDFilmDelisi": {
       "Kekik": "HDFilmDelisi"
@@ -92,43 +118,66 @@
     "HDFilmIzle": {
       "UlgenCS3": "HDFilmIzleProvider"
     },
+    "IzleAI": {
+      "KekikArsiv": "IzleAI"
+    },
     "JetFilmizle": {
-      "BTVault": "JetFilmizle"
+      "BTVault": "JetFilmizle",
+      "Kekik": "JetFilmizle",
+      "UlgenCS3": "JetFilmizleProvider",
+      "KekikArsiv": "JetFilmizle"
     },
     "KultFilmler": {
-      "BTVault": "KultFilmler"
+      "BTVault": "KultFilmler",
+      "Kekik": "KultFilmler",
+      "UlgenCS3": "KultFilmlerProvider",
+      "KekikArsiv": "KultFilmler"
     },
     "RecTV": {
       "UlgenCS3": "RecTVProvider"
     },
     "SelcukFlix": {
-      "Kekik": "SelcukFlix"
+      "Kekik": "SelcukFlix",
+      "UlgenCS3": "SelcukFlixProvider"
     },
     "SetFilmIzle": {
-      "Kekik": "SetFilmIzle"
+      "Kekik": "SetFilmIzle",
+      "UlgenCS3": "SetFilmIzleProvider",
+      "KekikArsiv": "SetFilmIzle"
     },
     "SezonlukDizi": {
       "BTVault": "SezonlukDizi",
       "Kekik": "SezonlukDizi",
-      "UlgenCS3": "SezonlukDiziProvider"
+      "UlgenCS3": "SezonlukDiziProvider",
+      "KekikArsiv": "SezonlukDizi"
     },
     "SinemaCX": {
-      "Kekik": "SinemaCX"
+      "Kekik": "SinemaCX",
+      "UlgenCS3": "SinemaCXProvider",
+      "KekikArsiv": "SinemaCX"
     },
     "SineWix": {
-      "Kekik": "Sinewix"
+      "Kekik": "Sinewix",
+      "UlgenCS3": "SinewixProvider",
+      "KekikArsiv": "SineWix"
     },
     "TLC": {
-      "BTVault": "TLC"
+      "BTVault": "TLC",
+      "Kekik": "TLCtr"
     },
     "TRasyalog": {
       "Kekik": "TRasyalog"
+    },
+    "TurkAnime": {
+      "KekikArsiv": "TurkAnime"
     },
     "WebdramaTurkey2": {
       "Kekik": "WebdramaTurkey2"
     },
     "WebteIzle": {
-      "Kekik": "WebteIzle"
+      "Kekik": "WebteIzle",
+      "UlgenCS3": "WebteIzleProvider",
+      "KekikArsiv": "WebteIzle"
     },
     "YabanciDizi": {
       "BTVault": "YabanciDizi",
@@ -231,5 +280,33 @@
       "dizilla.la",
       "dizilla.so"
     ]
+  },
+  "arsiv_ozetleri": {
+    "AnimeciX": "sha256-a1733c659777665578397f93122b6fcf86e92507a55bf484a0f497adc00200a1",
+    "BelgeselX": "sha256-576107dcb513f76bfd9b1c2ea5575d6527dc74982795f2df327aaff5f38ba613",
+    "CizgiMax": "sha256-25657236a6ce02b89299f3da19b2a8d8a9ddd5cb2eac33b7675ad8c13b070004",
+    "DiziBox": "sha256-74697e678f7f156007834df73f8210c8c6cc435198ec21766b4e482e1625570c",
+    "DiziKorea": "sha256-7723c341e5902f2c7bd1848bb6b72c5d83f6541a25af646cfb83d3a73f0237b2",
+    "Dizilla": "sha256-4bb6a8cca92aa1ef09ae6b113d5c50a3bd36cc003bfb894312333e16f271c0ff",
+    "DiziMom": "sha256-796c026646a328714ff7515aba38441f8f9f713fb4f92a90069a0a0be99ddf06",
+    "DiziPal": "sha256-62ce63e917e584636428e995d2323c95bddc509103fc484b098c52e26b3df58f",
+    "DiziYou": "sha256-2b30f9beb9d457be5b3274349036d8b8c52b34cc54e635f4c39c1aafeba90942",
+    "FilmMakinesi": "sha256-8b019513a7bdbde01c4ef56ad1feebeb7e3f4a0732c604f2cda73c3de892cae8",
+    "FilmModu": "sha256-0ceacb562fce59a212f0ffa0fa54b59397d6321dfbec788efa7b99161c03cd45",
+    "FullHDFilm": "sha256-b480b4e8b8493dd3c1dbdc067316768e3787521b04859142e7f8ddd8c10b5cb5",
+    "FullHDFilmizlesene": "sha256-e50a7f404032490d5148a16a2052a4e707672e405b2688660600c9cde8dcf50d",
+    "HDFilmCehennemi": "sha256-71fa11d4e2577991efd5a4731baaa8e2374ed10717daf9e8ef0e69a04976fc30",
+    "IzleAI": "sha256-e85bbcc2610b60f21279daecf64898c3c38659f8124e5353dd2310ce6f27a46f",
+    "JetFilmizle": "sha256-34511682e1378e81998fdeec6d7e0ddea3bc99b6009cad81a13cbb666cc14a23",
+    "KoreanTurk": "sha256-2322e73c720fc88f0bd4053c810f431b11fe562a7729e075c6ebfc3b3a6845df",
+    "KultFilmler": "sha256-1af06637f66f65a48f7c6e55deeb9307d626259820883faa43bbac0d1d6f87eb",
+    "SetFilmIzle": "sha256-42737a129b8b9462b9401522346e5b5550b04b1dc24aa62c78f20bd84b449e94",
+    "SezonlukDizi": "sha256-ff98afa740083d18134785cd2c71bf4be829a157c7b909c8d8e9c05fb24bdff9",
+    "SinemaCX": "sha256-341d71ef66bfc63a46bbd2a5e20b8909fa6bf0d21f8c34044f68402795b4a7ab",
+    "SineWix": "sha256-2fc0230f535f9fc8fcea232f84817447c706d364f75bed67fa96f74a49e18aba",
+    "SuperFilmGeldi": "sha256-6af680ca5ea09883daf6ddedcaf99c605802912519ecb1fe791f1079a9d80bb2",
+    "TurkAnime": "sha256-9eaa2a05cc8adef724047bc2a533b1a27aa852151ada70734004ebff8600ecca",
+    "UgurFilm": "sha256-8b60c2e7f4547abc9f1310f4b6b24f17affbbd8c4cad286857d66634bdbace31",
+    "WebteIzle": "sha256-c48ba90d5e4b4b2dd2be42a84def06e2aa973e44f38230935b9688e84fa733a7"
   }
 }

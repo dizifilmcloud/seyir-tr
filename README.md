@@ -21,26 +21,19 @@ QR kod aynı HTTPS adresini içerir. Tarayıcıda metin açılırsa adresini kop
 
 </details>
 
-1. **Seyir TR** deposunu aç. Önce açıklamasında **Görüntü doğrulandı** veya **Yedek kaynaktan görüntü geldi** yazan eklentilere bak. [Durum panelindeki eklenti tablosunda](KATALOG.md#eklentiler) bu kayıtların **Video** sütununda **Geçti** yazar.
-2. İstediğin eklentilerin yanındaki indirme simgesine dokun. Ana sayfada kaynak adına dokunarak aralarında geçiş yap. Sık kullandığın kaynakları uzun basarak sabitleyebilirsin.
-3. Yedek seçimi ve yeni sürümlerin cihazına ulaşması için eklentilerin otomatik güncellenmesini etkinleştir. Aynı kaynağı birden fazla depodan indirdiysen kopyaları kontrol et.
+1. Depoyu daha önce eklediysen **Ayarlar → Güncellemeler ve Yedekleme → Eklentileri Güncelle** yolunu kullan. Otomatik eklenti güncellemelerini de açabilirsin.
+2. **Ayarlar → Eklentiler → Seyir TR** listesini aç. İstediğin eklentinin yanındaki indirme simgesine dokun. Ana sayfada kaynak adına dokunarak geçiş yapabilirsin.
+3. **Full HD Film İzle (FullHDFilm)**, **Full HD Film İzlesene** ve **HD Film İzle** ayrı eklentilerdir. DiziBox dahil her kaynak ancak bir örnek oynatabildiğinde indirme listesine girer. Aynı sitenin farklı sürümleri tek satırda gösterilir.
 
-## Oynatma ve yedekler
+Listeyi yenilemek önceden indirdiğin dosyaları kaldırmaz. Başka depoların listeleri ve cihazındaki eski eklentiler ayrıca görünebilir.
 
-GitHub Actions denetimleri Türkiye saatiyle **03.17, 09.17, 15.17 ve 21.17** için planlanır. Çalışma kuyruğunda gecikme olabilir. [Durum panelinde](KATALOG.md) denetim tarihine, seçilen kaynağa ve **Video** sütununa bak.
+## Yalnızca görüntü alınan eklentiler
 
-| Sonuç | Ne anlama gelir? |
-|---|---|
-| Görüntü geldi | Android oynatıcı, test edilen örnekten bir görüntü karesi aldı. |
-| Yedek seçildi | Ana kaynaktan sonuç alınamadı. O turda görüntü veren, önceden eşleştirilmiş bir yedek seçildi. |
-| Cihazında dene | İncelenen dizi yönlendirmesi tanımlı adresleri izliyor. Oynatma testinden olumlu sonuç alınamadı. |
-| Tek hata | Örnek açılamadı. Denetleyici ikinci kontrolü bekliyor. |
-| Önceki sürüm | Güncel ölçüm yetersiz kaldı. Önceki kayıt korunuyor. |
-| Pasif | Kaynak depo paketi kapattı veya uygun yedek olmadan iki ayrı denetim başarısız oldu. |
-| İncelemede | Paket bütünlüğü veya alan adı değişikliği kontrol gerektiriyor. |
-| Koruma açık | Yeterli sonuç yok. Genel bir kesinti yüzünden toplu kapatma yapılmıyor. |
+[Canlı durum paneli](KATALOG.md#eklentiler) önce indirilebilir eklentileri gösterir. Çalışmayan, doğrulama bekleyen veya pasif paketler yalnızca [inceleme tablosunda](KATALOG.md#indirme-listesinden-gizlenenler) görünür. Başarılı bir testten sonra uygun olanlar otomatik olarak geri gelir.
 
-Yedek seçimi cihaz eklentileri güncellediğinde etkili olur. Oynatılan video başka siteye taşınmaz. Aynı başlıklı her film, bölüm veya maçın erişilebilirliği ve kesintisiz oynatılması garanti edilemez. Coğrafi kısıtlamalar ve ağ bağlantısı sonucu etkileyebilir.
+GitHub Actions denetimleri Türkiye saatiyle **03.17, 09.17, 15.17 ve 21.17** için planlanır. GitHub kuyruğunda gecikme olabilir. Her denetimde ana sürüm ve yedekler ayrı ayrı sınanır. Android'de ilk video karesi gelirse o örnek başarılı sayılır. İndirme listesindeki her film ve bölümün her bağlantıda çalışması garanti edilemez.
+
+Ana sürüm görüntü vermezse aynı sitenin o turda başarılı olan yedeği seçilir. Seçim eklenti güncellemesiyle cihaza ulaşır. Genel bir test kesintisinde yalnızca aynı dosyaya ait son 12 saatlik başarılı ölçüm, yeni sonuç yoksa geçici olarak korunabilir. Bu kayıtlar panelde ayrıca belirtilir.
 
 ## İsteğe bağlı topluluk listesi
 

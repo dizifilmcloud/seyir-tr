@@ -24,14 +24,19 @@ SOURCES = {
     "MRC": "https://github.com/lepotane/MRC-builds",
     "BTVault": "https://github.com/baristomruk-max/BTVault",
     "Kekik": "https://github.com/feroxx/Kekik-cloudstream",
+    "KekikArsiv": "https://github.com/keyiflerolsun/Kekik-cloudstream",
     "UlgenCS3": "https://gitlab.com/ulgenzade/ulgencs3",
 }
+ARCHIVE_REV="264903a5655eebe93992f96af84586e6eb4c94d2"
+ARCHIVE_INDEX="2f9294e6b264faacb3432715ee31c0bcd3295a6825ae185b04db90f5a8e58706"
 ID = re.compile(r"[a-zA-Z0-9_-][a-zA-Z0-9_.-]{0,88}")
 SHA = re.compile(r"[0-9a-f]{40}")
 DIGEST = re.compile(r"sha256-[0-9a-f]{64}")
 SPORT = {"SporTV", "vavooSpor", "SelcukSporIzleProvider", "CanliSporProvider",
          "PatronSporProvider", "InatBox", "InatBoxBC", "RecTV", "RecTVBC", "Taraftarium24"}
 LABELS = {
+    "FullHDFilm": "Full HD Film İzle (FullHDFilm)",
+    "FullHDFilmizlesene": "Full HD Film İzlesene", "HDFilmIzle": "HD Film İzle",
     "SelcukSporIzleProvider": "SelçukSporİzle", "CanliSporProvider": "Canlı Spor",
     "PatronSporProvider": "Patronspor", "InatBox": "İnatBox", "InatBoxBC": "İnatBox BC",
     "CanliTV": "Canlı TV", "RecTVBC": "RecTV BC", "SelcukFlix": "SelçukFlix",
@@ -123,7 +128,13 @@ def download(url, limit=2 * 1024 * 1024):
                 raise
             time.sleep(2 ** attempt)
 
-def source_index(src, get, previous=None):
+def index_data(src, get, previous):
+    if src=="KekikArsiv":
+        # The archived branch tip lists missing packages. Only the last complete
+        # public release is eligible. Its manifest and each file are pinned.
+        body=get(raw(src,ARCHIVE_REV)+"plugins.json")
+        require(sha256(body).hexdigest()==ARCHIVE_INDEX,"Arşiv dizini doğrulanamadı")
+        return ARCHIVE_REV,body
     # No credentials in the test job. If the public branch API is temporarily
     # unavailable, use the last verified commit only for an identical live index.
     try:
@@ -143,6 +154,10 @@ def source_index(src, get, previous=None):
         commit = info["commit"]["id" if gitlab(src) else "sha"]
         require(isinstance(commit,str) and SHA.fullmatch(commit), "Kaynak sürümü okunamadı")
         body = get(raw(src, commit) + "plugins.json")
+    return commit,body
+
+def source_index(src, get, previous=None):
+    commit,body=index_data(src,get,previous)
     rows = parse(body)
     require(isinstance(rows, list) and 0 < len(rows) <= 1500, "Boş veya hatalı kaynak")
     index = {}
@@ -248,7 +263,7 @@ def repository(name, base, n):
 
 # V2 • Çalıştırma ve yayımlama farklı GitHub makinelerinde yapılır.
 HOST = re.compile(r"(?=.{1,190}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}")
-SERIES={"DDizi","SezonlukDizi","YabanciDizi","BirAsyaDizi","DramaDizilerim","WebdramaTurkey2",
+SERIES={"DDizi","SezonlukDizi","YabanciDizi","BirAsyaDizi","DramaDizilerim","WebdramaTurkey2","KoreanTurk",
         "TvDiziler","DiziBal","DiziBol","DiziBox","DiziGom","DiziKorea","DiziLife","Dizilla",
         "DiziMag","DiziMom","DiziPal","DiziPal2","DiziPalOrijinal","DiziPod","DiziYou"}
 BRANDS={"DiziGom":"dizigom","DiziLife":"dizi.life","Dizilla":"dizilla","DiziMag":"dizimag",
@@ -346,7 +361,8 @@ def settings(folder):
             for i,(s,k) in enumerate(choices):
                 require(s in SOURCES and ID.fullmatch(k) and not forbidden(k), "İzin verilmeyen kaynak")
                 require(k.removesuffix("Provider").casefold()==key.removesuffix("Provider").casefold()
-                        or (key,s,k)==("DiziPalOrijinal","Kekik","DiziPalOriginal"),
+                        or (key,s,k) in {("DiziPalOrijinal","Kekik","DiziPalOriginal"),
+                                         ("TLC","Kekik","TLCtr")},
                         "Yedek aynı sağlayıcıya ait olmalı")
                 uid=s+"__"+k
                 require(uid not in ids and (i==0 or s!=src),"Yinelenen yedek")
@@ -354,6 +370,10 @@ def settings(folder):
                 group_ids.append(uid)
             options[key]=group_ids
     require(type(policy["pasif_esigi"]) is int and 1<=policy["pasif_esigi"]<=6 and len(ids)<=240,"Denetim sınırı")
+    archive=policy.get("arsiv_ozetleri",{})
+    require(set(archive)=={uid.split("__",1)[1] for uid in ids if uid.startswith("KekikArsiv__")}
+            and all(isinstance(h,str) and DIGEST.fullmatch(h) for h in archive.values()),
+            "Arşiv seçimi ve dosya özetleri uyuşmuyor")
     for uid,h in policy["onayli_alanlar"].items():
         require(allowed_host(h) and uid in ids,"İzin verilen alan adı geçersiz")
     roots={u:k for k,uu in options.items() for u in uu}
@@ -394,6 +414,11 @@ def collect_v2(folder,write_packages=False,get=download,check=check_route):
         r=rows.get(key)
         if not r or type(r.get("status")) is not int or r["status"]!=1:
             return {**base,"state":"offline"}
+        if src=="KekikArsiv":
+            digest=policy["arsiv_ozetleri"][key]
+            if commit!=ARCHIVE_REV or r.get("fileHash") not in (None,digest):
+                return {**base,"state":"broken"}
+            r={**r,"fileHash":digest}
         # İkonlar yayın adresi ya da güvenilirlik kanıtı değildir.
         if any(forbidden(str(r.get(k,""))) for k in ("name","internalName","url")):
             return {**base,"state":"broken"}
@@ -430,7 +455,7 @@ def collect_v2(folder,write_packages=False,get=download,check=check_route):
                         "Eksik dizin")
                 sources[src]=(commit,rows)
                 revisions[src]=commit
-                other[src]=sorted(k for k,v in rows.items() if ID.fullmatch(k) and not forbidden(k)
+                other[src]=sorted(k for k,v in rows.items() if src!="KekikArsiv" and ID.fullmatch(k) and not forbidden(k)
                     and v.get("status")==1 and v.get("language")=="tr" and isinstance(v.get("tvTypes"),list)
                     and "NSFW" not in v["tvTypes"] and src+"__"+k not in selected)
             except Exception as exc:
@@ -459,6 +484,7 @@ def collect_v2(folder,write_packages=False,get=download,check=check_route):
         for i in range(max(len(v) for v in groups.values())):
             spec={a["id"]:{"hash":a["item"]["fileHash"],"host":a["host"],
                   "series":a["root"] in SERIES,"route":a.get("route",[]),
+                  "movie":a["root"] not in SERIES and group(a["root"],a["item"]["tvTypes"])=="Film",
                   "live":a["root"] in SPORT or a["root"] in ("CanliTV","MRC-Live","powerDizi","powerSinema")}
                   for a in result.values() if a["level"]==i and a["state"]=="verified"}
             if spec:save(work/f"tur-{i}.json",json.dumps(spec,separators=(",",":"))+"\n")
@@ -652,25 +678,76 @@ def resolve(bundle,old_state,old_list,rows,now,run):
     return output,{"aday":new_keys,"grup":state_groups},report
 
 
-LABEL={"oynadi":"Görüntü geldi","yedek":"Yedek seçildi","uyari":"Tek hata","korundu":"Önceki sürüm","cihaz":"Cihazında dene",
+def installable(candidates, state, report, prior, now):
+    """Separate monitoring records from the only plugin list read by CloudStream."""
+    records={r["internalName"]:r for r in candidates}
+    require(len(records)==len(candidates),"Aynı kaynak birden çok kez seçildi")
+    verified={}
+    shown=[]
+    for entry in report["liste"]:
+        name,uid=entry["ad"],entry["secili"]
+        package=records.get(name)
+        probe=next((s for s in entry["kaynaklar"] if s["id"]==uid),None)
+        available=(package and package.get("status")==1 and probe and not probe["hold"]
+                   and valid_previous(package,[uid])
+                   and state["grup"][name].get("hash")==package.get("fileHash")
+                   and state["aday"][uid].get("hash")==package.get("fileHash"))
+        passed=(available and entry["durum"] in ("oynadi","yedek") and probe["package"]=="verified"
+                and probe["reason"]=="frame" and probe["video"]=="ok" and probe["detail"]=="ok"
+                and probe["tried"]>0)
+        last=prior.get(name,{})
+        # A failed emulator must never promote an untested item. Keep a known-good
+        # release only during a system-wide outage, with the same ID and digest.
+        retain=(available and not passed and report["koruma"] and probe["reason"] in ("unknown","network")
+                and last.get("id")==uid and last.get("hash")==package["fileHash"]
+                and 0<=now-last.get("at",0)<=12*3600)
+        if not passed and not retain:
+            if entry["durum"] not in ("inceleme","pasif"):
+                entry["durum"]="gizli"
+            entry["secili"]=None
+            continue
+        item=dict(package)
+        key=LABELS.get(name,name)
+        section=group(name,item["tvTypes"])
+        item["name"]=key if key==section else f"{section} · {key}"
+        if passed:
+            verified[name]={"id":uid,"hash":item["fileHash"],"at":now}
+        else:
+            verified[name]=last
+            entry["durum"]="korundu"
+            item["description"]=f"{name} · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor"
+        shown.append(item)
+    shown.sort(key=lambda x:x["name"].casefold())
+    counts=Counter(e["durum"] for e in report["liste"])
+    report.update(surum=3,etkin=len(shown),goruntu=counts["oynadi"]+counts["yedek"],
+                  yedek=counts["yedek"],cihaz=0,korunan=counts["korundu"],
+                  gizli=len(report["liste"])-len(shown),bekleyen=counts["gizli"])
+    state["son_kare"]=verified
+    require(len(shown)==report["goruntu"]+report["korunan"],"Liste ve ölçüm sayısı uyuşmuyor")
+    require(all(p["status"]==1 and not forbidden(p["internalName"]) for p in shown),
+            "Yükleme listesinde pasif veya dışlanan eklenti var")
+    return shown
+
+LABEL={"oynadi":"Görüntü geldi","yedek":"Yedek seçildi","gizli":"Gizli","uyari":"Tek hata","korundu":"Son ölçüm korundu","cihaz":"Cihazında dene",
        "bekliyor":"Test bekliyor","pasif":"Pasif","inceleme":"İncelemede"}
 PHASE={"ok":"Geçti","fail":"Hata","unknown":"—","review":"İncele"}
 
 def panel(rep,base=None):
     lines=["# Seyir TR · Yayın kontrolü","",f"**{rep['saat'][:16].replace('T',' ')} · Türkiye saati**",""]
     if base:lines+=["[CloudStream depo adresi]("+base+"/repo.json) · [Tüm ölçümler]("+base+"/durum.json)",""]
-    lines+=["| Etkin | İlk kare geldi | Yedekte | Pasif | İncelemede |",
-            "|---:|---:|---:|---:|---:|",
-            f"| {rep['etkin']} | {rep['goruntu']} | {rep['yedek']} | {rep['pasif']} | {rep['inceleme']} |","",
+    lines+=["| İndirilebilir | İlk kare geldi | Seçilen yedek | Listeden gizli | Pasif | İncelemede |",
+            "|---:|---:|---:|---:|---:|---:|",
+            f"| {rep['etkin']} | {rep['goruntu']} | {rep['yedek']} | {rep.get('gizli',rep['pasif']+rep['inceleme'])} | {rep['pasif']} | {rep['inceleme']} |","",
             f"{rep['paket']} paket dosya denetiminden geçti. Android’den {rep['olcum']} sonuç geldi. "
             f"{rep['denenen']} adayda video denemesi başlatıldı. İlk kare sayısına seçilen yedekler dâhil. "
             "Her ölçüm o andaki örnekle sınırlı. Çizgi, o aşama için kesin sonuç alınamadığını gösterir.",""]
     if rep["koruma"]:
         lines+=["> **Koruma açık.** Android sonuçları yetersiz. Yayın hatalarına göre toplu kapatma durduruldu. "
                 "Paket ve alan adı kontrolleri devam ediyor.",""]
-    if rep.get("cihaz"):
-        lines+=[f"**Cihazında dene** yazan {rep['cihaz']} eklenti indirilebilir. "
-                "Bunlarda oynatma doğrulanmadı. Video sütununda Geçti yazanlara öncelik ver.",""]
+    if rep.get("surum",2)>=3:
+        lines+=[f"CloudStream yalnızca indirilebilir listedeki eklentileri gösterir. Gizlenenler arasında "
+                f"{rep['bekleyen']} doğrulama bekleyen, {rep['pasif']} pasif ve {rep['inceleme']} incelemede olan kaynak var. "
+                "Denetimler sürer. Bir örnek oynatılınca uygun kaynak listeye otomatik döner.",""]
     if "topluluk" in rep:
         note={"ok":"sabit paket özeti eşleşti", "network":"dosya kontrolü tamamlanamadı",
               "off":"paket pasife alındı"}[rep["topluluk"]]
@@ -680,7 +757,14 @@ def panel(rep,base=None):
             "## Eklentiler","",
             "| Eklenti | Durum | Seçilen | Site | Arama | İçerik | Video | Açıklama |",
             "|---|---|---|---|---|---|---|---|"]
-    for row in sorted(rep["liste"],key=lambda x:x["ad"].casefold()):
+    rows=sorted(rep["liste"],key=lambda x:(not bool(x["secili"]),x["ad"].casefold()))
+    hidden=False
+    for row in rows:
+        if not row["secili"] and not hidden:
+            hidden=True
+            lines+=["","## İndirme listesinden gizlenenler","",
+                    "| Eklenti | Durum | Seçilen | Site | Arama | İçerik | Video | Açıklama |",
+                    "|---|---|---|---|---|---|---|---|"]
         c=next((s for s in row["kaynaklar"] if s["id"]==row["secili"]),row["kaynaklar"][0])
         lines.append("| "+" | ".join([row["ad"],LABEL[row["durum"]],c["src"] if row["secili"] else "—",
                       *(PHASE[c[k]] for k in STEPS),REASONS[c["reason"]]+(" (Media3)" if c.get("player")=="media3" else "")])+" |")
@@ -729,7 +813,8 @@ def audit_community(folder,get=download):
 def publish(folder,bundle,base,run,now,rows):
     old=read(folder/"plugins.json",[])
     state=read(folder/"kayit.json",{})
-    output,new,report=resolve(bundle,state,old,rows,now,run)
+    candidates,new,report=resolve(bundle,state,old,rows,now,run)
+    output=installable(candidates,new,report,state.get("son_kare",{}),now)
     if (folder/"topluluk-eklentileri.json").is_file():
         report["topluluk"]=audit_community(folder)
     view=panel(report,base)

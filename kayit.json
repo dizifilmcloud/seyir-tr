@@ -1865,5 +1865,132 @@
       "off": true,
       "trial": false
     }
+  },
+  "son_kare": {
+    "Anizium": {
+      "id": "MRC__Anizium",
+      "hash": "sha256-520e3a53ec22734382660c5c9eb3361955014ff144b23f632e6b573c4b7c8135",
+      "at": 1798421646
+    },
+    "Anizm": {
+      "id": "MRC__Anizm",
+      "hash": "sha256-6a82647e6ca643c811c7ed61accd8e098fbcd171b59e268a8f3f21a8bcd6fb16",
+      "at": 1798421646
+    },
+    "AsyaAnimeleri": {
+      "id": "MRC__AsyaAnimeleri",
+      "hash": "sha256-bec3f4f31ab9daf127edc70d06cec57bd89e804304bdcb48679ff43c6e1a4946",
+      "at": 1798421646
+    },
+    "Atv": {
+      "id": "MRC__Atv",
+      "hash": "sha256-0ccc679138a9b84a1b4e89df692b9bd5c312c15c30d65eb47138eb8324ada397",
+      "at": 1798421646
+    },
+    "BelgeselX": {
+      "id": "MRC__BelgeselX",
+      "hash": "sha256-0aec6301980ca17e24849c18fc24fdc3570e19df8832b0160b0292a83a279847",
+      "at": 1798421646
+    },
+    "BirAsyaDizi": {
+      "id": "MRC__BirAsyaDizi",
+      "hash": "sha256-aa39efad65c980ce9e22373e71843419f7c1f3be74ed4537c8367e55458d3850",
+      "at": 1798421646
+    },
+    "DiziGom": {
+      "id": "MRC__DiziGom",
+      "hash": "sha256-fa6b3cab3c95ff75fcbc23309f51e9b78bd47b7f4d2749bbf86ea27e817125ee",
+      "at": 1798421646
+    },
+    "DiziLife": {
+      "id": "MRC__DiziLife",
+      "hash": "sha256-785db4c81185fd7857970205ee7bccac1cfb5e0062927c0484c1c165861f8a5c",
+      "at": 1798421646
+    },
+    "DiziMag": {
+      "id": "MRC__DiziMag",
+      "hash": "sha256-b5ab494f34515ca182521d4b6215e542661734e2dfaa5e9df0bdff56f24b542c",
+      "at": 1798421646
+    },
+    "FilmEkseni": {
+      "id": "MRC__FilmEkseni",
+      "hash": "sha256-7b77f7461a894e368fc95e04c3f9f9688678b11f447faaac96f77f0f84891fae",
+      "at": 1798421646
+    },
+    "HdFilmCehennemi2": {
+      "id": "MRC__HdFilmCehennemi2",
+      "hash": "sha256-7ff77750b27ea0706bd5ac3d8f193cb07ac3c0ee7736482b241ebc7eace77d51",
+      "at": 1798421646
+    },
+    "LoveFilm": {
+      "id": "MRC__LoveFilm",
+      "hash": "sha256-9b71369be8847f919efbd77b4d8cb6981a0d8db4c76be48655e06dea627c8a52",
+      "at": 1798421646
+    },
+    "MRC-Live": {
+      "id": "MRC__MRC-Live",
+      "hash": "sha256-764071d3aa827f4dc03d6495453ea51c29abaf8ec77a9a831b64dad281720079",
+      "at": 1798421646
+    },
+    "RareFilmm": {
+      "id": "MRC__RareFilmm",
+      "hash": "sha256-e0656a7481d9777158b155f4078e34e5c24766545e55ad790ebb33bbe833bba7",
+      "at": 1798421646
+    },
+    "RecTVBC": {
+      "id": "MRC__RecTVBC",
+      "hash": "sha256-44a7bf5726e9b48768060319e43183fcc3fbd33670efb7d56e00a8e149755eff",
+      "at": 1798421646
+    },
+    "Showtv": {
+      "id": "MRC__Showtv",
+      "hash": "sha256-2d6d2c3b91cc9a12e43decf459d91632269041f955ebc07d002269896402ffb6",
+      "at": 1798421646
+    },
+    "SinemaCX": {
+      "id": "MRC__SinemaCX",
+      "hash": "sha256-87eef17ad1e68293cb8f837480d2c00bec314a2e1a16257458e7bf0a18e6b98b",
+      "at": 1798421646
+    },
+    "Sinezy": {
+      "id": "MRC__Sinezy",
+      "hash": "sha256-ef69e24a337216f6df78536c6b2dcebb13ea3c24cf867b43b70dba4b194658bc",
+      "at": 1798421646
+    },
+    "Startv": {
+      "id": "MRC__Startv",
+      "hash": "sha256-b35db70e53115665f037a6b69eac7bffaf8a174a9bd04edc7bc8530b2354acfe",
+      "at": 1798421646
+    },
+    "YesilCamTv": {
+      "id": "MRC__YesilCamTv",
+      "hash": "sha256-98b4b1d62c53e005a03b0834900262db0f2fb0c497d088305b185dd5cc69eeb9",
+      "at": 1798421646
+    },
+    "CanliTV": {
+      "id": "BTVault__CanliTV",
+      "hash": "sha256-0d95ea6ae4ccc97a711998bc523c7d25e3ffa673abdc4554b86d6228ff7764c1",
+      "at": 1798421646
+    },
+    "vavooSpor": {
+      "id": "BTVault__vavooSpor",
+      "hash": "sha256-3ac42de28edf9d6c53b9ddb81d27b418be04ba2eee1e9f14a978076e7c3cd20e",
+      "at": 1798421646
+    },
+    "FullHDFilm": {
+      "id": "Kekik__FullHDFilm",
+      "hash": "sha256-83de6f5e436bc671aef7925683ffa870a8f8264513d032e23e64b2d0d59515a4",
+      "at": 1798421646
+    },
+    "RecTV": {
+      "id": "Kekik__RecTV",
+      "hash": "sha256-a2214ae0f06c69a2bea97febf98a058e75fd5437161a8716d9f3f69496dea751",
+      "at": 1798421646
+    },
+    "CanliSporProvider": {
+      "id": "UlgenCS3__CanliSporProvider",
+      "hash": "sha256-f71d2575659f8b60cd4ecc14ce2cad435142b02757344d0f46855ba235a926e6",
+      "at": 1798421646
+    }
   }
 }
