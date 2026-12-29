@@ -1,15 +1,15 @@
 {
   "surum": 3,
-  "saat": "2026-12-28T22:18:12+03:00",
+  "saat": "2026-12-29T05:13:55+03:00",
   "etkin": 25,
-  "olcum": 169,
+  "olcum": 168,
   "cihaz": 0,
-  "denenen": 38,
-  "paket": 169,
+  "denenen": 40,
+  "paket": 168,
   "goruntu": 25,
-  "yedek": 1,
-  "pasif": 29,
-  "inceleme": 11,
+  "yedek": 2,
+  "pasif": 28,
+  "inceleme": 12,
   "koruma": false,
   "kaynaklar": {
     "BTVault": "a449173bf36ebeb6bc8f755e19bc472ee733a00e",
@@ -60,7 +60,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -80,7 +80,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -100,7 +100,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -155,8 +155,8 @@
     },
     {
       "ad": "Anizm",
-      "durum": "pasif",
-      "secili": null,
+      "durum": "oynadi",
+      "secili": "MRC__Anizm",
       "kaynaklar": [
         {
           "id": "MRC__Anizm",
@@ -168,14 +168,15 @@
           "site": "ok",
           "search": "ok",
           "detail": "ok",
-          "video": "unknown",
-          "reason": "links",
+          "video": "ok",
+          "reason": "frame",
           "host": "anizm.com.tr",
           "redirect": "",
-          "tried": 0,
-          "failed": true,
+          "tried": 1,
+          "player": "android",
+          "failed": false,
           "trial": false,
-          "fails": 2,
+          "fails": 0,
           "hold": false
         },
         {
@@ -195,7 +196,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         }
       ]
@@ -219,8 +220,8 @@
           "reason": "frame",
           "host": "asyaanimeleri.top",
           "redirect": "",
-          "tried": 2,
-          "player": "media3",
+          "tried": 1,
+          "player": "android",
           "failed": false,
           "trial": false,
           "fails": 0,
@@ -233,14 +234,15 @@
           "version": 1,
           "pin": "asyaanimeleri.top",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "no_result",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
           "host": "asyaanimeleri.top",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
+          "player": "media3",
           "failed": false,
           "trial": false,
           "fails": 0,
@@ -270,7 +272,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -290,7 +292,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         }
       ]
@@ -345,7 +347,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -365,7 +367,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 2,
+          "fails": 3,
           "hold": false
         },
         {
@@ -385,7 +387,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -405,7 +407,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         }
       ]
@@ -487,7 +489,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -507,7 +509,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -527,7 +529,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         }
       ]
@@ -561,8 +563,8 @@
     },
     {
       "ad": "DDizi",
-      "durum": "oynadi",
-      "secili": "MRC__DDizi",
+      "durum": "yedek",
+      "secili": "BTVault__DDizi",
       "kaynaklar": [
         {
           "id": "MRC__DDizi",
@@ -571,15 +573,14 @@
           "version": 6,
           "pin": "ddizi.tel",
           "gecis": null,
-          "site": "ok",
+          "site": "unknown",
           "search": "fail",
-          "detail": "ok",
-          "video": "ok",
-          "reason": "frame",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
           "host": "ddizi.tel",
           "redirect": "",
-          "tried": 1,
-          "player": "media3",
+          "tried": 0,
           "failed": false,
           "trial": false,
           "fails": 0,
@@ -593,27 +594,7 @@
           "pin": "ddizi.tel",
           "gecis": null,
           "site": "ok",
-          "search": "ok",
-          "detail": "ok",
-          "video": "fail",
-          "reason": "video",
-          "host": "ddizi.tel",
-          "redirect": "",
-          "tried": 2,
-          "failed": true,
-          "trial": false,
-          "fails": 1,
-          "hold": false
-        },
-        {
-          "id": "Kekik__Ddizi",
-          "src": "Kekik",
-          "package": "verified",
-          "version": 24,
-          "pin": "ddizi.tel",
-          "gecis": null,
-          "site": "ok",
-          "search": "fail",
+          "search": "unknown",
           "detail": "ok",
           "video": "ok",
           "reason": "frame",
@@ -627,21 +608,41 @@
           "hold": false
         },
         {
+          "id": "Kekik__Ddizi",
+          "src": "Kekik",
+          "package": "verified",
+          "version": 24,
+          "pin": "ddizi.tel",
+          "gecis": null,
+          "site": "unknown",
+          "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "ddizi.tel",
+          "redirect": "",
+          "tried": 0,
+          "failed": false,
+          "trial": false,
+          "fails": 0,
+          "hold": false
+        },
+        {
           "id": "UlgenCS3__DdiziProvider",
           "src": "UlgenCS3",
           "package": "verified",
           "version": 5,
           "pin": "",
           "gecis": null,
-          "site": "ok",
+          "site": "unknown",
           "search": "fail",
-          "detail": "ok",
-          "video": "fail",
-          "reason": "video",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
           "host": "ddizi.tel",
           "redirect": "",
-          "tried": 2,
-          "failed": true,
+          "tried": 0,
+          "failed": false,
           "trial": false,
           "fails": 7,
           "hold": false
@@ -670,7 +671,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         }
       ]
@@ -697,7 +698,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         }
       ]
@@ -744,7 +745,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -764,7 +765,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -784,7 +785,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -939,7 +940,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -959,7 +960,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         }
       ]
@@ -983,7 +984,7 @@
           "reason": "frame",
           "host": "dizi90.life",
           "redirect": "",
-          "tried": 2,
+          "tried": 1,
           "player": "android",
           "failed": false,
           "trial": true,
@@ -1085,12 +1086,12 @@
           "pin": "",
           "gecis": null,
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
-          "video": "review",
-          "reason": "domain",
+          "video": "unknown",
+          "reason": "no_result",
           "host": "dizilla.nl",
-          "redirect": "dizilla.so",
+          "redirect": "",
           "tried": 0,
           "failed": false,
           "trial": false,
@@ -1101,29 +1102,28 @@
     },
     {
       "ad": "DiziMag",
-      "durum": "oynadi",
-      "secili": "MRC__DiziMag",
+      "durum": "inceleme",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__DiziMag",
           "src": "MRC",
-          "package": "verified",
+          "package": "domain",
           "version": 4,
           "pin": "ddizimag3.live",
-          "gecis": "ok",
-          "site": "ok",
-          "search": "ok",
-          "detail": "ok",
-          "video": "ok",
-          "reason": "frame",
-          "host": "ddizimag3.live",
+          "gecis": "domain",
+          "site": "unknown",
+          "search": "unknown",
+          "detail": "unknown",
+          "video": "review",
+          "reason": "domain",
+          "host": "",
           "redirect": "",
-          "tried": 1,
-          "player": "media3",
+          "tried": 0,
           "failed": false,
-          "trial": true,
+          "trial": false,
           "fails": 0,
-          "hold": false
+          "hold": true
         },
         {
           "id": "BTVault__DiziMag",
@@ -1189,7 +1189,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -1209,7 +1209,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -1390,7 +1390,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         }
       ]
@@ -1713,7 +1713,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         }
       ]
@@ -1740,7 +1740,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -1780,7 +1780,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -1812,14 +1812,14 @@
           "pin": "",
           "gecis": null,
           "site": "unknown",
-          "search": "fail",
+          "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "no_result",
+          "video": "review",
+          "reason": "domain",
           "host": "filmmakinesi.de",
-          "redirect": "",
+          "redirect": "filmmakinesi.to",
           "tried": 0,
-          "failed": true,
+          "failed": false,
           "trial": false,
           "fails": 1,
           "hold": true
@@ -1859,15 +1859,15 @@
           "version": 10,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "fail",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "unsupported",
           "host": "filmmodu.one",
           "redirect": "",
           "tried": 0,
-          "failed": true,
+          "failed": false,
           "trial": false,
           "fails": 8,
           "hold": false
@@ -1879,15 +1879,15 @@
           "version": 19,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "fail",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "unsupported",
           "host": "filmmodu.one",
           "redirect": "",
           "tried": 0,
-          "failed": true,
+          "failed": false,
           "trial": false,
           "fails": 3,
           "hold": false
@@ -1899,15 +1899,15 @@
           "version": 5,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
+          "site": "ok",
           "search": "fail",
-          "detail": "unknown",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "unsupported",
           "host": "filmmodu.one",
           "redirect": "",
           "tried": 0,
-          "failed": true,
+          "failed": false,
           "trial": false,
           "fails": 1,
           "hold": false
@@ -1936,8 +1936,8 @@
     },
     {
       "ad": "FullHDFilmizlesene",
-      "durum": "gizli",
-      "secili": null,
+      "durum": "oynadi",
+      "secili": "MRC__FullHDFilmizlesene",
       "kaynaklar": [
         {
           "id": "MRC__FullHDFilmizlesene",
@@ -1946,17 +1946,18 @@
           "version": 7,
           "pin": "fullhdfilmizlesene.now",
           "gecis": null,
-          "site": "unknown",
-          "search": "fail",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "no_result",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
           "host": "fullhdfilmizlesene.now",
           "redirect": "",
-          "tried": 0,
-          "failed": true,
+          "tried": 1,
+          "player": "media3",
+          "failed": false,
           "trial": false,
-          "fails": 1,
+          "fails": 0,
           "hold": false
         },
         {
@@ -1966,17 +1967,17 @@
           "version": 35,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "fail",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "links",
           "host": "fullhdfilmizlesene.now",
           "redirect": "",
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -1986,17 +1987,17 @@
           "version": 4,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "fail",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "links",
           "host": "fullhdfilmizlesene.now",
           "redirect": "",
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -2007,14 +2008,14 @@
           "pin": "",
           "gecis": null,
           "site": "unknown",
-          "search": "fail",
+          "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "no_result",
+          "video": "review",
+          "reason": "domain",
           "host": "fullhdfilmizlesene.de",
-          "redirect": "",
+          "redirect": "fullhdfilmizlesene.now",
           "tried": 0,
-          "failed": true,
+          "failed": false,
           "trial": false,
           "fails": 1,
           "hold": true
@@ -2063,7 +2064,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -2083,7 +2084,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -2103,7 +2104,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -2192,7 +2193,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         }
       ]
@@ -2219,7 +2220,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -2256,8 +2257,28 @@
           "version": 4,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
+          "site": "ok",
           "search": "fail",
+          "detail": "unknown",
+          "video": "unknown",
+          "reason": "no_result",
+          "host": "jetfilmizle.app",
+          "redirect": "",
+          "tried": 0,
+          "failed": true,
+          "trial": false,
+          "fails": 6,
+          "hold": true
+        },
+        {
+          "id": "BTVault__JetFilmizle",
+          "src": "BTVault",
+          "package": "verified",
+          "version": 23,
+          "pin": "",
+          "gecis": null,
+          "site": "ok",
+          "search": "unknown",
           "detail": "unknown",
           "video": "unknown",
           "reason": "no_result",
@@ -2270,33 +2291,13 @@
           "hold": true
         },
         {
-          "id": "BTVault__JetFilmizle",
-          "src": "BTVault",
-          "package": "verified",
-          "version": 23,
-          "pin": "",
-          "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "no_result",
-          "host": "jetfilmizle.app",
-          "redirect": "",
-          "tried": 0,
-          "failed": false,
-          "trial": false,
-          "fails": 4,
-          "hold": true
-        },
-        {
           "id": "Kekik__JetFilmizle",
           "src": "Kekik",
           "package": "verified",
           "version": 50,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
+          "site": "ok",
           "search": "fail",
           "detail": "unknown",
           "video": "unknown",
@@ -2306,7 +2307,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -2317,14 +2318,14 @@
           "pin": "",
           "gecis": null,
           "site": "unknown",
-          "search": "fail",
+          "search": "unknown",
           "detail": "unknown",
-          "video": "unknown",
-          "reason": "no_result",
+          "video": "review",
+          "reason": "domain",
           "host": "jetfilmizle.eu",
-          "redirect": "",
+          "redirect": "jetfilmizle.uk",
           "tried": 0,
-          "failed": true,
+          "failed": false,
           "trial": false,
           "fails": 2,
           "hold": true
@@ -2336,7 +2337,7 @@
           "version": 19,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
+          "site": "ok",
           "search": "fail",
           "detail": "unknown",
           "video": "unknown",
@@ -2346,7 +2347,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         }
       ]
@@ -2373,7 +2374,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         }
       ]
@@ -2400,7 +2401,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -2420,7 +2421,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -2440,7 +2441,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -2460,7 +2461,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -2480,7 +2481,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         }
       ]
@@ -2563,7 +2564,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         }
       ]
@@ -2590,7 +2591,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         }
       ]
@@ -2625,8 +2626,8 @@
     },
     {
       "ad": "RecTVBC",
-      "durum": "oynadi",
-      "secili": "MRC__RecTVBC",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "MRC__RecTVBC",
@@ -2638,15 +2639,14 @@
           "site": "ok",
           "search": "fail",
           "detail": "ok",
-          "video": "ok",
-          "reason": "frame",
+          "video": "fail",
+          "reason": "video",
           "host": "m.prectv72.lol",
           "redirect": "",
-          "tried": 1,
-          "player": "android",
-          "failed": false,
+          "tried": 2,
+          "failed": true,
           "trial": false,
-          "fails": 0,
+          "fails": 1,
           "hold": false
         }
       ]
@@ -2664,16 +2664,16 @@
           "pin": "",
           "gecis": null,
           "site": "unknown",
-          "search": "unknown",
+          "search": "fail",
           "detail": "unknown",
           "video": "unknown",
           "reason": "no_result",
           "host": "selcukflix.app",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 7,
+          "fails": 8,
           "hold": false
         },
         {
@@ -2693,7 +2693,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -2760,7 +2760,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -2780,7 +2780,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -2817,17 +2817,17 @@
           "version": 8,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "fail",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "links",
           "host": "sezonlukdizi.cc",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 7,
+          "fails": 8,
           "hold": false
         },
         {
@@ -2837,17 +2837,17 @@
           "version": 3,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "links",
           "host": "sezonlukdizi.cc",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 7,
+          "fails": 8,
           "hold": false
         },
         {
@@ -2857,17 +2857,17 @@
           "version": 9,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "fail",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "links",
           "host": "sezonlukdizi.cc",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 7,
+          "fails": 8,
           "hold": false
         },
         {
@@ -2877,17 +2877,17 @@
           "version": 5,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "fail",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "links",
           "host": "sezonlukdizi.cc",
           "redirect": "",
           "tried": 0,
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 7,
+          "fails": 8,
           "hold": false
         },
         {
@@ -2962,7 +2962,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         }
       ]
@@ -3010,7 +3010,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -3098,7 +3098,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -3118,7 +3118,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -3335,7 +3335,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         }
       ]
@@ -3362,7 +3362,7 @@
           "tried": 1,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         }
       ]
@@ -3382,14 +3382,14 @@
           "site": "ok",
           "search": "ok",
           "detail": "ok",
-          "video": "unknown",
-          "reason": "links",
+          "video": "fail",
+          "reason": "video",
           "host": "tvdiziler.tv",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         }
       ]
@@ -3537,8 +3537,8 @@
     },
     {
       "ad": "YesilCamTv",
-      "durum": "gizli",
-      "secili": null,
+      "durum": "oynadi",
+      "secili": "MRC__YesilCamTv",
       "kaynaklar": [
         {
           "id": "MRC__YesilCamTv",
@@ -3547,14 +3547,15 @@
           "version": 4,
           "pin": "yesilcamtv.com.tr",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "unknown",
-          "reason": "no_result",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "ok",
+          "reason": "frame",
           "host": "yesilcamtv.com.tr",
           "redirect": "",
-          "tried": 0,
+          "tried": 1,
+          "player": "android",
           "failed": false,
           "trial": false,
           "fails": 0,
@@ -3623,17 +3624,17 @@
           "version": 4,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
+          "site": "ok",
           "search": "fail",
-          "detail": "unknown",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "links",
           "host": "hdfilmizle.live",
           "redirect": "",
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -3643,17 +3644,17 @@
           "version": 1,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
+          "site": "ok",
           "search": "fail",
-          "detail": "unknown",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "links",
           "host": "hdfilmizle.live",
           "redirect": "",
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         }
       ]
@@ -3727,7 +3728,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         }
       ]
@@ -3754,7 +3755,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         }
       ]
@@ -3781,7 +3782,7 @@
           "tried": 2,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         }
       ]
@@ -3826,17 +3827,17 @@
           "version": 18,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "fail",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "links",
           "host": "webteizle.info",
           "redirect": "",
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -3846,17 +3847,17 @@
           "version": 21,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "fail",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "no_result",
+          "reason": "links",
           "host": "webteizle.info",
           "redirect": "",
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 8,
+          "fails": 9,
           "hold": false
         },
         {
@@ -3866,17 +3867,17 @@
           "version": 8,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
+          "site": "ok",
+          "search": "fail",
+          "detail": "ok",
           "video": "unknown",
-          "reason": "timeout",
+          "reason": "links",
           "host": "webteizle.info",
           "redirect": "",
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -3896,7 +3897,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         }
       ]
@@ -3923,7 +3924,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         }
       ]
@@ -3978,8 +3979,8 @@
     },
     {
       "ad": "RecTV",
-      "durum": "oynadi",
-      "secili": "Kekik__RecTV",
+      "durum": "gizli",
+      "secili": null,
       "kaynaklar": [
         {
           "id": "Kekik__RecTV",
@@ -3991,15 +3992,14 @@
           "site": "ok",
           "search": "fail",
           "detail": "ok",
-          "video": "ok",
-          "reason": "frame",
+          "video": "fail",
+          "reason": "video",
           "host": "a.psrectv80.xyz",
           "redirect": "",
           "tried": 1,
-          "player": "android",
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 0,
+          "fails": 1,
           "hold": false
         },
         {
@@ -4012,15 +4012,14 @@
           "site": "ok",
           "search": "ok",
           "detail": "ok",
-          "video": "ok",
-          "reason": "frame",
+          "video": "fail",
+          "reason": "video",
           "host": "m.prectv72.lol",
           "redirect": "",
           "tried": 1,
-          "player": "android",
-          "failed": false,
+          "failed": true,
           "trial": false,
-          "fails": 0,
+          "fails": 1,
           "hold": false
         }
       ]
@@ -4047,7 +4046,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         }
       ]
@@ -4074,7 +4073,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         },
         {
@@ -4094,7 +4093,7 @@
           "tried": 0,
           "failed": true,
           "trial": false,
-          "fails": 3,
+          "fails": 4,
           "hold": false
         }
       ]
@@ -4139,17 +4138,17 @@
           "version": 2,
           "pin": "",
           "gecis": null,
-          "site": "unknown",
-          "search": "unknown",
-          "detail": "unknown",
-          "video": "review",
-          "reason": "domain",
+          "site": "ok",
+          "search": "ok",
+          "detail": "ok",
+          "video": "fail",
+          "reason": "video",
           "host": "patronyayin35.cfd",
-          "redirect": "patronspor.ch",
-          "tried": 0,
-          "failed": false,
+          "redirect": "",
+          "tried": 1,
+          "failed": true,
           "trial": false,
-          "fails": 7,
+          "fails": 8,
           "hold": true
         }
       ]
