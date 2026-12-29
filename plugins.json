@@ -21,26 +21,6 @@
     "fileHash": "sha256-520e3a53ec22734382660c5c9eb3361955014ff144b23f632e6b573c4b7c8135"
   },
   {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/Anizm.cs3",
-    "status": 1,
-    "version": 5,
-    "apiVersion": 1,
-    "name": "Anime ve çizgi film · Anizm",
-    "internalName": "Anizm",
-    "authors": [
-      "MRC"
-    ],
-    "description": "Anizm · MRC v5 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "Anime"
-    ],
-    "language": "tr",
-    "iconUrl": null,
-    "fileSize": 70244,
-    "fileHash": "sha256-6a82647e6ca643c811c7ed61accd8e098fbcd171b59e268a8f3f21a8bcd6fb16"
-  },
-  {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/AsyaAnimeleri.cs3",
     "status": 1,
     "version": 6,
@@ -164,25 +144,24 @@
     "fileHash": "sha256-2d6d2c3b91cc9a12e43decf459d91632269041f955ebc07d002269896402ffb6"
   },
   {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziGom.cs3",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DDizi.cs3",
     "status": 1,
-    "version": 19,
+    "version": -1,
     "apiVersion": 1,
-    "name": "Dizi · DiziGom",
-    "internalName": "DiziGom",
+    "name": "Dizi · DDizi",
+    "internalName": "DDizi",
     "authors": [
       "MRC"
     ],
-    "description": "DiziGom · MRC v19 · Görüntü doğrulandı",
+    "description": "DDizi · MRC v6 · Görüntü doğrulandı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
-      "TvSeries",
-      "Movie"
+      "TvSeries"
     ],
     "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dizigom1.co&sz=%size%",
-    "fileSize": 46357,
-    "fileHash": "sha256-fa6b3cab3c95ff75fcbc23309f51e9b78bd47b7f4d2749bbf86ea27e817125ee"
+    "iconUrl": null,
+    "fileSize": 25842,
+    "fileHash": "sha256-dd2f251490270b5a333b5d55a5004cddd01a6d6d9002916a8f9dc87417ece90c"
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziLife.cs3",
@@ -309,24 +288,25 @@
     "fileHash": "sha256-12a0896baa2decb332a0e66f3b011005708fdc2606263a6aeedb4f0b929cd47c"
   },
   {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/HdFilmCehennemi2.cs3",
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/a449173bf36ebeb6bc8f755e19bc472ee733a00e/HDFilmCehennemi2.cs3",
     "status": 1,
-    "version": 6,
+    "version": -1,
     "apiVersion": 1,
     "name": "Film · HdFilmCehennemi2",
     "internalName": "HdFilmCehennemi2",
     "authors": [
-      "MRC"
+      "BTcozum"
     ],
-    "description": "HdFilmCehennemi2 · MRC v6 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "description": "HdFilmCehennemi2 · BTVault v6 · Yedek kaynaktan görüntü geldi",
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "tvTypes": [
-      "Movie"
+      "Movie",
+      "TvSeries"
     ],
     "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.hdfilmcehennemi2.biz&sz=%size%",
-    "fileSize": 32043,
-    "fileHash": "sha256-7ff77750b27ea0706bd5ac3d8f193cb07ac3c0ee7736482b241ebc7eace77d51"
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi2.biz&sz=%size%",
+    "fileSize": 26164,
+    "fileHash": "sha256-353d86c4467f1b21d72b87e2d2ba0699ba628ff7b94aa05cb337d2561268d104"
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/LoveFilm.cs3",
