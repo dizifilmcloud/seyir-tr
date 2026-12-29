@@ -164,26 +164,6 @@
     "fileHash": "sha256-2d6d2c3b91cc9a12e43decf459d91632269041f955ebc07d002269896402ffb6"
   },
   {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/BirAsyaDizi.cs3",
-    "status": 1,
-    "version": 5,
-    "apiVersion": 1,
-    "name": "Dizi · BirAsyaDizi",
-    "internalName": "BirAsyaDizi",
-    "authors": [
-      "MRC"
-    ],
-    "description": "BirAsyaDizi · MRC v5 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "AsianDrama"
-    ],
-    "language": "tr",
-    "iconUrl": null,
-    "fileSize": 26011,
-    "fileHash": "sha256-aa39efad65c980ce9e22373e71843419f7c1f3be74ed4537c8367e55458d3850"
-  },
-  {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziGom.cs3",
     "status": 1,
     "version": 19,
