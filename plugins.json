@@ -409,71 +409,26 @@
     "fileHash": "sha256-98b4b1d62c53e005a03b0834900262db0f2fb0c497d088305b185dd5cc69eeb9"
   },
   {
-    "url": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/79bb39f54d7e14f112610b7e7420fac91e77d6d8/CanliSporProvider.cs3",
-    "status": 1,
-    "version": 12,
-    "apiVersion": 1,
-    "name": "Spor · Canlı Spor",
-    "internalName": "CanliSporProvider",
-    "authors": [
-      "ulgenzade"
-    ],
-    "description": "CanliSporProvider · UlgenCS3 v12 · Görüntü doğrulandı",
-    "repositoryUrl": "https://gitlab.com/ulgenzade/ulgencs3",
-    "tvTypes": [
-      "Live"
-    ],
-    "language": "tr",
-    "iconUrl": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/master/assets/ulgen.ico",
-    "fileSize": 64672,
-    "fileHash": "sha256-f71d2575659f8b60cd4ecc14ce2cad435142b02757344d0f46855ba235a926e6"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/a24c1a000715c41c151295d83767ce880438c925/RecTV.cs3",
+    "url": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/79bb39f54d7e14f112610b7e7420fac91e77d6d8/RecTVProvider.cs3",
     "status": 1,
     "version": -1,
     "apiVersion": 1,
     "name": "Spor · RecTV",
     "internalName": "RecTV",
     "authors": [
-      "keyiflerolsun",
-      "yusiqo",
-      "inatchii",
-      "JustRelaxable"
+      "ulgenzade"
     ],
-    "description": "RecTV · Kekik v118 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "description": "RecTV · UlgenCS3 v26 · Yedek kaynaktan görüntü geldi",
+    "repositoryUrl": "https://gitlab.com/ulgenzade/ulgencs3",
     "tvTypes": [
       "Movie",
       "Live",
       "TvSeries"
     ],
     "language": "tr",
-    "iconUrl": null,
-    "fileSize": 31177,
-    "fileHash": "sha256-a2214ae0f06c69a2bea97febf98a058e75fd5437161a8716d9f3f69496dea751"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/RecTVBC.cs3",
-    "status": 1,
-    "version": 7,
-    "apiVersion": 1,
-    "name": "Spor · RecTV BC",
-    "internalName": "RecTVBC",
-    "authors": [
-      "MRC"
-    ],
-    "description": "RecTVBC · MRC v7 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "Movie",
-      "Live",
-      "TvSeries"
-    ],
-    "language": "tr",
-    "iconUrl": null,
-    "fileSize": 45786,
-    "fileHash": "sha256-44a7bf5726e9b48768060319e43183fcc3fbd33670efb7d56e00a8e149755eff"
+    "iconUrl": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/master/assets/ulgen.ico",
+    "fileSize": 37295,
+    "fileHash": "sha256-fc980914c6e684d2bdc85354e2e8d4dc3a3242aa153408eccc516e986b0ab35f"
   },
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/a449173bf36ebeb6bc8f755e19bc472ee733a00e/vavooSpor.cs3",
