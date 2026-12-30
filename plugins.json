@@ -21,24 +21,24 @@
     "fileHash": "sha256-520e3a53ec22734382660c5c9eb3361955014ff144b23f632e6b573c4b7c8135"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/a24c1a000715c41c151295d83767ce880438c925/AsyaAnimeleri.cs3",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/AsyaAnimeleri.cs3",
     "status": 1,
     "version": -1,
     "apiVersion": 1,
     "name": "Anime ve çizgi film · AsyaAnimeleri",
     "internalName": "AsyaAnimeleri",
     "authors": [
-      "patr0n"
+      "MRC"
     ],
-    "description": "AsyaAnimeleri · Kekik v1 · Yedek kaynaktan görüntü geldi",
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "description": "AsyaAnimeleri · MRC v6 · Görüntü doğrulandı",
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Anime"
     ],
     "language": "tr",
     "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=%size%",
-    "fileSize": 13712,
-    "fileHash": "sha256-a9d6c39db58cf5d3cf79506724011ea62c1f9e2cb4d5ff64eaf1297375adf948"
+    "fileSize": 31969,
+    "fileHash": "sha256-bec3f4f31ab9daf127edc70d06cec57bd89e804304bdcb48679ff43c6e1a4946"
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/BelgeselX.cs3",
@@ -246,25 +246,24 @@
     "fileHash": "sha256-b35db70e53115665f037a6b69eac7bffaf8a174a9bd04edc7bc8530b2354acfe"
   },
   {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/FilmEkseni.cs3",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/TvDiziler.cs3",
     "status": 1,
     "version": 7,
     "apiVersion": 1,
-    "name": "Film · FilmEkseni",
-    "internalName": "FilmEkseni",
+    "name": "Dizi · TvDiziler",
+    "internalName": "TvDiziler",
     "authors": [
       "MRC"
     ],
-    "description": "FilmEkseni · MRC v7 · Görüntü doğrulandı",
+    "description": "TvDiziler · MRC v7 · Görüntü doğrulandı",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
-      "Movie",
       "TvSeries"
     ],
     "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.filmekseni.vip&sz=%size%",
-    "fileSize": 44073,
-    "fileHash": "sha256-7b77f7461a894e368fc95e04c3f9f9688678b11f447faaac96f77f0f84891fae"
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tvdiziler.tv&sz=%size%",
+    "fileSize": 39911,
+    "fileHash": "sha256-478bac108720bf51aa4c976023973c72b2518f3433f073059fff05065f30f6fb"
   },
   {
     "url": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/79bb39f54d7e14f112610b7e7420fac91e77d6d8/FilmMakinesiProvider.cs3",
