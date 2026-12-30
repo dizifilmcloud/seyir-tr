@@ -21,24 +21,24 @@
     "fileHash": "sha256-520e3a53ec22734382660c5c9eb3361955014ff144b23f632e6b573c4b7c8135"
   },
   {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/AsyaAnimeleri.cs3",
+    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/a24c1a000715c41c151295d83767ce880438c925/AsyaAnimeleri.cs3",
     "status": 1,
-    "version": 6,
+    "version": -1,
     "apiVersion": 1,
     "name": "Anime ve çizgi film · AsyaAnimeleri",
     "internalName": "AsyaAnimeleri",
     "authors": [
-      "MRC"
+      "patr0n"
     ],
-    "description": "AsyaAnimeleri · MRC v6 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "description": "AsyaAnimeleri · Kekik v1 · Yedek kaynaktan görüntü geldi",
+    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
     "tvTypes": [
       "Anime"
     ],
     "language": "tr",
     "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=%size%",
-    "fileSize": 31969,
-    "fileHash": "sha256-bec3f4f31ab9daf127edc70d06cec57bd89e804304bdcb48679ff43c6e1a4946"
+    "fileSize": 13712,
+    "fileHash": "sha256-a9d6c39db58cf5d3cf79506724011ea62c1f9e2cb4d5ff64eaf1297375adf948"
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/BelgeselX.cs3",
@@ -144,6 +144,26 @@
     "fileHash": "sha256-2d6d2c3b91cc9a12e43decf459d91632269041f955ebc07d002269896402ffb6"
   },
   {
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/BirAsyaDizi.cs3",
+    "status": 1,
+    "version": 5,
+    "apiVersion": 1,
+    "name": "Dizi · BirAsyaDizi",
+    "internalName": "BirAsyaDizi",
+    "authors": [
+      "MRC"
+    ],
+    "description": "BirAsyaDizi · MRC v5 · Görüntü doğrulandı",
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "tvTypes": [
+      "AsianDrama"
+    ],
+    "language": "tr",
+    "iconUrl": null,
+    "fileSize": 26011,
+    "fileHash": "sha256-aa39efad65c980ce9e22373e71843419f7c1f3be74ed4537c8367e55458d3850"
+  },
+  {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DDizi.cs3",
     "status": 1,
     "version": -1,
@@ -162,6 +182,27 @@
     "iconUrl": null,
     "fileSize": 25842,
     "fileHash": "sha256-dd2f251490270b5a333b5d55a5004cddd01a6d6d9002916a8f9dc87417ece90c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziGom.cs3",
+    "status": 1,
+    "version": 19,
+    "apiVersion": 1,
+    "name": "Dizi · DiziGom",
+    "internalName": "DiziGom",
+    "authors": [
+      "MRC"
+    ],
+    "description": "DiziGom · MRC v19 · Görüntü doğrulandı",
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "language": "tr",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dizigom1.co&sz=%size%",
+    "fileSize": 46357,
+    "fileHash": "sha256-fa6b3cab3c95ff75fcbc23309f51e9b78bd47b7f4d2749bbf86ea27e817125ee"
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziLife.cs3",
@@ -288,27 +329,6 @@
     "fileHash": "sha256-12a0896baa2decb332a0e66f3b011005708fdc2606263a6aeedb4f0b929cd47c"
   },
   {
-    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/a449173bf36ebeb6bc8f755e19bc472ee733a00e/HDFilmCehennemi2.cs3",
-    "status": 1,
-    "version": -1,
-    "apiVersion": 1,
-    "name": "Film · HdFilmCehennemi2",
-    "internalName": "HdFilmCehennemi2",
-    "authors": [
-      "BTcozum"
-    ],
-    "description": "HdFilmCehennemi2 · BTVault v6 · Yedek kaynaktan görüntü geldi",
-    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi2.biz&sz=%size%",
-    "fileSize": 26164,
-    "fileHash": "sha256-353d86c4467f1b21d72b87e2d2ba0699ba628ff7b94aa05cb337d2561268d104"
-  },
-  {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/LoveFilm.cs3",
     "status": 1,
     "version": 7,
@@ -408,26 +428,6 @@
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yesilcamtv.com.tr",
     "fileSize": 19214,
     "fileHash": "sha256-98b4b1d62c53e005a03b0834900262db0f2fb0c497d088305b185dd5cc69eeb9"
-  },
-  {
-    "url": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/79bb39f54d7e14f112610b7e7420fac91e77d6d8/CanliSporProvider.cs3",
-    "status": 1,
-    "version": 12,
-    "apiVersion": 1,
-    "name": "Spor · Canlı Spor",
-    "internalName": "CanliSporProvider",
-    "authors": [
-      "ulgenzade"
-    ],
-    "description": "CanliSporProvider · UlgenCS3 v12 · Görüntü doğrulandı",
-    "repositoryUrl": "https://gitlab.com/ulgenzade/ulgencs3",
-    "tvTypes": [
-      "Live"
-    ],
-    "language": "tr",
-    "iconUrl": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/master/assets/ulgen.ico",
-    "fileSize": 64672,
-    "fileHash": "sha256-f71d2575659f8b60cd4ecc14ce2cad435142b02757344d0f46855ba235a926e6"
   },
   {
     "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/a24c1a000715c41c151295d83767ce880438c925/RecTV.cs3",
