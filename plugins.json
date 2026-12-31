@@ -9,7 +9,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "Anizm · MRC v6 · Görüntü doğrulandı",
+    "description": "Anizm · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Anime"
@@ -29,7 +29,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "AsyaAnimeleri · MRC v7 · Görüntü doğrulandı",
+    "description": "AsyaAnimeleri · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Anime"
@@ -40,25 +40,25 @@
     "fileHash": "sha256-79d4454283a9fafb4e66464a75574e69183bbad30f3d5a2a801c32bddb35ebf3"
   },
   {
-    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/a449173bf36ebeb6bc8f755e19bc472ee733a00e/CanliTV.cs3",
+    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/a24c1a000715c41c151295d83767ce880438c925/CanliTV.cs3",
     "status": 1,
     "version": -1,
     "apiVersion": 1,
     "name": "Canlı TV",
     "internalName": "CanliTV",
     "authors": [
-      "BTcozum",
+      "Adippe",
       "keyiflerolsun"
     ],
-    "description": "CanliTV · BTVault v6 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
+    "description": "CanliTV · Kekik v10 · Yedek kaynaktan görüntü geldi",
+    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
     "tvTypes": [
       "Live"
     ],
     "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=iptv-org.github.io&sz=%size%",
-    "fileSize": 20512,
-    "fileHash": "sha256-0d95ea6ae4ccc97a711998bc523c7d25e3ffa673abdc4554b86d6228ff7764c1"
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tr.canlitv.team&sz=%size%",
+    "fileSize": 20480,
+    "fileHash": "sha256-d4e8de61fd99275ecda7a2c1a53da5b1643cfa42e8f6bba0c32383b722de14db"
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/fb2393b3c3ea0b0d836c9d600dab77525b18b30e/Atv.cs3",
@@ -70,7 +70,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "Atv · MRC v8 · Görüntü doğrulandı",
+    "description": "Atv · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries",
@@ -91,7 +91,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "MRC-Live · MRC v9 · Görüntü doğrulandı",
+    "description": "MRC-Live · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Live"
@@ -111,7 +111,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "Showtv · MRC v4 · Görüntü doğrulandı",
+    "description": "Showtv · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries",
@@ -132,7 +132,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "BirAsyaDizi · MRC v5 · Görüntü doğrulandı",
+    "description": "BirAsyaDizi · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "AsianDrama"
@@ -152,7 +152,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "DDizi · MRC v6 · Görüntü doğrulandı",
+    "description": "DDizi · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries"
@@ -161,27 +161,6 @@
     "iconUrl": null,
     "fileSize": 25842,
     "fileHash": "sha256-dd2f251490270b5a333b5d55a5004cddd01a6d6d9002916a8f9dc87417ece90c"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/fb2393b3c3ea0b0d836c9d600dab77525b18b30e/DiziLife.cs3",
-    "status": 1,
-    "version": 7,
-    "apiVersion": 1,
-    "name": "Dizi · DiziLife",
-    "internalName": "DiziLife",
-    "authors": [
-      "MRC"
-    ],
-    "description": "DiziLife · MRC v7 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizi73.life&sz=%size%",
-    "fileSize": 17419,
-    "fileHash": "sha256-785db4c81185fd7857970205ee7bccac1cfb5e0062927c0484c1c165861f8a5c"
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/fb2393b3c3ea0b0d836c9d600dab77525b18b30e/Startv.cs3",
@@ -193,7 +172,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "Startv · MRC v6 · Görüntü doğrulandı",
+    "description": "Startv · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries"
@@ -213,7 +192,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "TvDiziler · MRC v7 · Görüntü doğrulandı",
+    "description": "TvDiziler · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "TvSeries"
@@ -275,7 +254,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "HDFilmCehennemi · MRC v12 · Görüntü doğrulandı",
+    "description": "HDFilmCehennemi · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Movie",
@@ -296,7 +275,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "LoveFilm · MRC v8 · Görüntü doğrulandı",
+    "description": "LoveFilm · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Movie",
@@ -317,7 +296,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "RareFilmm · MRC v7 · Görüntü doğrulandı",
+    "description": "RareFilmm · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Movie"
@@ -328,24 +307,24 @@
     "fileHash": "sha256-5c64a03fc4b4c827455539ed7d8faf863910f3208caa218392a3f7e2c923440d"
   },
   {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/fb2393b3c3ea0b0d836c9d600dab77525b18b30e/SinemaCX.cs3",
+    "url": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/79bb39f54d7e14f112610b7e7420fac91e77d6d8/SinemaCXProvider.cs3",
     "status": 1,
-    "version": 10,
+    "version": -1,
     "apiVersion": 1,
     "name": "Film · SinemaCX",
     "internalName": "SinemaCX",
     "authors": [
-      "MRC"
+      "ulgenzade"
     ],
-    "description": "SinemaCX · MRC v10 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "description": "SinemaCX · UlgenCS3 v7 · Yedek kaynaktan görüntü geldi",
+    "repositoryUrl": "https://gitlab.com/ulgenzade/ulgencs3",
     "tvTypes": [
       "Movie"
     ],
     "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=sinemacc.com",
-    "fileSize": 19111,
-    "fileHash": "sha256-372e3e28fd753e6f1b6635c09f2b3f73e81071add268fc1807905fcaa52a626c"
+    "iconUrl": "https://www.google.com/s2/favicons?domain=sinemacc.com&sz=128",
+    "fileSize": 19917,
+    "fileHash": "sha256-fb2a57f5b58fd7e789e3caa7b4df0cb7970ae3539a77165a12987c63384f139c"
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/fb2393b3c3ea0b0d836c9d600dab77525b18b30e/Sinezy.cs3",
@@ -357,7 +336,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "Sinezy · MRC v9 · Görüntü doğrulandı",
+    "description": "Sinezy · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Movie"
@@ -402,7 +381,7 @@
     "authors": [
       "MRC"
     ],
-    "description": "RecTVBC · MRC v8 · Görüntü doğrulandı",
+    "description": "RecTVBC · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
     "tvTypes": [
       "Movie",
@@ -424,7 +403,7 @@
     "authors": [
       "BTcozum"
     ],
-    "description": "vavooSpor · BTVault v3 · Görüntü doğrulandı",
+    "description": "vavooSpor · Son başarılı ölçüm korundu · Yeni ölçüm bekleniyor",
     "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "tvTypes": [
       "Live"
