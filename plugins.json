@@ -1,64 +1,44 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/Anizium.cs3",
-    "status": 1,
-    "version": 7,
-    "apiVersion": 1,
-    "name": "Anime ve çizgi film · Anizium",
-    "internalName": "Anizium",
-    "authors": [
-      "MRC"
-    ],
-    "description": "Anizium · MRC v7 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "Anime",
-      "Movie"
-    ],
-    "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=anizium.co",
-    "fileSize": 45943,
-    "fileHash": "sha256-520e3a53ec22734382660c5c9eb3361955014ff144b23f632e6b573c4b7c8135"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/Anizm.cs3",
-    "status": 1,
-    "version": 5,
-    "apiVersion": 1,
-    "name": "Anime ve çizgi film · Anizm",
-    "internalName": "Anizm",
-    "authors": [
-      "MRC"
-    ],
-    "description": "Anizm · MRC v5 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "Anime"
-    ],
-    "language": "tr",
-    "iconUrl": null,
-    "fileSize": 70244,
-    "fileHash": "sha256-6a82647e6ca643c811c7ed61accd8e098fbcd171b59e268a8f3f21a8bcd6fb16"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/AsyaAnimeleri.cs3",
+    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/a24c1a000715c41c151295d83767ce880438c925/AsyaAnimeleri.cs3",
     "status": 1,
     "version": -1,
     "apiVersion": 1,
     "name": "Anime ve çizgi film · AsyaAnimeleri",
     "internalName": "AsyaAnimeleri",
     "authors": [
-      "MRC"
+      "patr0n"
     ],
-    "description": "AsyaAnimeleri · MRC v6 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "description": "AsyaAnimeleri · Kekik v1 · Yedek kaynaktan görüntü geldi",
+    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
     "tvTypes": [
       "Anime"
     ],
     "language": "tr",
     "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=%size%",
-    "fileSize": 31969,
-    "fileHash": "sha256-bec3f4f31ab9daf127edc70d06cec57bd89e804304bdcb48679ff43c6e1a4946"
+    "fileSize": 13712,
+    "fileHash": "sha256-a9d6c39db58cf5d3cf79506724011ea62c1f9e2cb4d5ff64eaf1297375adf948"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/a449173bf36ebeb6bc8f755e19bc472ee733a00e/BelgeselX.cs3",
+    "status": 1,
+    "version": -1,
+    "apiVersion": 1,
+    "name": "Belgesel · BelgeselX",
+    "internalName": "BelgeselX",
+    "authors": [
+      "BTcozum",
+      "keyiflerolsun"
+    ],
+    "description": "BelgeselX · BTVault v6 · Yedek kaynaktan görüntü geldi",
+    "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
+    "tvTypes": [
+      "Documentary"
+    ],
+    "language": "tr",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=belgeselx.com&sz=%size%",
+    "fileSize": 27752,
+    "fileHash": "sha256-8d25520b6686038ac35391dcd4fb3b7bc76d5c49246d1a79491c9a3869a2287f"
   },
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/a449173bf36ebeb6bc8f755e19bc472ee733a00e/CanliTV.cs3",
@@ -82,168 +62,24 @@
     "fileHash": "sha256-0d95ea6ae4ccc97a711998bc523c7d25e3ffa673abdc4554b86d6228ff7764c1"
   },
   {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/Atv.cs3",
+    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/a24c1a000715c41c151295d83767ce880438c925/Ddizi.cs3",
     "status": 1,
-    "version": 8,
+    "version": 24,
     "apiVersion": 1,
-    "name": "Canlı TV · ATV",
-    "internalName": "Atv",
+    "name": "Dizi · DDizi",
+    "internalName": "DDizi",
     "authors": [
-      "MRC"
+      "keyiflerolsun"
     ],
-    "description": "Atv · MRC v8 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "description": "DDizi · Kekik v24 · Yedek kaynaktan görüntü geldi",
+    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
     "tvTypes": [
-      "TvSeries",
-      "Live"
-    ],
-    "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.atv.com.tr&sz=%size%",
-    "fileSize": 30542,
-    "fileHash": "sha256-0ccc679138a9b84a1b4e89df692b9bd5c312c15c30d65eb47138eb8324ada397"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/MRC-Live.cs3",
-    "status": 1,
-    "version": 9,
-    "apiVersion": 1,
-    "name": "Canlı TV · MRC-Live",
-    "internalName": "MRC-Live",
-    "authors": [
-      "MRC"
-    ],
-    "description": "MRC-Live · MRC v9 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "Live"
-    ],
-    "language": "tr",
-    "iconUrl": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png",
-    "fileSize": 71551,
-    "fileHash": "sha256-764071d3aa827f4dc03d6495453ea51c29abaf8ec77a9a831b64dad281720079"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/Showtv.cs3",
-    "status": 1,
-    "version": 4,
-    "apiVersion": 1,
-    "name": "Canlı TV · Show TV",
-    "internalName": "Showtv",
-    "authors": [
-      "MRC"
-    ],
-    "description": "Showtv · MRC v4 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "TvSeries",
-      "Live"
-    ],
-    "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.showtv.com.tr&sz=%size%",
-    "fileSize": 26028,
-    "fileHash": "sha256-2d6d2c3b91cc9a12e43decf459d91632269041f955ebc07d002269896402ffb6"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/BirAsyaDizi.cs3",
-    "status": 1,
-    "version": 5,
-    "apiVersion": 1,
-    "name": "Dizi · BirAsyaDizi",
-    "internalName": "BirAsyaDizi",
-    "authors": [
-      "MRC"
-    ],
-    "description": "BirAsyaDizi · MRC v5 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "AsianDrama"
+      "TvSeries"
     ],
     "language": "tr",
     "iconUrl": null,
-    "fileSize": 26011,
-    "fileHash": "sha256-aa39efad65c980ce9e22373e71843419f7c1f3be74ed4537c8367e55458d3850"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziGom.cs3",
-    "status": 1,
-    "version": 19,
-    "apiVersion": 1,
-    "name": "Dizi · DiziGom",
-    "internalName": "DiziGom",
-    "authors": [
-      "MRC"
-    ],
-    "description": "DiziGom · MRC v19 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dizigom1.co&sz=%size%",
-    "fileSize": 46357,
-    "fileHash": "sha256-fa6b3cab3c95ff75fcbc23309f51e9b78bd47b7f4d2749bbf86ea27e817125ee"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/DiziLife.cs3",
-    "status": 1,
-    "version": 7,
-    "apiVersion": 1,
-    "name": "Dizi · DiziLife",
-    "internalName": "DiziLife",
-    "authors": [
-      "MRC"
-    ],
-    "description": "DiziLife · MRC v7 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizi73.life&sz=%size%",
-    "fileSize": 17419,
-    "fileHash": "sha256-785db4c81185fd7857970205ee7bccac1cfb5e0062927c0484c1c165861f8a5c"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/Startv.cs3",
-    "status": 1,
-    "version": 6,
-    "apiVersion": 1,
-    "name": "Dizi · Star TV",
-    "internalName": "Startv",
-    "authors": [
-      "MRC"
-    ],
-    "description": "Startv · MRC v6 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.startv.com.tr&sz=%size%",
-    "fileSize": 37329,
-    "fileHash": "sha256-b35db70e53115665f037a6b69eac7bffaf8a174a9bd04edc7bc8530b2354acfe"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/TvDiziler.cs3",
-    "status": 1,
-    "version": 7,
-    "apiVersion": 1,
-    "name": "Dizi · TvDiziler",
-    "internalName": "TvDiziler",
-    "authors": [
-      "MRC"
-    ],
-    "description": "TvDiziler · MRC v7 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=tvdiziler.tv&sz=%size%",
-    "fileSize": 39911,
-    "fileHash": "sha256-478bac108720bf51aa4c976023973c72b2518f3433f073059fff05065f30f6fb"
+    "fileSize": 20108,
+    "fileHash": "sha256-ebd3f272f1de40cafa4a4374d8fcf1fbc49387c8d2c103f29d2f14a860616897"
   },
   {
     "url": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/79bb39f54d7e14f112610b7e7420fac91e77d6d8/FilmMakinesiProvider.cs3",
@@ -288,147 +124,49 @@
     "fileHash": "sha256-83de6f5e436bc671aef7925683ffa870a8f8264513d032e23e64b2d0d59515a4"
   },
   {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/FullHDFilmizlesene.cs3",
+    "url": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/79bb39f54d7e14f112610b7e7420fac91e77d6d8/SinemaCXProvider.cs3",
     "status": 1,
-    "version": 7,
-    "apiVersion": 1,
-    "name": "Film · Full HD Film İzlesene",
-    "internalName": "FullHDFilmizlesene",
-    "authors": [
-      "MRC"
-    ],
-    "description": "FullHDFilmizlesene · MRC v7 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "Movie"
-    ],
-    "language": "tr",
-    "iconUrl": null,
-    "fileSize": 29293,
-    "fileHash": "sha256-12a0896baa2decb332a0e66f3b011005708fdc2606263a6aeedb4f0b929cd47c"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/LoveFilm.cs3",
-    "status": 1,
-    "version": 7,
-    "apiVersion": 1,
-    "name": "Film · LoveFilm",
-    "internalName": "LoveFilm",
-    "authors": [
-      "MRC"
-    ],
-    "description": "LoveFilm · MRC v7 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://lovefilmizle.net&sz=%size%",
-    "fileSize": 52350,
-    "fileHash": "sha256-9b71369be8847f919efbd77b4d8cb6981a0d8db4c76be48655e06dea627c8a52"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/RareFilmm.cs3",
-    "status": 1,
-    "version": 6,
-    "apiVersion": 1,
-    "name": "Film · RareFilmm",
-    "internalName": "RareFilmm",
-    "authors": [
-      "MRC"
-    ],
-    "description": "RareFilmm · MRC v6 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "Movie"
-    ],
-    "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rarefilmm.com",
-    "fileSize": 20230,
-    "fileHash": "sha256-e0656a7481d9777158b155f4078e34e5c24766545e55ad790ebb33bbe833bba7"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/SinemaCX.cs3",
-    "status": 1,
-    "version": 9,
+    "version": -1,
     "apiVersion": 1,
     "name": "Film · SinemaCX",
     "internalName": "SinemaCX",
     "authors": [
-      "MRC"
+      "ulgenzade"
     ],
-    "description": "SinemaCX · MRC v9 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "description": "SinemaCX · UlgenCS3 v7 · Yedek kaynaktan görüntü geldi",
+    "repositoryUrl": "https://gitlab.com/ulgenzade/ulgencs3",
     "tvTypes": [
       "Movie"
     ],
     "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=sinemacc.com",
-    "fileSize": 18566,
-    "fileHash": "sha256-87eef17ad1e68293cb8f837480d2c00bec314a2e1a16257458e7bf0a18e6b98b"
+    "iconUrl": "https://www.google.com/s2/favicons?domain=sinemacc.com&sz=128",
+    "fileSize": 19917,
+    "fileHash": "sha256-fb2a57f5b58fd7e789e3caa7b4df0cb7970ae3539a77165a12987c63384f139c"
   },
   {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/Sinezy.cs3",
-    "status": 1,
-    "version": 9,
-    "apiVersion": 1,
-    "name": "Film · Sinezy",
-    "internalName": "Sinezy",
-    "authors": [
-      "MRC"
-    ],
-    "description": "Sinezy · MRC v9 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "Movie"
-    ],
-    "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=sinezy.to",
-    "fileSize": 42111,
-    "fileHash": "sha256-ef69e24a337216f6df78536c6b2dcebb13ea3c24cf867b43b70dba4b194658bc"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/a0dd9211b3cd5dabac877e30f957e927402233be/YesilCamTv.cs3",
-    "status": 1,
-    "version": 4,
-    "apiVersion": 1,
-    "name": "Film · Yeşilçam TV",
-    "internalName": "YesilCamTv",
-    "authors": [
-      "MRC"
-    ],
-    "description": "YesilCamTv · MRC v4 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "Movie"
-    ],
-    "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yesilcamtv.com.tr",
-    "fileSize": 19214,
-    "fileHash": "sha256-98b4b1d62c53e005a03b0834900262db0f2fb0c497d088305b185dd5cc69eeb9"
-  },
-  {
-    "url": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/79bb39f54d7e14f112610b7e7420fac91e77d6d8/RecTVProvider.cs3",
+    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/a24c1a000715c41c151295d83767ce880438c925/RecTV.cs3",
     "status": 1,
     "version": -1,
     "apiVersion": 1,
     "name": "Spor · RecTV",
     "internalName": "RecTV",
     "authors": [
-      "ulgenzade"
+      "keyiflerolsun",
+      "yusiqo",
+      "inatchii",
+      "JustRelaxable"
     ],
-    "description": "RecTV · UlgenCS3 v26 · Yedek kaynaktan görüntü geldi",
-    "repositoryUrl": "https://gitlab.com/ulgenzade/ulgencs3",
+    "description": "RecTV · Kekik v118 · Görüntü doğrulandı",
+    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
     "tvTypes": [
       "Movie",
       "Live",
       "TvSeries"
     ],
     "language": "tr",
-    "iconUrl": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/master/assets/ulgen.ico",
-    "fileSize": 37295,
-    "fileHash": "sha256-fc980914c6e684d2bdc85354e2e8d4dc3a3242aa153408eccc516e986b0ab35f"
+    "iconUrl": null,
+    "fileSize": 31177,
+    "fileHash": "sha256-a2214ae0f06c69a2bea97febf98a058e75fd5437161a8716d9f3f69496dea751"
   },
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/a449173bf36ebeb6bc8f755e19bc472ee733a00e/vavooSpor.cs3",
