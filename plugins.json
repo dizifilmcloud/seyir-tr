@@ -61,26 +61,6 @@
     "fileHash": "sha256-79d4454283a9fafb4e66464a75574e69183bbad30f3d5a2a801c32bddb35ebf3"
   },
   {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/63c015900795744bf504b475b6b19909b22f596d/BelgeselX.cs3",
-    "status": 1,
-    "version": -1,
-    "apiVersion": 1,
-    "name": "Belgesel · BelgeselX",
-    "internalName": "BelgeselX",
-    "authors": [
-      "MRC"
-    ],
-    "description": "BelgeselX · MRC v6 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "Documentary"
-    ],
-    "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=belgeselx.com&sz=%size%",
-    "fileSize": 34458,
-    "fileHash": "sha256-0aec6301980ca17e24849c18fc24fdc3570e19df8832b0160b0292a83a279847"
-  },
-  {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/7cd433394c36fb4c696cda3daa5bc982c0f3f90b/CanliTV.cs3",
     "status": 1,
     "version": -1,
@@ -182,6 +162,26 @@
     "iconUrl": null,
     "fileSize": 26011,
     "fileHash": "sha256-aa39efad65c980ce9e22373e71843419f7c1f3be74ed4537c8367e55458d3850"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/63c015900795744bf504b475b6b19909b22f596d/DDizi.cs3",
+    "status": 1,
+    "version": -1,
+    "apiVersion": 1,
+    "name": "Dizi · DDizi",
+    "internalName": "DDizi",
+    "authors": [
+      "MRC"
+    ],
+    "description": "DDizi · MRC v6 · Görüntü doğrulandı",
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "language": "tr",
+    "iconUrl": null,
+    "fileSize": 25842,
+    "fileHash": "sha256-dd2f251490270b5a333b5d55a5004cddd01a6d6d9002916a8f9dc87417ece90c"
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/63c015900795744bf504b475b6b19909b22f596d/DiziGom.cs3",
@@ -288,26 +288,6 @@
     "fileHash": "sha256-83de6f5e436bc671aef7925683ffa870a8f8264513d032e23e64b2d0d59515a4"
   },
   {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/63c015900795744bf504b475b6b19909b22f596d/FullHDFilmizlesene.cs3",
-    "status": 1,
-    "version": 8,
-    "apiVersion": 1,
-    "name": "Film · Full HD Film İzlesene",
-    "internalName": "FullHDFilmizlesene",
-    "authors": [
-      "MRC"
-    ],
-    "description": "FullHDFilmizlesene · MRC v8 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "Movie"
-    ],
-    "language": "tr",
-    "iconUrl": null,
-    "fileSize": 29968,
-    "fileHash": "sha256-d11bc226732ff3196984bb139adceafe27a9ebba08a1bf2affea944c703a84c1"
-  },
-  {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/63c015900795744bf504b475b6b19909b22f596d/HDFilmCehennemi.cs3",
     "status": 1,
     "version": 12,
@@ -327,26 +307,6 @@
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hdfilmcehennemi.nl",
     "fileSize": 43290,
     "fileHash": "sha256-698518a732f88a78f9b375d66ca21a6a103d852b1dbd89cfc388a3bbc7f4fbd6"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/63c015900795744bf504b475b6b19909b22f596d/HdFilmCehennemi2.cs3",
-    "status": 1,
-    "version": 7,
-    "apiVersion": 1,
-    "name": "Film · HdFilmCehennemi2",
-    "internalName": "HdFilmCehennemi2",
-    "authors": [
-      "MRC"
-    ],
-    "description": "HdFilmCehennemi2 · MRC v7 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "Movie"
-    ],
-    "language": "tr",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.hdfilmcehennemi2.biz&sz=%size%",
-    "fileSize": 33185,
-    "fileHash": "sha256-996e4af5fd784bf13dfac3def7b203edddc78c84aa46973be53813f0d2ac03ce"
   },
   {
     "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/63c015900795744bf504b475b6b19909b22f596d/LoveFilm.cs3",
@@ -450,51 +410,24 @@
     "fileHash": "sha256-6a56d058fac6737640af0f5a227cc0e6c908ba402f6e14de1af52ae02076299f"
   },
   {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/a24c1a000715c41c151295d83767ce880438c925/RecTV.cs3",
+    "url": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/79bb39f54d7e14f112610b7e7420fac91e77d6d8/CanliSporProvider.cs3",
     "status": 1,
-    "version": -1,
+    "version": 12,
     "apiVersion": 1,
-    "name": "Spor · RecTV",
-    "internalName": "RecTV",
+    "name": "Spor · Canlı Spor",
+    "internalName": "CanliSporProvider",
     "authors": [
-      "keyiflerolsun",
-      "yusiqo",
-      "inatchii",
-      "JustRelaxable"
+      "ulgenzade"
     ],
-    "description": "RecTV · Kekik v118 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "description": "CanliSporProvider · UlgenCS3 v12 · Görüntü doğrulandı",
+    "repositoryUrl": "https://gitlab.com/ulgenzade/ulgencs3",
     "tvTypes": [
-      "Movie",
-      "Live",
-      "TvSeries"
+      "Live"
     ],
     "language": "tr",
-    "iconUrl": null,
-    "fileSize": 31177,
-    "fileHash": "sha256-a2214ae0f06c69a2bea97febf98a058e75fd5437161a8716d9f3f69496dea751"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/63c015900795744bf504b475b6b19909b22f596d/RecTVBC.cs3",
-    "status": 1,
-    "version": 8,
-    "apiVersion": 1,
-    "name": "Spor · RecTV BC",
-    "internalName": "RecTVBC",
-    "authors": [
-      "MRC"
-    ],
-    "description": "RecTVBC · MRC v8 · Görüntü doğrulandı",
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "tvTypes": [
-      "Movie",
-      "Live",
-      "TvSeries"
-    ],
-    "language": "tr",
-    "iconUrl": null,
-    "fileSize": 45906,
-    "fileHash": "sha256-b384b1eece2a6781e7a888904b4c5bb37b10033bda9c673ee6f6acc2bd66b331"
+    "iconUrl": "https://gitlab.com/ulgenzade/ulgencs3/-/raw/master/assets/ulgen.ico",
+    "fileSize": 64672,
+    "fileHash": "sha256-f71d2575659f8b60cd4ecc14ce2cad435142b02757344d0f46855ba235a926e6"
   },
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/7cd433394c36fb4c696cda3daa5bc982c0f3f90b/vavooSpor.cs3",
