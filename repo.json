@@ -1,7 +1,7 @@
 {
   "name": "Seyir TR",
   "iconUrl": null,
-  "description": "25 Türkçe eklenti · Film, dizi, spor ve canlı TV",
+  "description": "23 Türkçe eklenti · Film, dizi, spor ve canlı TV",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/dizifilmcloud/seyir-tr/main/plugins.json"
